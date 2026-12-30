@@ -8,6 +8,8 @@ export interface Settings { showPinyin: boolean; showHv: boolean; toneColors: bo
 export interface Attempt { at: number; score: number; correct: number; total: number; secs?: number; sections?: Record<string, number>; form?: number }
 export interface TestMeta { title: string; link: string; pass: number }
 export interface FixedForm { created: number; exercises: Exercise[] }
+/** A question the learner got wrong. Leaves the notebook after MASTERED correct answers in a row. */
+export interface Mistake { ex: Exercise; src: string; link: string; added: number; last: number; wrong: number; streak: number }
 export interface Progress {
   version: 1;
   lessons: Record<string, number>;      // lessonId -> best score (0-100)
@@ -20,12 +22,13 @@ export interface Progress {
   attempts: Record<string, Attempt[]>;  // testId -> every attempt, oldest first
   testMeta: Record<string, TestMeta>;   // testId -> how to show / reopen it
   fixedForms: Record<string, FixedForm>; // testId -> the saved fixed question set
+  mistakes: Record<string, Mistake>;    // exercise content key -> wrong-answer notebook entry
   settings: Settings;
 }
 
 const KEY = 'hanngulo-progress-v1';
 const defaults = (): Progress => ({
-  version: 1, lessons: {}, tests: {}, grammar: {}, readings: {}, pinyin: {}, cards: {}, xpByDay: {}, attempts: {}, testMeta: {}, fixedForms: {},
+  version: 1, lessons: {}, tests: {}, grammar: {}, readings: {}, pinyin: {}, cards: {}, xpByDay: {}, attempts: {}, testMeta: {}, fixedForms: {}, mistakes: {},
   settings: { showPinyin: true, showHv: true, toneColors: true, rate: 0.85, dailyGoal: 50 },
 });
 
@@ -99,6 +102,58 @@ export function sectionScores(exercises: Exercise[], wrong: Exercise[]) {
   if (Object.keys(tot).length < 2) return undefined;
   return Object.fromEntries(Object.entries(tot).map(([s, n]) => [s, Math.round(100 * (n - (bad[s] || 0)) / n)]));
 }
+
+// ---------- Wrong-answer notebook ----------
+export const MASTERED = 2;
+const MAX_MISTAKES = 400;
+const dispKey = (d?: { zh?: string; text?: string; py?: string }) => (d ? [d.zh, d.py, d.text].filter(Boolean).join('/') : '');
+/** Stable identity of an exercise by its content (ids are per session), so the same question is stored once. */
+export function exKey(e: Exercise): string {
+  switch (e.kind) {
+    case 'choice': return `c|${e.instr}|${dispKey(e.prompt)}|${e.audio || ''}|${dispKey(e.options[e.answer])}`;
+    case 'fill': return `f|${e.q}`;
+    case 'order': return `o|${e.answer}`;
+    case 'judge': return `j|${e.q}`;
+    case 'typePinyin': return `t|${e.zh}`;
+    case 'write': return `w|${e.char}`;
+    case 'speak': return `s|${e.zh}`;
+    case 'dictation': return `d|${e.zh}`;
+  }
+}
+/** Speaking needs a microphone and is scored loosely, so it is not collected. */
+const collectable = (e: Exercise) => e.kind !== 'speak';
+/**
+ * Update the notebook after a quiz: wrong answers are added (or their streak reset), correct
+ * answers to questions already in the notebook count towards mastering them.
+ */
+export function recordMistakes(results: { ex: Exercise; ok: boolean }[], src: string, link: string) {
+  if (!results.some(r => r.ok === false && collectable(r.ex)) && !results.some(r => state.mistakes[exKey(r.ex)])) return;
+  update(p => {
+    const now = Date.now();
+    for (const { ex, ok } of results) {
+      if (!collectable(ex)) continue;
+      const k = exKey(ex), m = p.mistakes[k];
+      if (ok) {
+        if (!m) continue;
+        m.streak++; m.last = now;
+        if (m.streak >= MASTERED) delete p.mistakes[k];
+      } else if (m) { m.wrong++; m.streak = 0; m.last = now; }
+      else {
+        const { id: _id, ...rest } = ex;
+        p.mistakes[k] = { ex: { ...rest, id: k } as Exercise, src, link, added: now, last: now, wrong: 1, streak: 0 };
+      }
+    }
+    const keys = Object.keys(p.mistakes);
+    if (keys.length > MAX_MISTAKES) keys.sort((a, b) => p.mistakes[a].last - p.mistakes[b].last).slice(0, keys.length - MAX_MISTAKES).forEach(k => delete p.mistakes[k]);
+  });
+}
+/** Take back a wrong answer that the learner showed was acceptable after all. */
+export function undoMistake(ex: Exercise) {
+  const k = exKey(ex);
+  if (state.mistakes[k]) update(p => { const m = p.mistakes[k]; if (m.wrong <= 1) delete p.mistakes[k]; else m.wrong--; });
+}
+export function removeMistake(key: string) { update(p => { delete p.mistakes[key]; }); }
+export function clearMistakes() { update(p => { p.mistakes = {}; }); }
 
 // ---------- Spaced repetition (FSRS) ----------
 const scheduler = fsrs(generatorParameters({ enable_fuzz: true, request_retention: 0.9 }));

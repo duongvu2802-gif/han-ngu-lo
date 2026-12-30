@@ -5,6 +5,10 @@ Web học tiếng Trung từ HSK 1 đến HSK 7–9 theo chuẩn **HSK 3.0 (GF00
 ## Tính năng
 - **Lộ trình bài học** theo cấp: Từ mới → Câu mẫu → Ngữ pháp → Luyện tập → Kiểm tra → Luyện nói.
 - **Bài kiểm tra**: thi thử theo cấp, kiểm tra theo kỹ năng (Nghe, Từ vựng, Ngữ pháp, Đọc hiểu), ôn tập bài đã học, kiểm tra chương. Có đề cố định để làm lại nhiều lần và biểu đồ theo dõi tiến bộ (trang **Kết quả**).
+- **Sổ lỗi sai**: câu làm sai ở mọi bài tự được gom lại; làm đúng 2 lần liên tiếp thì rời sổ.
+- **Gợi ý theo điểm yếu**: trang chủ tổng hợp điểm 4 kỹ năng (Nghe, Từ vựng, Đọc, Ngữ pháp – Viết) của cấp đang học và chỉ ra phần cần luyện.
+- **Cầu nối Hán Việt**: quy luật thanh điệu, phụ âm đầu, vần giữa âm Hán Việt và pinyin (tỉ lệ tính trực tiếp từ dữ liệu), từ dễ hiểu nhầm, bài luyện đoán.
+- **Cài như ứng dụng & học offline** (PWA): service worker `sw/sw.js`, tải trước toàn bộ dữ liệu ở trang Cá nhân.
 - **Ôn tập lặp lại ngắt quãng** (FSRS), luyện viết chữ (hanzi-writer), nghe – chép chính tả, luyện thanh điệu.
 - **Chấm phát âm** bằng micro: nhận dạng giọng nói và phân tích cao độ thanh điệu.
 - **Từ điển** Trung – Việt, khoảng 20.700 câu ví dụ có dịch tiếng Việt.

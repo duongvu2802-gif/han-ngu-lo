@@ -68,7 +68,7 @@ export function GrammarPage() {
       <GrammarCard g={g} />
       <div className="mt-5">
         {practice
-          ? <QuizRunner key={seed} exercises={ex} mode="practice" title="Bài tập" passScore={PASS}
+          ? <QuizRunner key={seed} exercises={ex} mode="practice" title="Bài tập" source={`Ngữ pháp: ${g.title}`} passScore={PASS}
             onFinish={r => { recordBest('grammar', `${g.level}-${g.no}`, r.score); addXp(3 + Math.round(r.score / 20)); }}
             extraActions={() => <button className="btn btn-ghost" onClick={() => setSeed(s => s + 1)}>Trộn lại</button>} />
           : <button className="btn btn-primary w-full" onClick={() => setPractice(true)}>✏️ Làm {g.exercises.length} bài tập</button>}

@@ -3,7 +3,8 @@ import { pick, shuffle } from './data';
 import { markSyllable, splitSyllables, stripTones, toneOf } from './pinyin';
 import type { GrammarPoint, Reading, ReadingLine, Sentence, Word } from './types';
 
-export interface Display { zh?: string; py?: string; text?: string; big?: boolean; note?: string }
+/** noPy: never show pinyin above the characters (when the pinyin is what is being asked). */
+export interface Display { zh?: string; py?: string; text?: string; big?: boolean; note?: string; noPy?: boolean }
 interface Base { id: string; instr: string; tag?: { word?: string; grammar?: string; reading?: string }; section?: string; context?: { title?: string; lines: { sp?: string; zh: string }[]; audioOnly?: boolean } }
 export type Exercise = Base & (
   | { kind: 'choice'; prompt?: Display; audio?: string; options: Display[]; answer: number; explain?: string }
@@ -109,7 +110,7 @@ export function vocabExercises(words: Word[], pool: Word[], opts: VocabOpts = {}
           break;
         case 'pinyin': {
           const v = pinyinVariants(w.py);
-          if (v.length >= 3) out.push(choice('Chọn phiên âm (pinyin) đúng', { zh: w.s, big: true }, { text: w.py.split('|')[0] }, v.map(x => ({ text: x })), { tag }));
+          if (v.length >= 3) out.push(choice('Chọn phiên âm (pinyin) đúng', { zh: w.s, big: true, noPy: true }, { text: w.py.split('|')[0] }, v.map(x => ({ text: x })), { tag }));
           break;
         }
         case 'type':

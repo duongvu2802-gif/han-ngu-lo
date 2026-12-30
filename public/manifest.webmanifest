@@ -1,0 +1,17 @@
+{
+  "name": "Hán Ngữ Lộ — Học tiếng Trung miễn phí",
+  "short_name": "Hán Ngữ Lộ",
+  "description": "Học tiếng Trung miễn phí từ nhập môn đến HSK 9, giải nghĩa tiếng Việt và âm Hán Việt.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#b91c1c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

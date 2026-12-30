@@ -78,7 +78,7 @@ export function ReadingPage() {
         </div>
       </div>
       <div className="mt-5">
-        {quiz ? <QuizRunner exercises={readingExercises(r).map(e => ({ ...e, context: undefined }))} mode="practice" title="Câu hỏi đọc hiểu" passScore={60}
+        {quiz ? <QuizRunner exercises={readingExercises(r).map(e => ({ ...e, context: undefined }))} mode="practice" title="Câu hỏi đọc hiểu" source={`Bài đọc: ${r.title}`} passScore={60}
           onFinish={res => { recordBest('readings', r.id, res.score); addXp(5 + Math.round(res.score / 10)); }} />
           : <button className="btn btn-primary w-full" onClick={() => setQuiz(true)}>📝 Trả lời {r.questions.length} câu hỏi đọc hiểu</button>}
       </div>

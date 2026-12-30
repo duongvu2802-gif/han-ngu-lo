@@ -2,15 +2,20 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { isCorrect, type Display, type Exercise } from '../lib/exercises';
 import { normPinyin, samePinyin, stripTones } from '../lib/pinyin';
 import { levenshtein, speak } from '../lib/speech';
+import { recordMistakes, undoMistake } from '../lib/store';
 import PronunciationTrainer from './Pronunciation';
 import { HanziBox, Pinyin, SpeakButton, ZhText } from './Han';
 
 type Answer = unknown;
-export interface QuizResult { score: number; correct: number; total: number; wrong: Exercise[]; answers: Record<string, Answer>; secs: number }
+export interface QuizResult { score: number; correct: number; total: number; wrong: Exercise[]; answers: Record<string, Answer>; secs: number; firstTry: Record<string, boolean> }
 
 /** Runs a list of exercises. practice = instant feedback + retry wrong ones; test = answer all, then grade. */
-export function QuizRunner({ exercises, mode = 'practice', timeLimit, title, passScore = 80, onFinish, extraActions, resultBelow }: {
+export function QuizRunner({ exercises, mode = 'practice', timeLimit, title, passScore = 80, onFinish, extraActions, resultBelow, trackMistakes = true, source }: {
   exercises: Exercise[]; mode?: 'practice' | 'test'; timeLimit?: number; title?: string; passScore?: number;
+  /** Keep the wrong-answer notebook up to date with these answers (default on). */
+  trackMistakes?: boolean;
+  /** Where these questions come from, as shown in the notebook (defaults to the title). */
+  source?: string;
   onFinish?: (r: QuizResult) => void; extraActions?: (r: QuizResult) => ReactNode;
   /** Extra content shown under the result card (e.g. score history). */
   resultBelow?: (r: QuizResult) => ReactNode;
@@ -33,7 +38,9 @@ export function QuizRunner({ exercises, mode = 'practice', timeLimit, title, pas
     const scored = exercises.filter(e => fa[e.id] !== undefined);
     const correct = scored.filter(e => fa[e.id]).length;
     const total = scored.length || 1;
-    const r: QuizResult = { score: Math.round((100 * correct) / total), correct, total: scored.length, wrong: exercises.filter(e => fa[e.id] === false), answers: ans, secs: Math.round((Date.now() - startedAt.current) / 1000) };
+    const r: QuizResult = { score: Math.round((100 * correct) / total), correct, total: scored.length, wrong: exercises.filter(e => fa[e.id] === false), answers: ans, secs: Math.round((Date.now() - startedAt.current) / 1000), firstTry: fa };
+    // Tests record the notebook at the end (recording live would reveal right/wrong through the nav badge).
+    if (trackMistakes && mode === 'test') recordMistakes(scored.filter(e => e.id in ans).map(e => ({ ex: e, ok: fa[e.id] })), source || title || 'Kiểm tra', window.location.hash.slice(1) || '/');
     setResult(r); onFinish?.(r);
   };
 
@@ -60,7 +67,11 @@ export function QuizRunner({ exercises, mode = 'practice', timeLimit, title, pas
     const ok = graded(a);
     const nextAns = { ...answers, [ex.id]: a };
     const fa = { ...firstTry };
-    if (fa[ex.id] === undefined && ok !== null) fa[ex.id] = ok;
+    if (fa[ex.id] === undefined && ok !== null) {
+      fa[ex.id] = ok;
+      // Practice: record at once, so leaving half-way does not lose the mistakes.
+      if (trackMistakes && mode === 'practice') recordMistakes([{ ex, ok }], source || title || 'Luyện tập', window.location.hash.slice(1) || '/');
+    }
     setAnswers(nextAns); setFirstTry(fa);
     if (mode === 'test') { advance(fa, nextAns); return; }
     setAnswer(a); setChecked(true);
@@ -96,7 +107,7 @@ export function QuizRunner({ exercises, mode = 'practice', timeLimit, title, pas
             <button className="btn btn-primary" disabled={answer === undefined || answer === ''} onClick={() => submit()}>{mode === 'test' ? 'Câu tiếp ›' : 'Kiểm tra'}</button>
           </div>
         )}
-        {checked && <Feedback ex={ex} ok={ok} onNext={() => advance()} onOverride={ex.kind === 'order' && ok === false ? () => { const fa = { ...firstTry, [ex.id]: true }; setFirstTry(fa); setAnswer(ex.answer); } : undefined} />}
+        {checked && <Feedback ex={ex} ok={ok} onNext={() => advance()} onOverride={ex.kind === 'order' && ok === false ? () => { const fa = { ...firstTry, [ex.id]: true }; setFirstTry(fa); setAnswer(ex.answer); if (trackMistakes) undoMistake(ex); } : undefined} />}
       </div>
     </div>
   );
@@ -174,7 +185,7 @@ function ReviewItem({ ex, given }: { ex: Exercise; given: unknown }) {
 function DisplayView({ d, big }: { d: Display; big?: boolean }) {
   return (
     <div>
-      {d.zh && <div className={big || d.big ? 'text-center' : ''}><ZhText text={d.zh} size={big || d.big ? 'text-5xl' : 'text-2xl'} /></div>}
+      {d.zh && <div className={big || d.big ? 'text-center' : ''}><ZhText text={d.zh} size={big || d.big ? 'text-5xl' : 'text-2xl'} forcePinyin={d.noPy ? false : undefined} /></div>}
       {d.py && !d.zh && <Pinyin py={d.py} />}
       {d.text && <div className={`${d.zh ? 'text-stone-500 text-sm mt-1' : 'text-lg font-medium'}`}>{d.text}</div>}
       {d.note && <div className="text-xs text-stone-400 mt-1">{d.note}</div>}

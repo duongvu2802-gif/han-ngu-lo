@@ -4,6 +4,68 @@ import { dueCards, streak, today, totalXp, useProgress } from '../lib/store';
 import { levelProgress, nextLesson } from '../lib/course';
 import { LevelBadge } from '../components/Han';
 import { hasChineseVoice } from '../lib/speech';
+import { activeLevel, SKILL_ICON, SKILL_NAME, SKILL_PRACTICE, skillScores, WEAK, weakest, type SkillKey } from '../lib/insights';
+
+/** "What should I do now": weakest skill of the current level + the wrong-answer notebook. */
+function Suggestions({ lv }: { lv: number }) {
+  const p = useProgress();
+  const scores = skillScores(p, lv);
+  const weak = weakest(scores);
+  const nMistakes = Object.keys(p.mistakes).length;
+  const order: SkillKey[] = ['nghe', 'tuvung', 'doc', 'nguphap'];
+  return (
+    <section className="grid md:grid-cols-3 gap-4">
+      <div className="card p-5 md:col-span-2">
+        <div className="flex items-baseline justify-between gap-2">
+          <h2 className="font-bold text-lg">Kỹ năng · {levelName(lv)}</h2>
+          <span className="hidden sm:inline text-xs text-stone-500">trung bình 5 kết quả gần nhất mỗi kỹ năng</span>
+        </div>
+        {scores.length === 0 ? (
+          <div className="text-stone-600 mt-2 text-sm">
+            Chưa có kết quả kiểm tra nào của {levelName(lv)}. Làm một bài kiểm tra kỹ năng hoặc kiểm tra cuối bài để biết điểm mạnh, điểm yếu của bạn.
+            <div className="mt-3"><Link to="/tests" className="btn btn-ghost">Chọn bài kiểm tra ›</Link></div>
+          </div>
+        ) : (
+          <>
+            <div className="mt-3 space-y-2.5">
+              {order.map(k => {
+                const s = scores.find(x => x.skill === k);
+                return (
+                  <div key={k} className="flex items-center gap-3 text-sm">
+                    <div className="w-32 shrink-0">{SKILL_ICON[k]} {SKILL_NAME[k]}</div>
+                    <div className="flex-1 h-3 bg-stone-100 rounded-full overflow-hidden">
+                      {s && <div className={`h-full rounded-full ${s.score < WEAK ? 'bg-amber-500' : 'bg-green-600'}`} style={{ width: `${Math.max(3, s.score)}%` }} />}
+                    </div>
+                    <div className="w-24 shrink-0 tabular-nums text-right">
+                      {s ? <><b>{s.score}</b><span className="text-stone-400">/100</span>{s.score < WEAK && <span className="text-amber-700"> · yếu</span>}</> : <Link to={`/test/skill/${lv}/${k}`} className="text-brand underline">chưa đo</Link>}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+            <div className="mt-4 rounded-xl bg-stone-50 p-3 text-sm">
+              {weak ? (
+                <>
+                  <div>👉 <b>{SKILL_NAME[weak.skill]}</b> đang là kỹ năng yếu nhất ({weak.score}/100). Nên luyện thêm phần này trước khi học tiếp.</div>
+                  <div className="flex flex-wrap gap-2 mt-2">
+                    <Link to={SKILL_PRACTICE[weak.skill].to} className="btn btn-primary">{SKILL_PRACTICE[weak.skill].label}</Link>
+                    <Link to={`/test/skill/${lv}/${weak.skill}`} className="btn btn-ghost">Kiểm tra lại {SKILL_NAME[weak.skill]}</Link>
+                  </div>
+                </>
+              ) : <div>✅ Các kỹ năng đã đo đều từ {WEAK} điểm trở lên. {scores.length < 4 ? 'Hãy đo nốt các kỹ năng còn lại.' : 'Có thể thử sức với bài thi thử của cấp này.'} <Link className="text-brand underline" to={scores.length < 4 ? '/tests' : `/test/level/${lv}`}>{scores.length < 4 ? 'Chọn bài' : 'Thi thử'} ›</Link></div>}
+            </div>
+          </>
+        )}
+      </div>
+      <div className="card p-5 flex flex-col">
+        <div className="text-sm text-stone-500">Sổ lỗi sai</div>
+        <div className="text-4xl font-bold mt-1 tabular-nums">{nMistakes}</div>
+        <div className="text-stone-600 text-sm">câu đã làm sai, cần ôn lại</div>
+        <Link to="/mistakes" className={`btn mt-auto w-full ${nMistakes ? 'btn-primary' : 'btn-ghost'}`}>{nMistakes ? 'Ôn câu sai' : 'Xem sổ'}</Link>
+      </div>
+    </section>
+  );
+}
 
 export default function Home() {
   const p = useProgress();
@@ -55,6 +117,8 @@ export default function Home() {
         </section>
       )}
 
+      {!isNew && <Suggestions lv={activeLevel(p) ?? next?.level.level ?? 1} />}
+
       {!hasChineseVoice() && (
         <div className="card p-4 bg-amber-50 border-amber-200 text-sm text-amber-900">
           🔈 Máy của bạn có thể chưa có giọng đọc tiếng Trung. Để nghe phát âm tốt nhất hãy dùng <b>Microsoft Edge</b> hoặc <b>Chrome</b>; trên Windows có thể cài thêm "Chinese (Simplified)" trong Cài đặt → Thời gian &amp; ngôn ngữ → Giọng nói.
@@ -96,12 +160,14 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+      <section className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {[
           { to: '/hanzi', t: 'Chữ Hán', d: 'Thứ tự nét, bộ thủ, âm Hán Việt, luyện viết', i: '✍️' },
           { to: '/reading', t: 'Đọc – Nghe', d: 'Bài đọc, hội thoại theo cấp có câu hỏi', i: '📖' },
           { to: '/dict', t: 'Tra từ & Đọc văn bản', d: '122.000 mục từ Trung – Việt, tách từ tự động', i: '🔎' },
           { to: '/tests', t: 'Thi thử HSK', d: 'Đề thi thử mô phỏng HSK từng cấp', i: '📝' },
+          { to: '/hanviet', t: 'Cầu nối Hán Việt', d: 'Quy luật đoán pinyin từ âm Hán Việt, từ dễ hiểu nhầm', i: '🌉' },
+          { to: '/mistakes', t: 'Sổ lỗi sai', d: 'Câu làm sai được gom lại để ôn đến khi thuộc', i: '🎯' },
         ].map(x => (
           <Link key={x.to} to={x.to} className="card p-4 hover:border-brand transition flex gap-3">
             <div className="text-3xl">{x.i}</div><div><div className="font-semibold">{x.t}</div><div className="text-sm text-stone-500">{x.d}</div></div>

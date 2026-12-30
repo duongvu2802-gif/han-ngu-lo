@@ -135,7 +135,7 @@ export default function LessonPage() {
         </div>
       )}
       {step === 3 && (
-        <QuizRunner key={`p${seed}`} exercises={practice} mode="practice" title="Luyện tập" passScore={0}
+        <QuizRunner key={`p${seed}`} exercises={practice} mode="practice" title="Luyện tập" source={`Bài ${lesson.idx} · ${levelName(lv)}`} passScore={0}
           onFinish={r => addXp(5 + Math.round(r.score / 10))}
           extraActions={() => <>
             <button className="btn btn-ghost" onClick={() => setSeed(s => s + 1)}>Bộ bài tập khác</button>
@@ -144,7 +144,7 @@ export default function LessonPage() {
           </>} />
       )}
       {step === 4 && (
-        <QuizRunner exercises={test} mode="test" title="Kiểm tra cuối bài" passScore={PASS} onFinish={onTestDone}
+        <QuizRunner exercises={test} mode="test" title="Kiểm tra cuối bài" source={`Bài ${lesson.idx} · ${levelName(lv)}`} passScore={PASS} onFinish={onTestDone}
           resultBelow={() => <div className="max-w-3xl mx-auto mt-6"><h2 className="font-bold text-lg mb-3">📈 Các lần kiểm tra bài này</h2><TestHistory id={`lesson-${lesson.id}`} pass={PASS} compact /></div>}
           extraActions={r => r.score >= PASS && nextLesson
             ? <button className="btn btn-primary" onClick={() => { setStep(0); nav(`/lesson/${nextLesson.id}`); }}>Bài tiếp theo ›</button>

@@ -30,7 +30,7 @@ export default function Review() {
   if (mode === 'cards') return <CardSession ids={session} words={data.words} sentences={data.sentences} direction={direction} onExit={() => setMode('menu')} />;
   if (mode === 'quiz') return (
     <div><button className="text-sm text-stone-500 mb-3" onClick={() => setMode('menu')}>‹ Quay lại</button>
-      <QuizRunner exercises={quizEx} mode="practice" title="Ôn tập trắc nghiệm" passScore={0}
+      <QuizRunner exercises={quizEx} mode="practice" title="Ôn tập trắc nghiệm" source="Ôn tập từ vựng" passScore={0}
         onFinish={r => { addXp(5 + Math.round(r.score / 10)); const wrong = new Set(r.wrong.map(e => e.tag?.word)); session.forEach(id => { if (getProgress().cards[id]) reviewCard(id, wrong.has(id) ? Rating.Again : Rating.Good); }); }}
         extraActions={() => <button className="btn btn-primary" onClick={() => setMode('menu')}>Xong</button>} />
     </div>

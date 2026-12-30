@@ -6,21 +6,26 @@ const NAV = [
   { to: '/', label: 'Trang chủ', icon: '🏠', end: true },
   { to: '/learn', label: 'Lộ trình', icon: '🗺️' },
   { to: '/review', label: 'Ôn tập', icon: '🔁' },
+  { to: '/mistakes', label: 'Lỗi sai', icon: '🎯' },
   { to: '/grammar', label: 'Ngữ pháp', icon: '📐' },
   { to: '/listening', label: 'Luyện nghe', icon: '🎧' },
   { to: '/practice', label: 'Thực hành', icon: '🎤' },
   { to: '/reading', label: 'Đọc hiểu', icon: '📖' },
   { to: '/hanzi', label: 'Chữ Hán', icon: '✍️' },
+  { to: '/hanviet', label: 'Hán Việt', icon: '🌉' },
   { to: '/dict', label: 'Tra từ', icon: '🔎' },
   { to: '/tests', label: 'Thi thử', icon: '📝' },
   { to: '/resources', label: 'Tài liệu', icon: '📚' },
   { to: '/me', label: 'Cá nhân', icon: '👤' },
 ];
 const MOBILE = ['/', '/learn', '/review', '/dict', '/me'];
+/** Desktop: these sit in the "Thêm" menu instead of the bar. */
+const MORE = ['/hanviet', '/resources'];
 
 export default function Layout() {
   const p = useProgress();
   const due = dueCards(p).length;
+  const nMistakes = Object.keys(p.mistakes).length;
   const s = streak(p);
   const xpToday = p.xpByDay[today()] || 0;
   const loc = useLocation();
@@ -31,18 +36,29 @@ export default function Layout() {
         <div className="max-w-6xl mx-auto px-4 h-14 flex items-center gap-4">
           <NavLink to="/" className="flex items-center gap-2 shrink-0">
             <span className="w-9 h-9 rounded-xl bg-brand text-white han text-2xl flex items-center justify-center">汉</span>
-            <span className="font-bold text-lg leading-none">Hán Ngữ Lộ<span className="block xl:block lg:hidden text-[10px] font-normal text-stone-500 tracking-wide">汉语路 · học tiếng Trung miễn phí</span></span>
+            <span className="font-bold text-lg leading-none" title="汉语路 · học tiếng Trung miễn phí">Hán Ngữ Lộ</span>
           </NavLink>
           <nav className="hidden lg:flex items-center gap-0.5 flex-1 overflow-x-auto">
-            {NAV.slice(1).filter(n => n.to !== '/me').map(n => (
+            {NAV.slice(1).filter(n => n.to !== '/me' && !MORE.includes(n.to)).map(n => (
               <NavLink key={n.to} to={n.to} className={({ isActive }) => `px-2 py-1.5 rounded-lg text-[13px] whitespace-nowrap ${isActive ? 'bg-brand-soft text-brand font-semibold' : 'text-stone-600 hover:bg-stone-100'}`}>
                 {n.label}{n.to === '/review' && due > 0 && <span className="ml-1 chip bg-brand text-white !px-1.5 !py-0">{due}</span>}
+                {n.to === '/mistakes' && nMistakes > 0 && <span className="ml-1 chip bg-amber-500 text-white !px-1.5 !py-0">{nMistakes}</span>}
               </NavLink>
             ))}
           </nav>
+          {/* Less used pages, so the bar fits in the header width. Re-mounted on navigation to close it. */}
+          <details key={loc.pathname} className="hidden lg:block relative shrink-0">
+            <summary className={`list-none cursor-pointer px-2 py-1.5 rounded-lg text-[13px] whitespace-nowrap ${MORE.includes(loc.pathname) ? 'bg-brand-soft text-brand font-semibold' : 'text-stone-600 hover:bg-stone-100'}`}>Thêm ▾</summary>
+            <div className="absolute right-0 mt-1 w-44 card p-1 shadow-lg z-40">
+              {NAV.filter(n => MORE.includes(n.to)).map(n => (
+                <NavLink key={n.to} to={n.to} className={({ isActive }) => `block px-3 py-2 rounded-lg text-sm ${isActive ? 'bg-brand-soft text-brand font-semibold' : 'text-stone-700 hover:bg-stone-100'}`}>{n.icon} {n.label}</NavLink>
+              ))}
+            </div>
+          </details>
           <div className="ml-auto flex items-center gap-2 text-sm">
-            <span className="chip bg-orange-100 text-orange-700" title="Chuỗi ngày học liên tiếp">🔥 {s}</span>
-            <span className="chip bg-amber-100 text-amber-800" title="Điểm kinh nghiệm hôm nay / mục tiêu">⭐ {xpToday}/{p.settings.dailyGoal}</span>
+            {/* Hidden at lg–xl widths so the nav bar fits; shown on Home and Me anyway. */}
+            <span className="flex items-center gap-2 lg:hidden xl:flex"><span className="chip bg-orange-100 text-orange-700" title="Chuỗi ngày học liên tiếp">🔥 {s}</span>
+            <span className="chip bg-amber-100 text-amber-800" title="Điểm kinh nghiệm hôm nay / mục tiêu">⭐ {xpToday}/{p.settings.dailyGoal}</span></span>
             <NavLink to="/me" title="Cá nhân & cài đặt" className="hidden lg:inline-flex w-8 h-8 rounded-full bg-white border border-stone-200 items-center justify-center hover:border-brand">👤</NavLink>
           </div>
         </div>
