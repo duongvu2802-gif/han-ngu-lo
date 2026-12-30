@@ -5,7 +5,8 @@ import { toneExercises } from '../lib/exercises';
 import { markSyllable } from '../lib/pinyin';
 
 export interface PinyinItem { label: string; play?: string; note?: string }
-export interface PinyinSection { title: string; text: string; items?: PinyinItem[] }
+/** art: ids of sounds (content/articulation) to show with an animated mouth diagram. */
+export interface PinyinSection { title: string; text: string; items?: PinyinItem[]; art?: string[] }
 export interface PinyinLesson { id: string; title: string; goal: string; sections: PinyinSection[]; build: (syl: Record<string, string>) => Exercise[] }
 
 let n = 0; const id = () => `py${++n}`;
@@ -52,7 +53,7 @@ export const PINYIN_LESSONS: PinyinLesson[] = [
         { label: 'a', play: '啊', note: 'như "a"' }, { label: 'o', play: '喔', note: 'như "ô" hơi tròn môi (thường đi với b p m f: bo = "pua")' },
         { label: 'e', play: '饿', note: 'gần "ơ", lưỡi lùi sau' }, { label: 'i (yi)', play: '一', note: 'như "i", môi dẹt' },
         { label: 'u (wu)', play: '五', note: 'như "u", môi tròn chụm' }, { label: 'ü (yu)', play: '鱼', note: 'môi tròn như "u", lưỡi như "i"' },
-      ] },
+      ], art: ['a', 'o', 'e', 'i', 'u', 'yu'] },
     ],
     build: syl => [...discriminate(syl, [['yi', 'yu', 'wu'], ['e', 'a'], ['bo', 'ba', 'bi', 'bu'], ['nv', 'nu', 'ni'], ['lv', 'lu', 'li']], 10), ...toneExercises(syl, 4, ['yi', 'wu', 'yu', 'e']), ...speakItems([['鱼', 'cá'], ['一', 'một'], ['五', 'năm'], ['饿', 'đói']])],
   },
@@ -62,24 +63,24 @@ export const PINYIN_LESSONS: PinyinLesson[] = [
       { title: 'Bật hơi hay không?', text: 'Tiếng Trung phân biệt **không bật hơi** (b, d, g, j, zh, z) và **bật hơi** (p, t, k, q, ch, c). Đặt tờ giấy trước miệng: âm bật hơi làm giấy rung mạnh. **b** gần "p" tiếng Việt, **p** là "p" + luồng hơi; **d** gần "t", **t** gần "th".', items: [
         { label: 'b', play: '八', note: 'bā — gần "p", không bật hơi' }, { label: 'p', play: '怕', note: 'pà — bật hơi' }, { label: 'm', play: '妈', note: 'như "m"' }, { label: 'f', play: '发', note: 'như "ph"' },
         { label: 'd', play: '大', note: 'dà — gần "t", không bật hơi' }, { label: 't', play: '他', note: 'tā — gần "th", bật hơi' }, { label: 'n', play: '你', note: 'như "n"' }, { label: 'l', play: '来', note: 'như "l" — đừng lẫn với n' },
-      ] },
+      ], art: ['b', 'p', 'm', 'f', 'd', 't', 'n', 'l'] },
     ],
     build: syl => [...discriminate(syl, [['ba', 'pa'], ['bo', 'po'], ['bu', 'pu'], ['bi', 'pi'], ['da', 'ta'], ['du', 'tu'], ['de', 'te'], ['na', 'la'], ['nu', 'lu'], ['ni', 'li'], ['fa', 'ha'], ['fu', 'hu']], 12), ...typeItems([['八', 'bā', 'tám'], ['他', 'tā', 'anh ấy'], ['你', 'nǐ', 'bạn'], ['来', 'lái', 'đến']]), ...speakItems([['爸爸', 'bố'], ['朋友', 'bạn bè'], ['大', 'to'], ['他', 'anh ấy']])],
   },
   {
     id: 'p4', title: 'Thanh mẫu: g k h · j q x', goal: 'Phát âm đúng nhóm ngạc mềm và ngạc cứng',
     sections: [
-      { title: 'g k h', text: '**g** gần "c/k" (không bật hơi), **k** bật hơi mạnh, **h** cọ xát ở cuống họng, gần "kh" tiếng Việt.', items: [{ label: 'g', play: '哥' }, { label: 'k', play: '可' }, { label: 'h', play: '喝' }] },
-      { title: 'j q x', text: 'Mặt lưỡi áp vào ngạc cứng, môi dẹt. **j** gần "ch" mềm, **q** là j bật hơi (KHÔNG đọc "qu"), **x** gần "x" môi dẹt. Sau j q x chỉ có i hoặc ü (ü viết thành u: ju, qu, xu).', items: [{ label: 'j', play: '鸡' }, { label: 'q', play: '七' }, { label: 'x', play: '西' }, { label: 'ju', play: '句', note: 'đọc là jü' }, { label: 'qu', play: '去', note: 'đọc là qü' }, { label: 'xu', play: '需', note: 'đọc là xü' }] },
+      { title: 'g k h', text: '**g** gần "c/k" (không bật hơi), **k** bật hơi mạnh, **h** cọ xát ở cuống họng, gần "kh" tiếng Việt.', items: [{ label: 'g', play: '哥' }, { label: 'k', play: '可' }, { label: 'h', play: '喝' }], art: ['g', 'k', 'h'] },
+      { title: 'j q x', text: 'Mặt lưỡi áp vào ngạc cứng, môi dẹt. **j** gần "ch" mềm, **q** là j bật hơi (KHÔNG đọc "qu"), **x** gần "x" môi dẹt. Sau j q x chỉ có i hoặc ü (ü viết thành u: ju, qu, xu).', items: [{ label: 'j', play: '鸡' }, { label: 'q', play: '七' }, { label: 'x', play: '西' }, { label: 'ju', play: '句', note: 'đọc là jü' }, { label: 'qu', play: '去', note: 'đọc là qü' }, { label: 'xu', play: '需', note: 'đọc là xü' }], art: ['j', 'q', 'x', 'yu'] },
     ],
     build: syl => [...discriminate(syl, [['ga', 'ka', 'ha'], ['gu', 'ku', 'hu'], ['ge', 'ke', 'he'], ['ji', 'qi', 'xi'], ['jia', 'qia', 'xia'], ['jiu', 'qiu', 'xiu'], ['ju', 'qu', 'xu'], ['jian', 'qian', 'xian']], 12), mcq('Chữ 去 (đi) có pinyin "qù". Chữ u ở đây đọc là gì?', ['u (như tiếng Việt)', 'ü (u tròn môi, lưỡi như i)', 'ư', 'uy'], 1, 'Sau j, q, x, y thì u luôn đọc là ü.'), ...speakItems([['去', 'đi'], ['七', 'bảy'], ['喝', 'uống'], ['谢谢', 'cảm ơn']])],
   },
   {
     id: 'p5', title: 'Thanh mẫu: zh ch sh r · z c s', goal: 'Phân biệt âm uốn lưỡi và đầu lưỡi thẳng',
     sections: [
-      { title: 'Âm uốn lưỡi zh ch sh r', text: 'Cong đầu lưỡi lên chạm ngạc cứng. **zh** gần "tr" (không bật hơi), **ch** gần "tr" bật hơi, **sh** gần "s" nặng, **r** gần "r" nhẹ. Sau các âm này, **i** đọc gần "ư" (zhi, chi, shi, ri).', items: [{ label: 'zh', play: '知' }, { label: 'ch', play: '吃' }, { label: 'sh', play: '是' }, { label: 'r', play: '日' }] },
-      { title: 'Âm đầu lưỡi z c s', text: 'Đầu lưỡi thẳng, chạm sau răng trên. **z** ≈ "ts" không bật hơi, **c** ≈ "ts" bật hơi (không đọc là "c/k"!), **s** ≈ "x". Sau z c s, **i** cũng đọc gần "ư" (zi, ci, si).', items: [{ label: 'z', play: '字' }, { label: 'c', play: '次' }, { label: 's', play: '四' }] },
-      { title: 'Cặp dễ nhầm', text: 'shí (十 mười) ≠ sì (四 bốn) · zhū ≠ zū · chī ≠ cī · rè (热 nóng) ≠ lè (乐).' },
+      { title: 'Âm uốn lưỡi zh ch sh r', text: 'Cong đầu lưỡi lên chạm ngạc cứng. **zh** gần "tr" (không bật hơi), **ch** gần "tr" bật hơi, **sh** gần "s" nặng, **r** gần "r" nhẹ. Sau các âm này, **i** đọc gần "ư" (zhi, chi, shi, ri).', items: [{ label: 'zh', play: '知' }, { label: 'ch', play: '吃' }, { label: 'sh', play: '是' }, { label: 'r', play: '日' }], art: ['zh', 'ch', 'sh', 'r', 'i2'] },
+      { title: 'Âm đầu lưỡi z c s', text: 'Đầu lưỡi thẳng, chạm sau răng trên. **z** ≈ "ts" không bật hơi, **c** ≈ "ts" bật hơi (không đọc là "c/k"!), **s** ≈ "x". Sau z c s, **i** cũng đọc gần "ư" (zi, ci, si).', items: [{ label: 'z', play: '字' }, { label: 'c', play: '次' }, { label: 's', play: '四' }], art: ['z', 'c', 's'] },
+      { title: 'Cặp dễ nhầm', text: 'shí (十 mười) ≠ sì (四 bốn) · zhū ≠ zū · chī ≠ cī · rè (热 nóng) ≠ lè (乐). Bấm "Đặt cạnh nhau" để so vị trí lưỡi của 3 nhóm.', art: ['z', 'zh', 'j'] },
     ],
     build: syl => [...discriminate(syl, [['zhi', 'zi', 'ji'], ['chi', 'ci', 'qi'], ['shi', 'si', 'xi'], ['zhu', 'zu', 'ju'], ['chu', 'cu', 'qu'], ['shu', 'su', 'xu'], ['re', 'le'], ['zhang', 'zang'], ['chang', 'cang'], ['shang', 'sang']], 14), ...speakItems([['十', 'mười'], ['四', 'bốn'], ['吃饭', 'ăn cơm'], ['老师', 'thầy cô giáo'], ['热', 'nóng']])],
   },
@@ -101,7 +102,7 @@ export const PINYIN_LESSONS: PinyinLesson[] = [
         { label: 'an', play: '安' }, { label: 'ang', play: '昂' }, { label: 'en', play: '恩' }, { label: 'eng', play: '冷' },
         { label: 'in', play: '今' }, { label: 'ing', play: '京' }, { label: 'ong', play: '中', note: '≈ "ung"' }, { label: 'ian', play: '天', note: '≈ "iên"' },
         { label: 'uan', play: '晚' }, { label: 'un (uen)', play: '问' }, { label: 'üan', play: '远' }, { label: 'ün', play: '云' },
-      ] },
+      ], art: ['n-end', 'ng-end'] },
     ],
     build: syl => [...discriminate(syl, [['fan', 'fang'], ['man', 'mang'], ['chen', 'cheng'], ['men', 'meng'], ['jin', 'jing'], ['xin', 'xing'], ['lin', 'ling'], ['shan', 'shang'], ['tian', 'tiang', 'tan'], ['yuan', 'yun', 'yan']], 14), ...speakItems([['中国', 'Trung Quốc'], ['今天', 'hôm nay'], ['朋友', 'bạn'], ['电影', 'phim']])],
   },
@@ -130,7 +131,7 @@ export const PINYIN_LESSONS: PinyinLesson[] = [
       { title: 'Thanh 3 + thanh 3', text: 'Hai thanh 3 đứng liền nhau, thanh 3 thứ nhất đọc thành **thanh 2**: nǐ hǎo → **ní hǎo**; hěn hǎo → **hén hǎo**. (Pinyin vẫn viết dấu gốc.)', items: [{ label: 'nǐ hǎo', play: '你好' }, { label: 'hěn hǎo', play: '很好' }, { label: 'shuǐguǒ', play: '水果' }] },
       { title: 'Nửa thanh 3', text: 'Thanh 3 đứng trước thanh 1, 2, 4 hoặc thanh nhẹ chỉ đọc **nửa đầu** (thấp, trầm, không lên lại): hǎochī, lǎoshī, kěyǐ…' },
       { title: 'Biến điệu của 不 và 一', text: '**不 bù** trước thanh 4 đọc **bú**: bú shì (不是), bú qù (不去). **一 yī** trước thanh 4 đọc **yí** (一个 yí ge), trước thanh 1, 2, 3 đọc **yì** (一天 yì tiān); khi đếm số, đứng cuối thì giữ yī.', items: [{ label: 'bú shì', play: '不是' }, { label: 'bù hǎo', play: '不好' }, { label: 'yí ge', play: '一个' }, { label: 'yì tiān', play: '一天' }] },
-      { title: 'Thanh nhẹ & 儿化', text: 'Thanh nhẹ: trợ từ (吗, 呢, 的, 了), âm lặp (妈妈, 爸爸)… đọc ngắn và nhẹ. **儿化**: thêm "r" uốn lưỡi cuối âm tiết: 一点儿 yìdiǎnr, 哪儿 nǎr.' },
+      { title: 'Thanh nhẹ & 儿化', text: 'Thanh nhẹ: trợ từ (吗, 呢, 的, 了), âm lặp (妈妈, 爸爸)… đọc ngắn và nhẹ. **儿化**: thêm "r" uốn lưỡi cuối âm tiết: 一点儿 yìdiǎnr, 哪儿 nǎr.', art: ['er'] },
     ],
     build: () => shuffle([
       mcq('你好 thực tế đọc là?', ['nǐ hǎo', 'ní hǎo', 'nì hǎo', 'nǐ háo'], 1, 'Thanh 3 + thanh 3 → thanh 2 + thanh 3.'),

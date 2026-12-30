@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { isCorrect, type Display, type Exercise } from '../lib/exercises';
-import { normPinyin, samePinyin, stripTones } from '../lib/pinyin';
+import { normPinyin, samePinyin, splitSyllables, stripTones } from '../lib/pinyin';
 import { levenshtein, speak } from '../lib/speech';
-import { recordMistakes, undoMistake } from '../lib/store';
+import { recordMistakes, undoMistake, update, useProgress } from '../lib/store';
 import PronunciationTrainer from './Pronunciation';
 import { HanziBox, Pinyin, SpeakButton, ZhText } from './Han';
 
@@ -93,6 +93,7 @@ export function QuizRunner({ exercises, mode = 'practice', timeLimit, title, pas
         {title && <div className="font-semibold text-stone-700 truncate">{title}</div>}
         <div className="flex-1 h-2.5 bg-stone-200 rounded-full overflow-hidden"><div className="h-full bg-brand transition-all" style={{ width: `${(100 * pos) / queue.length}%` }} /></div>
         <div className="text-sm text-stone-500 tabular-nums">{pos + 1}/{queue.length}</div>
+        <PinyinToggle />
         {timeLimit ? <div className={`chip tabular-nums ${left < 60 ? 'bg-red-100 text-red-700' : 'bg-stone-100 text-stone-700'}`}>⏱ {Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}</div> : null}
       </div>
       <div key={ex.id + pos} className="card p-5 sm:p-7 pop">
@@ -224,6 +225,7 @@ function ChoiceView({ ex, answer, setAnswer, checked }: { ex: Extract<Exercise, 
     window.addEventListener('keydown', h); return () => window.removeEventListener('keydown', h);
   }, [ex, checked, setAnswer]);
   const short = ex.options.every(o => (o.zh?.length || 0) + (o.text?.length || 0) < 14);
+  const showPy = useProgress().settings.showPinyin;
   return (
     <div>
       {ex.context && <ContextView ctx={ex.context} />}
@@ -240,8 +242,8 @@ function ChoiceView({ ex, answer, setAnswer, checked }: { ex: Extract<Exercise, 
             className={`opt flex items-center gap-3 ${checked && i === ex.answer ? 'correct' : checked && answer === i ? 'wrong' : answer === i ? 'selected' : ''}`}>
             <span className="w-6 h-6 shrink-0 rounded-md bg-stone-100 text-stone-500 text-xs flex items-center justify-center">{i + 1}</span>
             <span className="min-w-0">
-              {o.zh && <span className="han text-2xl">{o.zh}</span>}
-              {o.py && checked && <span className="ml-2 text-sm"><Pinyin py={o.py} /></span>}
+              {o.zh && <ZhText text={o.zh} py={pySyl(o.zh, o.py)} size="text-2xl" />}
+              {o.py && checked && !showPy && <span className="ml-2 text-sm"><Pinyin py={o.py} /></span>}
               {o.text && <span className={o.zh ? 'block text-sm text-stone-500' : ''}>{o.text}</span>}
             </span>
           </button>
@@ -276,10 +278,10 @@ function FillView({ ex, answer, setAnswer, checked }: { ex: Extract<Exercise, { 
   return (
     <div>
       <div className="han text-3xl leading-loose text-center">
-        {before}
+        <ZhText text={before} size="text-3xl" />
         <input autoFocus disabled={checked} value={answer ?? ''} onChange={e => setAnswer(e.target.value)}
           className={`han text-3xl w-28 text-center border-b-4 outline-none bg-transparent mx-1 ${checked ? (ok ? 'border-green-500 text-green-700' : 'border-red-500 text-red-700') : 'border-brand'}`} />
-        {after}
+        <ZhText text={after ?? ''} size="text-3xl" />
       </div>
       {ex.vi && <div className="text-center text-stone-500 mt-2">{ex.vi}</div>}
       <div className="text-center text-xs text-stone-400 mt-3">Gõ chữ Hán bằng bộ gõ tiếng Trung (pinyin) của máy, rồi nhấn Kiểm tra.</div>
@@ -296,13 +298,13 @@ function OrderView({ ex, setAnswer, checked }: { ex: Extract<Exercise, { kind: '
       {ex.vi && <div className="text-center text-stone-600 mb-4">“{ex.vi}”</div>}
       <div className="min-h-16 border-b-2 border-dashed border-stone-300 flex flex-wrap gap-2 justify-center items-end pb-3 mb-4">
         {chosen.map((pi, k) => (
-          <button key={k} disabled={checked} onClick={() => setChosen(c => c.filter((_, j) => j !== k))} className="han text-2xl px-3 py-1.5 rounded-lg bg-brand-soft border border-red-200">{ex.pieces[pi]}</button>
+          <button key={k} disabled={checked} onClick={() => setChosen(c => c.filter((_, j) => j !== k))} className="px-3 py-0.5 rounded-lg bg-brand-soft border border-red-200"><ZhText text={ex.pieces[pi]} /></button>
         ))}
       </div>
       <div className="flex flex-wrap gap-2 justify-center">
         {ex.pieces.map((p, i) => (
-          <button key={i} disabled={checked || chosen.includes(i)} onClick={() => setChosen(c => [...c, i])}
-            className={`han text-2xl px-3 py-1.5 rounded-lg border ${chosen.includes(i) ? 'opacity-25 border-stone-200' : 'bg-white border-stone-300 hover:border-stone-500'}`}>{p}</button>
+          <button key={i} data-piece disabled={checked || chosen.includes(i)} onClick={() => setChosen(c => [...c, i])}
+            className={`px-3 py-0.5 rounded-lg border ${chosen.includes(i) ? 'opacity-25 border-stone-200' : 'bg-white border-stone-300 hover:border-stone-500'}`}><ZhText text={p} /></button>
         ))}
       </div>
     </div>
@@ -396,5 +398,22 @@ function DictationView({ ex, setAnswer, checked }: { ex: Extract<Exercise, { kin
         </div>
       )}
     </div>
+  );
+}
+
+/** Per-character pinyin from a word's stored reading, when it lines up with the characters. */
+function pySyl(zh: string, py?: string) {
+  if (!py) return undefined;
+  const syl = splitSyllables(py.split(/[|,]/)[0].trim());
+  return syl.length === [...zh].length ? syl : undefined;
+}
+
+/** Quick on/off switch for ruby pinyin inside a quiz (same setting as the Cá nhân page). */
+function PinyinToggle() {
+  const on = useProgress().settings.showPinyin;
+  return (
+    <button type="button" title={on ? 'Ẩn pinyin trên chữ Hán' : 'Hiện pinyin trên chữ Hán'} aria-pressed={on}
+      onClick={() => update(d => { d.settings.showPinyin = !d.settings.showPinyin; })}
+      className={`chip shrink-0 border ${on ? 'bg-brand-soft text-brand border-red-200' : 'bg-white text-stone-500 border-stone-300'}`}>拼 Pinyin {on ? 'bật' : 'tắt'}</button>
   );
 }

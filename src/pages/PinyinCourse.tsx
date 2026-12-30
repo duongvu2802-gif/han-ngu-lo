@@ -10,6 +10,7 @@ import { PageTitle } from '../components/Layout';
 import { RichText } from '../components/GrammarCard';
 import { QuizRunner } from '../components/Quiz';
 import PronunciationTrainer from '../components/Pronunciation';
+import { ArticulationAtlas, ArticulationBox } from '../components/Articulation';
 
 export default function PinyinCourse() {
   const p = useProgress();
@@ -26,6 +27,11 @@ export default function PinyinCourse() {
             </Link>
           );
         })}
+      </div>
+      <div className="card p-5 mt-6" id="khau-hinh">
+        <h2 className="font-bold text-lg mb-1">👄 Khẩu hình miệng & vị trí lưỡi</h2>
+        <p className="text-sm text-stone-600 mb-3">Hình mặt cắt miệng cho từng âm: lưỡi đặt ở đâu, môi tròn hay dẹt, hơi ra miệng hay mũi, có bật hơi không. Bấm <b>▶ Xem động tác</b> để xem đoạn diễn hoạt kèm tiếng đọc; bật <b>🐢 Chậm</b> để xem kỹ.</p>
+        <ArticulationAtlas />
       </div>
       <div className="card p-5 mt-6">
         <h2 className="font-bold text-lg mb-2">Phòng luyện thanh điệu</h2>
@@ -70,6 +76,7 @@ export function PinyinLessonPage() {
             <section key={i} className="card p-5">
               <h2 className="font-bold text-lg mb-1">{s.title}</h2>
               <RichText text={s.text} />
+              {s.art && <ArticulationBox ids={s.art} />}
               {s.items && (
                 <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2 mt-3">
                   {s.items.map((it, k) => (

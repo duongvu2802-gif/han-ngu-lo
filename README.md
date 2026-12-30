@@ -11,6 +11,8 @@ Web học tiếng Trung từ HSK 1 đến HSK 7–9 theo chuẩn **HSK 3.0 (GF00
 - **Cài như ứng dụng & học offline** (PWA): service worker `sw/sw.js`, tải trước toàn bộ dữ liệu ở trang Cá nhân.
 - **Ôn tập lặp lại ngắt quãng** (FSRS), luyện viết chữ (hanzi-writer), nghe – chép chính tả, luyện thanh điệu.
 - **Chấm phát âm** bằng micro: nhận dạng giọng nói và phân tích cao độ thanh điệu.
+- **Khẩu hình & vị trí lưỡi**: hình mặt cắt miệng có diễn hoạt cho 31 âm (21 thanh mẫu, nguyên âm, -n/-ng), kèm tiếng đọc, chế độ chậm và so sánh các cặp dễ nhầm (`src/lib/mouth.ts`, `src/content/articulation.ts`).
+- **Pinyin trong bài kiểm tra**: lựa chọn, câu sắp xếp, câu điền từ đều hiện pinyin; bật/tắt nhanh bằng nút "拼 Pinyin" khi làm bài.
 - **Từ điển** Trung – Việt, khoảng 20.700 câu ví dụ có dịch tiếng Việt.
 
 ## Chạy trên máy
