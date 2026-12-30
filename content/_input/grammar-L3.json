@@ -1,0 +1,650 @@
+[
+ {
+  "no": 131,
+  "level": 3,
+  "group": "语素",
+  "category": "前缀",
+  "details": "第-、老-、小-",
+  "content": ""
+ },
+ {
+  "no": 132,
+  "level": 3,
+  "group": "语素",
+  "category": "后缀",
+  "details": "-儿、-家、-们、-头、-子",
+  "content": ""
+ },
+ {
+  "no": 133,
+  "level": 3,
+  "group": "词类",
+  "category": "动词",
+  "details": "能愿动词",
+  "content": "敢"
+ },
+ {
+  "no": 134,
+  "level": 3,
+  "group": "词类",
+  "category": "动词",
+  "details": "能愿动词",
+  "content": "需要"
+ },
+ {
+  "no": 135,
+  "level": 3,
+  "group": "词类",
+  "category": "动词",
+  "details": "离合词",
+  "content": "动宾式离合词：帮忙、点头、放假、干杯、见面、结婚、看病、睡觉、洗澡、理发、说话"
+ },
+ {
+  "no": 136,
+  "level": 3,
+  "group": "词类",
+  "category": "动词",
+  "details": "离合词",
+  "content": "动补式离合词：打开、看见、离开、完成"
+ },
+ {
+  "no": 137,
+  "level": 3,
+  "group": "词类",
+  "category": "代词",
+  "details": "疑问代词",
+  "content": "疑问代词的非疑问用法 \n（1）任指用法 \n①疑问代词+都……②疑问代词……疑问代词……（2）不定指用法"
+ },
+ {
+  "no": 138,
+  "level": 3,
+  "group": "词类",
+  "category": "代词",
+  "details": "指示代词",
+  "content": "各、各位、各种、每、任何"
+ },
+ {
+  "no": 139,
+  "level": 3,
+  "group": "词类",
+  "category": "量词",
+  "details": "名量词",
+  "content": "把、行、架、群、束、双、台、张、支、只、种"
+ },
+ {
+  "no": 140,
+  "level": 3,
+  "group": "词类",
+  "category": "量词",
+  "details": "动量词",
+  "content": "顿、口、眼"
+ },
+ {
+  "no": 141,
+  "level": 3,
+  "group": "词类",
+  "category": "量词",
+  "details": "量词重叠",
+  "content": "量词重叠：AA"
+ },
+ {
+  "no": 142,
+  "level": 3,
+  "group": "词类",
+  "category": "副词",
+  "details": "程度副词",
+  "content": "比较、更加、还3、相当"
+ },
+ {
+  "no": 143,
+  "level": 3,
+  "group": "词类",
+  "category": "副词",
+  "details": "范围、协同副词",
+  "content": "光、仅、仅仅、就3、至少"
+ },
+ {
+  "no": 144,
+  "level": 3,
+  "group": "词类",
+  "category": "副词",
+  "details": "时间副词",
+  "content": "本来、才2、曾经、从来、赶紧、赶快、立刻、连忙、始终、已、早已"
+ },
+ {
+  "no": 145,
+  "level": 3,
+  "group": "词类",
+  "category": "副词",
+  "details": "频率、重复副词",
+  "content": "通常、往往、总、总是"
+ },
+ {
+  "no": 146,
+  "level": 3,
+  "group": "词类",
+  "category": "副词",
+  "details": "关联副词",
+  "content": "再2"
+ },
+ {
+  "no": 147,
+  "level": 3,
+  "group": "词类",
+  "category": "副词",
+  "details": "方式副词",
+  "content": "互相、尽量、亲自、相互"
+ },
+ {
+  "no": 148,
+  "level": 3,
+  "group": "词类",
+  "category": "副词",
+  "details": "情态副词",
+  "content": "大概、恐怕"
+ },
+ {
+  "no": 149,
+  "level": 3,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "白、并1、当然、到底、反正、根本、果然、简直、绝对、难道、其实、千万、确实、只好、终于"
+ },
+ {
+  "no": 150,
+  "level": 3,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出时间、处所",
+  "content": "由1"
+ },
+ {
+  "no": 151,
+  "level": 3,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出时间、处所",
+  "content": "自从"
+ },
+ {
+  "no": 152,
+  "level": 3,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出方向、路径",
+  "content": "朝"
+ },
+ {
+  "no": 153,
+  "level": 3,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出对象",
+  "content": "为2"
+ },
+ {
+  "no": 154,
+  "level": 3,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出对象",
+  "content": "向2"
+ },
+ {
+  "no": 155,
+  "level": 3,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出目的、原因",
+  "content": "由于1、因为"
+ },
+ {
+  "no": 156,
+  "level": 3,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出目的、原因",
+  "content": "为了"
+ },
+ {
+  "no": 157,
+  "level": 3,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出施事、受事",
+  "content": "把、被、叫、让"
+ },
+ {
+  "no": 158,
+  "level": 3,
+  "group": "词类",
+  "category": "介词",
+  "details": "表示排除",
+  "content": "除了"
+ },
+ {
+  "no": 159,
+  "level": 3,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出凭借、依据",
+  "content": "按、按照"
+ },
+ {
+  "no": 160,
+  "level": 3,
+  "group": "词类",
+  "category": "连词",
+  "details": "连接分句或句子",
+  "content": "并且、不光、不仅、另外、要是、因此、由于2、只有"
+ },
+ {
+  "no": 161,
+  "level": 3,
+  "group": "词类",
+  "category": "拟声词",
+  "details": "哈哈",
+  "content": ""
+ },
+ {
+  "no": 162,
+  "level": 3,
+  "group": "短语",
+  "category": "结构类型",
+  "details": "其他结构类型",
+  "content": "其他结构类型2：（1）介宾短语（2）方位短语（3）兼语短语（4）同位短语"
+ },
+ {
+  "no": 163,
+  "level": 3,
+  "group": "短语",
+  "category": "结构类型",
+  "details": "数量重叠：数词+量词+数词+量词",
+  "content": ""
+ },
+ {
+  "no": 164,
+  "level": 3,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "不A不B"
+ },
+ {
+  "no": 165,
+  "level": 3,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "看起来"
+ },
+ {
+  "no": 166,
+  "level": 3,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "看上去"
+ },
+ {
+  "no": 167,
+  "level": 3,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "有的是"
+ },
+ {
+  "no": 168,
+  "level": 3,
+  "group": "固定格式",
+  "category": "除了……（以外），……还/也/都……",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 169,
+  "level": 3,
+  "group": "固定格式",
+  "category": "从……起",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 170,
+  "level": 3,
+  "group": "固定格式",
+  "category": "对……来说",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 171,
+  "level": 3,
+  "group": "固定格式",
+  "category": "一……也/都+不/没……",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 172,
+  "level": 3,
+  "group": "固定格式",
+  "category": "越……越……",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 173,
+  "level": 3,
+  "group": "句子成分",
+  "category": "主语",
+  "details": "动词或动词性短语、形容词或形容词性短语作主语",
+  "content": ""
+ },
+ {
+  "no": 174,
+  "level": 3,
+  "group": "句子成分",
+  "category": "宾语",
+  "details": "动词或动词性短语、形容词或形容词性短语和主谓短语作宾语",
+  "content": ""
+ },
+ {
+  "no": 175,
+  "level": 3,
+  "group": "句子成分",
+  "category": "定语",
+  "details": "动词或动词性短语、主谓短语作定语",
+  "content": ""
+ },
+ {
+  "no": 176,
+  "level": 3,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "结果补语",
+  "content": "结果补语2：动词+到/住/走"
+ },
+ {
+  "no": 177,
+  "level": 3,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "趋向补语",
+  "content": "趋向补语2 \n复合趋向补语的趋向意义用法：动词+出来/出去/过来/过去/回来/回去/进来/进去/ 起来/上来/上去/下来/下去"
+ },
+ {
+  "no": 178,
+  "level": 3,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "可能补语",
+  "content": "可能补语1：动词+得/不+动词/形容词；动词+得/不+了"
+ },
+ {
+  "no": 179,
+  "level": 3,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "程度补语",
+  "content": "程度补语1：形容词/心理动词+得很/极了/死了"
+ },
+ {
+  "no": 180,
+  "level": 3,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "数量补语",
+  "content": "数量补语 3（动词+动量补语）：宾语和动量补语共现"
+ },
+ {
+  "no": 181,
+  "level": 3,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "数量补语",
+  "content": "数量补语4（动词+时量补语）：表示动作持续的时间"
+ },
+ {
+  "no": 182,
+  "level": 3,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "数量补语",
+  "content": "数量补语5（动词+时量补语）：表示动作结束后到某个时间点的间隔时间"
+ },
+ {
+  "no": 183,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "句型",
+  "details": "单句",
+  "content": "主谓句4：主谓谓语句"
+ },
+ {
+  "no": 184,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "“把”字句",
+  "content": "“把”字句1：表处置 \n（1）主语+把+宾语+动词+在/到+处所（2）主语+把+宾语1 +动词（+给）+宾语2（3）主语+把+宾语+动词+结果补语/趋向补语/状态补语"
+ },
+ {
+  "no": 185,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "被动句",
+  "content": "被动句1：主语+被/叫/让+宾语+动词+其他成分"
+ },
+ {
+  "no": 186,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "连动句",
+  "content": "连动句2： \n（1）前一动作是后一动作的方式（2）后一动作是前一动作的目的"
+ },
+ {
+  "no": 187,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "兼语句",
+  "content": "兼语句1 \n表使令：主语+叫/派/请/让……+宾语1 +动词+宾语2"
+ },
+ {
+  "no": 188,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "比较句",
+  "content": "比较句4： \n（1）A比B +动词+得+形容词 \n（2）A不比B +形容词 \n（3）A +动词+得+比+ B +形容词 \n（4）A比B +多/少/早/晚+动词+数量短语"
+ },
+ {
+  "no": 189,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "重动句",
+  "content": "主语+动词+宾语+动词+补语"
+ },
+ {
+  "no": 190,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "并列复句",
+  "content": "（也）……，也……"
+ },
+ {
+  "no": 191,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "并列复句",
+  "content": "一会儿……，一会儿……"
+ },
+ {
+  "no": 192,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "并列复句",
+  "content": "一方面……，另一方面……"
+ },
+ {
+  "no": 193,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "并列复句",
+  "content": "又……，又……"
+ },
+ {
+  "no": 194,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "承接复句",
+  "content": "首先……，然后……"
+ },
+ {
+  "no": 195,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "递进复句",
+  "content": "……，并且……"
+ },
+ {
+  "no": 196,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "递进复句",
+  "content": "不仅/不光……，还/而且……"
+ },
+ {
+  "no": 197,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "选择复句",
+  "content": "不是……，就是……"
+ },
+ {
+  "no": 198,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "转折复句",
+  "content": "……X是X，就是/不过……"
+ },
+ {
+  "no": 199,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "假设复句",
+  "content": "要是……，就……"
+ },
+ {
+  "no": 200,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "条件复句",
+  "content": "只有……，才……"
+ },
+ {
+  "no": 201,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "因果复句",
+  "content": "（由于）……，所以/因此……"
+ },
+ {
+  "no": 202,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "目的复句",
+  "content": "为了……，……"
+ },
+ {
+  "no": 203,
+  "level": 3,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "紧缩复句",
+  "content": "……了……（就）……"
+ },
+ {
+  "no": 204,
+  "level": 3,
+  "group": "特殊表达法",
+  "category": "数的表示法",
+  "details": "概数表示法2： \n（1）用“大概、大约、几”表示概数（2）相邻数词连用表示概数（3）用“左右、前后”表示概数",
+  "content": ""
+ },
+ {
+  "no": 205,
+  "level": 3,
+  "group": "强调的方法",
+  "category": "用“一点儿也不……”表示强调",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 206,
+  "level": 3,
+  "group": "强调的方法",
+  "category": "用反问句表示强调 \n反问句1：不是……吗？/难道……吗？",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 207,
+  "level": 3,
+  "group": "强调的方法",
+  "category": "用“是”表示强调",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 208,
+  "level": 3,
+  "group": "提问的方法",
+  "category": "用疑问语调表示疑问",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 209,
+  "level": 3,
+  "group": "口语格式",
+  "category": "都……了",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 210,
+  "level": 3,
+  "group": "口语格式",
+  "category": "X就X（点儿）吧",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 211,
+  "level": 3,
+  "group": "口语格式",
+  "category": "X什么（啊）",
+  "details": "",
+  "content": ""
+ }
+]

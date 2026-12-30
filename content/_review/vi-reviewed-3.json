@@ -1,0 +1,2539 @@
+{
+ "L3-0544": [
+  "(lượng từ) kỳ, số — cho số báo, tạp chí, khóa học",
+  "thời kỳ, giai đoạn",
+  "kỳ hạn, thời hạn"
+ ],
+ "L3-0598": [
+  "bổ nhiệm, giao cho",
+  "đảm nhiệm, giữ (chức vụ)",
+  "mặc cho, để mặc"
+ ],
+ "L3-0599": [
+  "(liên từ) bất kể, dù (… cũng)",
+  "mặc cho, để mặc"
+ ],
+ "L3-0688": [
+  "chết",
+  "cứng nhắc, không linh hoạt",
+  "(sau động từ, tính từ) cực kỳ, … chết đi được",
+  "bế tắc, không lối thoát"
+ ],
+ "L3-0310": [
+  "sống, còn sống",
+  "sinh động, linh hoạt",
+  "công việc, việc làm (khẩu ngữ)"
+ ],
+ "L3-0675": [
+  "nhận, tiếp nhận",
+  "chịu, bị (phê bình, tổn thất…)",
+  "chịu đựng, chịu được"
+ ],
+ "L3-0230": [
+  "cá nhân",
+  "bản thân, riêng mình"
+ ],
+ "L3-0472": [
+  "con ngựa",
+  "quân mã (cờ tướng, cờ vua)"
+ ],
+ "L3-0408": [
+  "bắt đầu, khởi đầu",
+  "lúc đầu, giai đoạn đầu"
+ ],
+ "L3-0964": [
+  "(phó từ) luôn luôn, lúc nào cũng",
+  "(phó từ) dù sao, rốt cuộc, cuối cùng (cũng)",
+  "tổng, chung, toàn bộ"
+ ],
+ "L3-0355": [
+  "(giới từ) bị, được — dẫn ra chủ thể trong câu bị động",
+  "gọi, kêu, bảo"
+ ],
+ "L3-0884": [
+  "(giới từ) theo, dựa theo",
+  "chiếu, rọi, soi",
+  "chụp (ảnh)",
+  "soi (gương)"
+ ],
+ "L3-0906": [
+  "thẳng",
+  "thẳng thắn, ngay thẳng",
+  "làm thẳng, duỗi thẳng",
+  "(phó từ) cứ, mãi, liên tục"
+ ],
+ "L3-0394": [
+  "(liên từ) cho dù, dù (… cũng)",
+  "chính là, đúng là",
+  "chỉ là, chỉ có điều"
+ ],
+ "L3-0859": [
+  "bơi",
+  "đi chơi, du ngoạn"
+ ],
+ "L3-0872": [
+  "hẹn, hẹn gặp",
+  "mời",
+  "(phó từ) khoảng, chừng",
+  "ước định, giao ước"
+ ],
+ "L3-0487": [
+  "gạo",
+  "mét (đơn vị đo chiều dài)"
+ ],
+ "L3-0771": [
+  "hy vọng, mong muốn",
+  "niềm hy vọng, điều mong ước"
+ ],
+ "L3-0009": [
+  "(phó từ) uổng công, vô ích",
+  "(phó từ) không mất tiền, miễn phí",
+  "trắng, màu trắng"
+ ],
+ "L3-0391": [
+  "lâu, lâu dài"
+ ],
+ "L3-0883": [
+  "(lượng từ) tờ, tấm, cái — cho vật phẳng (giấy, bàn, giường)",
+  "mở ra, giương ra",
+  "bày ra, trải ra"
+ ],
+ "L3-0176": [
+  "xảy ra, phát sinh, diễn ra"
+ ],
+ "L3-0206": [
+  "cha, bố, phụ thân"
+ ],
+ "L3-0600": [
+  "bất kỳ, bất cứ"
+ ],
+ "L3-0420": [
+  "trống, rỗng, không có gì",
+  "(phó từ) uổng, suông, vô ích",
+  "bầu trời, không trung"
+ ],
+ "L3-0067": [
+  "bộ (cơ quan chính phủ)",
+  "phòng, ban, bộ phận",
+  "(lượng từ) bộ — cho phim, sách, tác phẩm",
+  "(lượng từ) chiếc — cho máy móc, điện thoại"
+ ],
+ "L3-0539": [
+  "quả táo"
+ ],
+ "L3-0016": [
+  "bảo vệ, giữ gìn",
+  "đảm bảo, bảo đảm",
+  "giữ, duy trì"
+ ],
+ "L3-0954": [
+  "chính xác, đúng, chuẩn",
+  "(phó từ) chắc chắn, nhất định",
+  "sắp trở thành (cô dâu, con rể…)"
+ ],
+ "L3-0653": [
+  "thế giới"
+ ],
+ "L3-0694": [
+  "nói chuyện, trò chuyện",
+  "bàn bạc, thảo luận"
+ ],
+ "L3-0966": [
+  "luôn luôn, lúc nào cũng"
+ ],
+ "L3-0066": [
+  "bước, bước chân",
+  "bước, giai đoạn (trong quá trình)",
+  "(lượng từ) bước — cho bước đi, nước cờ",
+  "tình trạng, mức độ"
+ ],
+ "L3-0521": [
+  "(phó từ) e rằng, có lẽ",
+  "sợ, e ngại",
+  "lo, lo lắng"
+ ],
+ "L3-0610": [
+  "làm bị thương, làm tổn thương",
+  "vết thương, thương tích"
+ ],
+ "L3-0052": [
+  "(phó từ) hoàn toàn (không), (chẳng) hề — nhấn mạnh phủ định",
+  "(liên từ) và, đồng thời, hơn nữa",
+  "(phó từ) cùng, đồng thời"
+ ],
+ "L3-0650": [
+  "khiến, làm cho",
+  "sử dụng, dùng",
+  "sai, phái (ai làm gì)"
+ ],
+ "L3-0693": [
+  "bục, đài, sân khấu",
+  "(lượng từ) cái, chiếc — cho máy móc, thiết bị",
+  "(lượng từ) vở, buổi — cho buổi biểu diễn",
+  "đài (phát thanh, truyền hình)"
+ ],
+ "L3-0343": [
+  "xây dựng, xây",
+  "thành lập, lập nên"
+ ],
+ "L3-0854": [
+  "(giới từ) do, bởi — chỉ người thực hiện",
+  "(giới từ) từ — chỉ điểm xuất phát",
+  "(giới từ) do, vì — chỉ nguyên nhân",
+  "qua, theo (đường nào)"
+ ],
+ "L3-0096": [
+  "thành phố, thành thị",
+  "tường thành, thành"
+ ],
+ "L3-0170": [
+  "(lượng từ) bữa — cho bữa ăn",
+  "(lượng từ) trận, lần — cho việc mắng, đánh",
+  "ngừng, dừng lại"
+ ],
+ "L3-0930": [
+  "đồng hồ (treo tường, để bàn)",
+  "chuông",
+  "giờ, phút (chỉ thời gian, như “ba giờ”)"
+ ],
+ "L3-0728": [
+  "hình vẽ, bức tranh",
+  "sơ đồ, biểu đồ, bản đồ",
+  "mưu cầu, toan tính"
+ ],
+ "L3-0889": [
+  "cả, toàn bộ, nguyên",
+  "chẵn, đúng (giờ, số tiền)",
+  "ngăn nắp, chỉnh tề",
+  "sửa, sửa chữa, chỉnh đốn"
+ ],
+ "L3-0772": [
+  "khoa (trường đại học)",
+  "hệ thống, hệ"
+ ],
+ "L3-0286": [
+  "khép, nhắm, đóng lại",
+  "hợp lại, kết hợp, cùng nhau",
+  "phù hợp, hợp với",
+  "bằng, tương đương"
+ ],
+ "L3-0411": [
+  "trông có vẻ, xem ra, dường như"
+ ],
+ "L3-0405": [
+  "cà phê"
+ ],
+ "L3-0024": [
+  "báo, tờ báo",
+  "báo cáo, thông báo",
+  "đăng ký (dự thi, học)",
+  "báo đáp, đền đáp"
+ ],
+ "L3-0666": [
+  "phòng, buồng",
+  "phòng (đơn vị công tác)"
+ ],
+ "L3-0773": [
+  "xuống, đi xuống (hướng về người nói)",
+  "(sau động từ) xuống — chỉ hướng từ cao xuống thấp",
+  "(sau động từ) lại — chỉ kết quả cố định, lưu giữ",
+  "(sau động từ, tính từ) dần, tiếp — chỉ sự kéo dài"
+ ],
+ "L3-0861": [
+  "bơi, bơi lội",
+  "môn bơi lội"
+ ],
+ "L3-0268": [
+  "(phó từ) chỉ, chỉ riêng",
+  "ánh sáng",
+  "hết sạch, không còn gì",
+  "sáng bóng, nhẵn"
+ ],
+ "L3-0505": [
+  "trong, bên trong",
+  "nội bộ, nội"
+ ],
+ "L3-0515": [
+  "con bò, trâu bò",
+  "(khẩu ngữ) giỏi, đỉnh, siêu"
+ ],
+ "L3-0496": [
+  "mẹ, mẫu thân"
+ ],
+ "L3-0131": [
+  "thay, thay thế, thay mặt",
+  "thế hệ, đời",
+  "thời đại, triều đại"
+ ],
+ "L3-0757": [
+  "(giới từ) để, nhằm, vì — chỉ mục đích"
+ ],
+ "L3-0401": [
+  "quyết định, định (làm gì)",
+  "sự quyết định, quyết định",
+  "quyết định, chi phối (cái gì)"
+ ],
+ "L3-0824": [
+  "khói",
+  "thuốc lá",
+  "sương mù, hơi"
+ ],
+ "L3-0266": [
+  "quản lý, phụ trách",
+  "trông nom, chăm sóc",
+  "can thiệp, để ý đến, lo"
+ ],
+ "L3-0194": [
+  "phí, chi phí",
+  "tốn, tiêu tốn",
+  "hao, lãng phí"
+ ],
+ "L3-0368": [
+  "vàng (kim loại)",
+  "kim loại",
+  "tiền bạc",
+  "màu vàng kim"
+ ],
+ "L3-0097": [
+  "thành phố, đô thị"
+ ],
+ "L3-0914": [
+  "(phó từ) chỉ, chỉ là",
+  "(liên từ) chỉ có điều, có điều, nhưng"
+ ],
+ "L3-0555": [
+  "mạnh, mạnh mẽ",
+  "giỏi, tốt hơn, hơn",
+  "kiên cường, cứng cỏi"
+ ],
+ "L3-0205": [
+  "cha mẹ, bố mẹ"
+ ],
+ "L3-0089": [
+  "thành công",
+  "sự thành công"
+ ],
+ "L3-0526": [
+  "cử, phái (người đi làm gì)",
+  "phái, trường phái, phe"
+ ],
+ "L3-0826": [
+  "diễn, biểu diễn",
+  "đóng (vai)",
+  "diễn biến, phát triển"
+ ],
+ "L3-0916": [
+  "chỉ, trỏ (vào)",
+  "chỉ, ám chỉ, nói đến",
+  "trông cậy, dựa vào",
+  "ngón tay"
+ ],
+ "L3-0605": [
+  "dễ, dễ dàng",
+  "dễ (xảy ra), có khả năng"
+ ],
+ "L3-0364": [
+  "kết hôn, cưới"
+ ],
+ "L3-0690": [
+  "theo, đi theo",
+  "tùy, tùy theo",
+  "mặc, để mặc, tùy ý"
+ ],
+ "L3-0898": [
+  "giấy chứng nhận, chứng chỉ, thẻ",
+  "chứng cứ, bằng chứng",
+  "chứng minh"
+ ],
+ "L3-0570": [
+  "khu, khu vực, vùng",
+  "quận (đơn vị hành chính)"
+ ],
+ "L3-0902": [
+  "(lượng từ) cây, chiếc — cho bút, thuốc lá, vật dài",
+  "(lượng từ) đội, đoàn — cho đội ngũ",
+  "(lượng từ) bài — cho bài hát, bản nhạc",
+  "chống, đỡ; chi (tiền)"
+ ],
+ "L3-0835": [
+  "tất cả, hết thảy, mọi thứ",
+  "mọi, toàn bộ"
+ ],
+ "L3-0887": [
+  "tranh, giành",
+  "tranh cãi, cãi nhau",
+  "đua tranh, thi đua"
+ ],
+ "L3-0447": [
+  "nối, liền, liên kết",
+  "(phó từ) liên tiếp, liền",
+  "ngay cả, kể cả (… cũng, đều)",
+  "kèm theo, bao gồm"
+ ],
+ "L3-0121": [
+  "gửi (tiền, đồ)",
+  "lưu, lưu trữ, cất giữ",
+  "tồn tại"
+ ],
+ "L3-0877": [
+  "làm, chế tạo, sản xuất",
+  "xây dựng",
+  "bịa, đặt điều",
+  "đặt (câu)"
+ ],
+ "L3-0211": [
+  "giàu, giàu có",
+  "phong phú, dồi dào"
+ ],
+ "L3-0426": [
+  "buồn ngủ",
+  "khó khăn, khốn đốn",
+  "vây hãm, bao vây"
+ ],
+ "L3-0435": [
+  "loại, kiểu, hạng",
+  "(lượng từ) loại — cho các loại sự vật",
+  "giống, tương tự"
+ ],
+ "L3-0813": [
+  "sửa, sửa chữa",
+  "xây dựng, làm (đường, cầu)",
+  "tu sửa, chỉnh sửa",
+  "học, tu dưỡng"
+ ],
+ "L3-0722": [
+  "đau, nhức",
+  "đau buồn, đau khổ",
+  "(phó từ) thỏa thích, hết sức"
+ ],
+ "L3-0710": [
+  "nhảy",
+  "đập (tim), giật",
+  "nhảy qua, bỏ qua"
+ ],
+ "L3-0117": [
+  "(phó từ) từ trước đến nay, xưa nay",
+  "(dùng trong phủ định) chưa bao giờ, không bao giờ"
+ ],
+ "L3-0215": [
+  "đuổi kịp, bắt kịp",
+  "vội, gấp, kịp (làm gì)",
+  "đuổi đi, xua",
+  "nhân (dịp), gặp (lúc)"
+ ],
+ "L3-0347": [
+  "đề nghị, kiến nghị, đề xuất",
+  "lời đề nghị, kiến nghị"
+ ],
+ "L3-0207": [
+  "trả (tiền), thanh toán",
+  "giao cho, giao phó"
+ ],
+ "L3-0849": [
+  "thắng, giành thắng lợi",
+  "được, kiếm được (lời)"
+ ],
+ "L3-0915": [
+  "(liên từ) chỉ có … (mới …) — nêu điều kiện duy nhất",
+  "chỉ có, chỉ còn"
+ ],
+ "L3-0390": [
+  "yên tĩnh, im lặng",
+  "tĩnh, đứng yên",
+  "làm cho yên, lắng"
+ ],
+ "L3-0685": [
+  "(lượng từ) đôi — cho vật đi theo cặp (giày, đũa)",
+  "đôi, kép, hai",
+  "chẵn (số)"
+ ],
+ "L3-0204": [
+  "phúc, hạnh phúc, may mắn"
+ ],
+ "L3-0949": [
+  "chuyển, chuyển sang",
+  "quay, rẽ (hướng)",
+  "chuyển, chuyển tiếp (thư, tin)",
+  "chia sẻ (bài đăng trên mạng)"
+ ],
+ "L3-0791": [
+  "thơm",
+  "ngon (miệng)",
+  "(ăn) ngon lành, (ngủ) say"
+ ],
+ "L3-0014": [
+  "tấm, ván, bảng (vật phẳng cứng)",
+  "nhịp, phách (âm nhạc)",
+  "cứng nhắc, cứng đờ"
+ ],
+ "L3-0109": [
+  "truyền, chuyền (cho nhau)",
+  "lan truyền, đồn",
+  "lây, lây nhiễm",
+  "truyền lại (đời sau)"
+ ],
+ "L3-0606": [
+  "thế nào, như thế nào, ra sao",
+  "làm sao, làm thế nào"
+ ],
+ "L3-0486": [
+  "mê, say mê",
+  "lạc (đường)",
+  "mê muội, mơ hồ",
+  "người hâm mộ, người mê (cái gì)"
+ ],
+ "L3-0721": [
+  "đồng ý, tán thành"
+ ],
+ "L3-0337": [
+  "(lượng từ) chiếc — cho máy bay, đàn dương cầm, máy móc",
+  "giá, khung, giá đỡ",
+  "dựng, bắc (cầu, thang)"
+ ],
+ "L3-0308": [
+  "cuộc họp, hội nghị"
+ ],
+ "L3-0373": [
+  "chặt, chật, căng",
+  "sát, gần sát",
+  "gấp, khẩn cấp, căng thẳng",
+  "eo hẹp (tiền bạc)"
+ ],
+ "L3-0065": [
+  "vải",
+  "bố trí, sắp xếp",
+  "tuyên bố, công bố"
+ ],
+ "L3-0750": [
+  "nguy hiểm",
+  "sự nguy hiểm, mối nguy"
+ ],
+ "L3-0577": [
+  "thiếu, thiếu hụt",
+  "khuyết, sứt, hỏng",
+  "vắng mặt, khuyết (vị trí)"
+ ],
+ "L3-0260": [
+  "quan hệ, mối quan hệ",
+  "liên quan, liên hệ",
+  "ảnh hưởng, liên quan đến"
+ ],
+ "L3-0256": [
+  "cổ, cổ xưa",
+  "thời cổ, ngày xưa"
+ ],
+ "L3-0909": [
+  "đáng, đáng giá",
+  "trị giá, có giá trị",
+  "gặp đúng lúc, nhằm (dịp)",
+  "trực (ca, phiên)"
+ ],
+ "L3-0624": [
+  "sâu",
+  "sâu sắc, thâm sâu",
+  "đậm, sẫm (màu)",
+  "khuya, muộn"
+ ],
+ "L3-0581": [
+  "xác định, quyết định chắc chắn",
+  "chắc chắn, rõ ràng, xác thực"
+ ],
+ "L3-0153": [
+  "điều, điều động, thuyên chuyển",
+  "điều tra",
+  "giọng, điệu",
+  "thanh điệu"
+ ],
+ "L3-0708": [
+  "điều chỉnh, điều tiết",
+  "pha trộn, nêm (gia vị)",
+  "điều hòa, hòa giải",
+  "trêu chọc"
+ ],
+ "L3-0039": [
+  "thi đấu, so tài",
+  "cuộc thi, trận đấu"
+ ],
+ "L3-0833": [
+  "(liên từ) nếu, nếu như"
+ ],
+ "L3-0123": [
+  "sai, sai lầm",
+  "lỗi, sai sót"
+ ],
+ "L3-0471": [
+  "phiền, làm phiền",
+  "phiền phức, rắc rối",
+  "rắc rối, sự phiền toái"
+ ],
+ "L3-0566": [
+  "tình hình, tình huống, hoàn cảnh"
+ ],
+ "L3-0389": [
+  "cảnh sát"
+ ],
+ "L3-0795": [
+  "tin tức, tin",
+  "tin nhắn, thông tin"
+ ],
+ "L3-0232": [
+  "các, mỗi, từng",
+  "(phó từ) đều, mỗi người (một …)"
+ ],
+ "L3-0545": [
+  "đủ, đầy đủ",
+  "đều, ngay ngắn, chỉnh tề",
+  "cùng, đồng loạt",
+  "làm cho đều"
+ ],
+ "L3-0636": [
+  "thắng, chiến thắng",
+  "hơn, vượt trội",
+  "đánh bại"
+ ],
+ "L3-0727": [
+  "đột nhiên, bỗng nhiên",
+  "đột ngột, bất ngờ"
+ ],
+ "L3-0941": [
+  "chú ý, để ý",
+  "cẩn thận"
+ ],
+ "L3-0683": [
+  "(lượng từ) bó — cho hoa, vật bó lại",
+  "(lượng từ) chùm, luồng — cho tia sáng",
+  "buộc, bó",
+  "trói buộc, kiềm chế"
+ ],
+ "L3-0943": [
+  "bắt, tóm",
+  "nắm, chộp, túm",
+  "gãi, cào",
+  "chú trọng, nắm bắt"
+ ],
+ "L3-0356": [
+  "(phó từ) tương đối, khá",
+  "(giới từ) so với",
+  "so sánh"
+ ],
+ "L3-0475": [
+  "lông, tóc",
+  "hào (đơn vị tiền, một phần mười đồng)",
+  "len"
+ ],
+ "L3-0514": [
+  "đọc, đọc to",
+  "học (ở trường)",
+  "nhớ, nhớ nhung",
+  "ý nghĩ, ý niệm"
+ ],
+ "L3-0341": [
+  "đơn giản, không phức tạp",
+  "qua loa, đại khái"
+ ],
+ "L3-0456": [
+  "dẫn, dẫn dắt",
+  "nhận, lĩnh (lương, đồ)",
+  "cổ áo"
+ ],
+ "L3-0522": [
+  "vỗ, đập",
+  "chụp (ảnh), quay (phim)",
+  "vợt (bóng)",
+  "nhịp, phách"
+ ],
+ "L3-0327": [
+  "tiếp tục"
+ ],
+ "L3-0366": [
+  "giải quyết",
+  "tiêu diệt, xử lý (kẻ địch)"
+ ],
+ "L3-0719": [
+  "thông thường, bình thường",
+  "thường, thường thường"
+ ],
+ "L3-0279": [
+  "trước đây, quá khứ",
+  "đi qua, qua (bên kia)",
+  "qua, trôi qua (thời gian)"
+ ],
+ "L3-0482": [
+  "đẹp, xinh đẹp"
+ ],
+ "L3-0028": [
+  "cõng, đeo, vác (trên lưng)",
+  "gánh vác, chịu (trách nhiệm)"
+ ],
+ "L3-0030": [
+  "lưng",
+  "mặt sau, phía sau",
+  "học thuộc lòng",
+  "quay lưng; giấu (ai)"
+ ],
+ "L3-0141": [
+  "dao",
+  "đao, gươm"
+ ],
+ "L3-0164": [
+  "đứt, gãy, đoạn",
+  "cắt đứt, cắt",
+  "bỏ, cai (thuốc, rượu)",
+  "phán đoán, quyết đoán"
+ ],
+ "L3-0305": [
+  "vòng, khâu, mắt xích",
+  "khâu (một phần then chốt)",
+  "vây quanh, bao quanh"
+ ],
+ "L3-0393": [
+  "cứu, cứu giúp",
+  "cứu chữa"
+ ],
+ "L3-0540": [
+  "rách, vỡ, hỏng",
+  "làm vỡ, đánh vỡ, phá",
+  "cũ nát, tồi tàn",
+  "phá (kỷ lục), phá vỡ"
+ ],
+ "L3-0843": [
+  "bạc (kim loại)",
+  "màu bạc"
+ ],
+ "L3-0392": [
+  "cũ, đã dùng lâu",
+  "cũ, trước đây, xưa"
+ ],
+ "L3-0656": [
+  "tai nạn, sự cố"
+ ],
+ "L3-0004": [
+  "(giới từ) theo, dựa theo",
+  "ấn, nhấn, bấm",
+  "kìm, kiềm chế"
+ ],
+ "L3-0282": [
+  "sợ, sợ hãi"
+ ],
+ "L3-0365": [
+  "kết thúc, chấm dứt"
+ ],
+ "L3-0120": [
+  "làng, thôn"
+ ],
+ "L3-0523": [
+  "xếp, sắp xếp",
+  "xếp hàng",
+  "hàng, dãy",
+  "loại trừ, bài trừ, thải ra"
+ ],
+ "L3-0037": [
+  "(phó từ) tương đối, khá",
+  "so sánh, đối chiếu"
+ ],
+ "L3-0534": [
+  "da",
+  "vỏ (quả, cây)",
+  "da thuộc",
+  "nghịch ngợm, bướng"
+ ],
+ "L3-0560": [
+  "khéo, khéo léo",
+  "đúng lúc, tình cờ, trùng hợp"
+ ],
+ "L3-0730": [
+  "đất",
+  "bụi đất",
+  "quê mùa, lỗi thời",
+  "địa phương, bản địa"
+ ],
+ "L3-0593": [
+  "đời người, cuộc đời"
+ ],
+ "L3-0107": [
+  "(giới từ) ngoài … ra (còn …) — bổ sung thêm",
+  "(giới từ) trừ …, ngoại trừ — loại trừ"
+ ],
+ "L3-0018": [
+  "giữ, giữ gìn, duy trì"
+ ],
+ "L3-0548": [
+  "lạ, kỳ lạ, kỳ quặc",
+  "lấy làm lạ, ngạc nhiên"
+ ],
+ "L3-0440": [
+  "hiểu, lý giải",
+  "thông cảm, thấu hiểu"
+ ],
+ "L3-0808": [
+  "hạnh phúc",
+  "niềm hạnh phúc"
+ ],
+ "L3-0798": [
+  "máu"
+ ],
+ "L3-0698": [
+  "đường",
+  "kẹo"
+ ],
+ "L3-0714": [
+  "sắt",
+  "cứng rắn, kiên định",
+  "thân thiết, ruột (khẩu ngữ)"
+ ],
+ "L3-0707": [
+  "ngọt",
+  "ngọt ngào, dễ thương",
+  "(ngủ) say, ngon"
+ ],
+ "L3-0738": [
+  "lùi, rút lui",
+  "trả lại (hàng), hoàn (tiền)",
+  "rút khỏi, rời khỏi",
+  "giảm, lui (sốt, nước)"
+ ],
+ "L3-0632": [
+  "sinh mạng, sự sống",
+  "sinh mệnh, sinh vật"
+ ],
+ "L3-0731": [
+  "đoàn, nhóm, đội",
+  "(lượng từ) cục, nắm, cuộn — cho vật vo tròn",
+  "cục, nắm, viên (vật hình tròn)",
+  "trung đoàn"
+ ],
+ "L3-0536": [
+  "bia"
+ ],
+ "L3-0143": [
+  "đến, tới nơi"
+ ],
+ "L3-0607": [
+  "đi dạo, tản bộ"
+ ],
+ "L3-0753": [
+  "vây quanh, bao quanh",
+  "quàng (khăn)",
+  "chung quanh"
+ ],
+ "L3-0894": [
+  "cả ngày, suốt ngày"
+ ],
+ "L3-0427": [
+  "khó khăn",
+  "sự khó khăn, trở ngại",
+  "túng thiếu, khó khăn (kinh tế)"
+ ],
+ "L3-0942": [
+  "chúc"
+ ],
+ "L3-0070": [
+  "tài năng, năng lực"
+ ],
+ "L3-0041": [
+  "cần thiết, thiết yếu",
+  "sự cần thiết"
+ ],
+ "L3-0929": [
+  "cuối cùng, rốt cuộc (cũng)"
+ ],
+ "L3-0968": [
+  "bóng đá",
+  "quả bóng đá"
+ ],
+ "L3-0370": [
+  "chỉ, vẻn vẹn"
+ ],
+ "L3-0602": [
+  "vẫn, vẫn còn"
+ ],
+ "L3-0673": [
+  "thủ đô"
+ ],
+ "L3-0616": [
+  "lên, đi lên",
+  "(sau động từ) lên — chỉ hướng lên cao, xa người nói"
+ ],
+ "L3-0155": [
+  "đặt (vé, phòng, hàng)",
+  "đặt mua (báo)",
+  "lập, ký kết (kế hoạch, hợp đồng)",
+  "đóng (sách, tập)"
+ ],
+ "L3-0219": [
+  "dám",
+  "can đảm, mạnh dạn"
+ ],
+ "L3-0122": [
+  "tồn tại",
+  "sự tồn tại"
+ ],
+ "L3-0638": [
+  "mất, đánh mất"
+ ],
+ "L3-0939": [
+  "ý kiến, chủ ý, cách",
+  "chủ kiến, quyết định"
+ ],
+ "L3-0627": [
+  "lên, bay lên, mọc (mặt trời)",
+  "tăng, nâng lên",
+  "thăng (chức), lên (lớp)",
+  "lít"
+ ],
+ "L3-0074": [
+  "đã từng, từng"
+ ],
+ "L3-0084": [
+  "ồn, ồn ào",
+  "cãi nhau",
+  "làm ồn, quấy rầy"
+ ],
+ "L3-0910": [
+  "đáng, đáng để (làm gì)",
+  "đáng giá"
+ ],
+ "L3-0589": [
+  "loài người, nhân loại"
+ ],
+ "L3-0139": [
+  "đương nhiên, tất nhiên, dĩ nhiên",
+  "lẽ đương nhiên, hiển nhiên"
+ ],
+ "L3-0822": [
+  "đè, ép, nén",
+  "trấn áp, kìm nén",
+  "áp lực"
+ ],
+ "L3-0785": [
+  "chỉ, sợi, dây",
+  "đường, tuyến (giao thông)",
+  "đường kẻ, nét"
+ ],
+ "L3-0509": [
+  "năng lực, khả năng"
+ ],
+ "L3-0840": [
+  "bất ngờ, ngoài dự kiến",
+  "tai nạn, sự cố bất ngờ"
+ ],
+ "L3-0185": [
+  "phương thức, cách thức"
+ ],
+ "L3-0890": [
+  "cả, toàn bộ, toàn thể"
+ ],
+ "L3-0259": [
+  "treo, móc",
+  "gác máy, cúp (điện thoại)",
+  "đăng ký khám (bệnh viện)",
+  "lo lắng, bận tâm"
+ ],
+ "L3-0681": [
+  "thuộc, thuộc về",
+  "tuổi (con giáp), cầm tinh",
+  "loại, chi (phân loại)"
+ ],
+ "L3-0676": [
+  "bị thương"
+ ],
+ "L3-0102": [
+  "đầu, lúc đầu, ban đầu",
+  "lần đầu, mới",
+  "sơ cấp, sơ (bậc thấp)",
+  "mùng (ngày đầu tháng âm lịch)"
+ ],
+ "L3-0469": [
+  "lộn xộn, bừa bãi, rối loạn",
+  "(phó từ) bừa, tùy tiện",
+  "rối, bối rối (tâm trạng)",
+  "loạn, hỗn loạn"
+ ],
+ "L3-0584": [
+  "(lượng từ) đàn, bầy, nhóm — cho người, động vật",
+  "nhóm, đám đông, quần chúng"
+ ],
+ "L3-0056": [
+  "không cần, không phải",
+  "không nhất thiết"
+ ],
+ "L3-0284": [
+  "(phó từ) cố gắng, hẳn hoi, đàng hoàng",
+  "tốt, nguyên vẹn, bình thường"
+ ],
+ "L3-0012": [
+  "chuyển, dời, khiêng",
+  "chuyển (nhà), dọn nhà",
+  "rập khuôn, áp dụng máy móc"
+ ],
+ "L3-0180": [
+  "phản đối, chống lại"
+ ],
+ "L3-0220": [
+  "bị cảm, cảm cúm",
+  "bệnh cảm"
+ ],
+ "L3-0438": [
+  "bên trong, phía trong"
+ ],
+ "L3-0144": [
+  "(phó từ) rốt cuộc, cuối cùng",
+  "(phó từ) rốt cuộc, tóm lại (dùng trong câu hỏi)",
+  "đến cùng, đến cuối"
+ ],
+ "L3-0839": [
+  "nghệ thuật"
+ ],
+ "L3-0186": [
+  "phòng, đề phòng, ngăn ngừa",
+  "phòng thủ, phòng ngự"
+ ],
+ "L3-0559": [
+  "cầu, cây cầu"
+ ],
+ "L3-0573": [
+  "qua đời, mất"
+ ],
+ "L3-0663": [
+  "phù hợp, thích hợp"
+ ],
+ "L3-0108": [
+  "xử lý, giải quyết",
+  "trừng phạt, xử lý (người phạm lỗi)",
+  "bán hạ giá, thanh lý",
+  "gia công, xử lý (bằng kỹ thuật)"
+ ],
+ "L3-0495": [
+  "nào đó, một … nào đó",
+  "(ông, bà) … nào đó — chỉ người không nêu tên"
+ ],
+ "L3-0528": [
+  "béo, mập"
+ ],
+ "L3-0953": [
+  "đuổi, đuổi theo",
+  "theo đuổi",
+  "truy cứu, truy hỏi",
+  "hồi tưởng, nhớ lại"
+ ],
+ "L3-0381": [
+  "kinh tế",
+  "tiết kiệm, kinh tế, rẻ"
+ ],
+ "L3-0583": [
+  "váy"
+ ],
+ "L3-0742": [
+  "bên ngoài, phía ngoài",
+  "bề ngoài, vẻ ngoài"
+ ],
+ "L3-0961": [
+  "tự nhiên, thiên nhiên",
+  "tự nhiên, không gượng ép",
+  "(phó từ) đương nhiên, tất nhiên"
+ ],
+ "L3-0404": [
+  "tuyệt đối",
+  "(phó từ) tuyệt đối, chắc chắn, hoàn toàn"
+ ],
+ "L3-0547": [
+  "thực ra, kỳ thực"
+ ],
+ "L3-0603": [
+  "vẫn, vẫn còn, vẫn như cũ"
+ ],
+ "L3-0706": [
+  "bầu trời"
+ ],
+ "L3-0718": [
+  "ngừng, dừng, đình chỉ"
+ ],
+ "L3-0430": [
+  "ông chủ, bà chủ, chủ",
+  "sếp"
+ ],
+ "L3-0658": [
+  "sự thật, thực tế"
+ ],
+ "L3-0670": [
+  "đài, máy thu thanh"
+ ],
+ "L3-0237": [
+  "(phó từ) hoàn toàn (không), căn bản (không)",
+  "căn bản, cơ bản",
+  "gốc rễ, nguồn gốc"
+ ],
+ "L3-0498": [
+  "mục tiêu",
+  "mục đích"
+ ],
+ "L3-0513": [
+  "tuổi, tuổi tác"
+ ],
+ "L3-0712": [
+  "nhảy, khiêu vũ, múa"
+ ],
+ "L3-0759": [
+  "văn hóa",
+  "trình độ văn hóa, học thức"
+ ],
+ "L3-0530": [
+  "phối, kết hợp, phối hợp",
+  "xứng, xứng đáng",
+  "làm (chìa khóa), bốc (thuốc), lắp",
+  "giao phối"
+ ],
+ "L3-0251": [
+  "bài tập (về nhà)",
+  "bài học, môn học"
+ ],
+ "L3-0312": [
+  "máy, máy móc"
+ ],
+ "L3-0908": [
+  "cho đến, mãi đến"
+ ],
+ "L3-0127": [
+  "có lẽ, chắc là",
+  "khoảng, chừng, xấp xỉ",
+  "đại khái, sơ lược",
+  "nét chính, đại ý"
+ ],
+ "L3-0428": [
+  "lãng phí, phung phí"
+ ],
+ "L3-0412": [
+  "trông có vẻ, nhìn có vẻ"
+ ],
+ "L3-0453": [
+  "liên hệ, liên lạc",
+  "mối liên hệ, sự liên quan",
+  "gắn với, kết hợp với"
+ ],
+ "L3-0445": [
+  "lập tức, ngay lập tức"
+ ],
+ "L3-0062": [
+  "đành phải, buộc phải, không thể không"
+ ],
+ "L3-0508": [
+  "có thể … không, … được không"
+ ],
+ "L3-0375": [
+  "căng thẳng, hồi hộp",
+  "khẩn trương, dồn dập",
+  "khan hiếm, eo hẹp"
+ ],
+ "L3-0466": [
+  "khách sạn, nhà nghỉ, lữ quán"
+ ],
+ "L3-0622": [
+  "xã hội"
+ ],
+ "L3-0879": [
+  "trách nhiệm",
+  "lỗi, trách nhiệm (phải gánh)"
+ ],
+ "L3-0901": [
+  "chứng minh, xác nhận",
+  "giấy chứng nhận, giấy xác nhận"
+ ],
+ "L3-0967": [
+  "đủ, đầy đủ"
+ ],
+ "L3-0462": [
+  "rồng, con rồng"
+ ],
+ "L3-0678": [
+  "thua, thất bại",
+  "vận chuyển, truyền (máu, dịch)",
+  "nhập (mật khẩu, dữ liệu)"
+ ],
+ "L3-0027": [
+  "báo cáo, thông báo",
+  "bản báo cáo",
+  "bài nói chuyện, bài phát biểu"
+ ],
+ "L3-0086": [
+  "áo sơ mi"
+ ],
+ "L3-0132": [
+  "đại biểu, người đại diện",
+  "đại diện, thay mặt",
+  "tiêu biểu, tượng trưng"
+ ],
+ "L3-0291": [
+  "hòa bình",
+  "ôn hòa, êm dịu"
+ ],
+ "L3-0855": [
+  "(giới từ, liên từ) do, vì, bởi vì"
+ ],
+ "L3-0831": [
+  "dê, cừu"
+ ],
+ "L3-0307": [
+  "môi trường",
+  "hoàn cảnh, điều kiện xung quanh"
+ ],
+ "L3-0383": [
+  "kinh nghiệm",
+  "trải qua, trải nghiệm"
+ ],
+ "L3-0442": [
+  "lý do"
+ ],
+ "L3-0553": [
+  "phía trước, đằng trước",
+  "phần trước, ở trên (trong văn bản)"
+ ],
+ "L3-0633": [
+  "việc buôn bán, kinh doanh",
+  "làm ăn"
+ ],
+ "L3-0845": [
+  "ấn tượng"
+ ],
+ "L3-0083": [
+  "(giới từ) hướng về, về phía",
+  "quay về, hướng về (phía nào)",
+  "triều đại, triều đình"
+ ],
+ "L3-0376": [
+  "tiến bộ",
+  "sự tiến bộ"
+ ],
+ "L3-0775": [
+  "xuống, đi xuống",
+  "(sau động từ) tiếp, tiếp tục — chỉ sự kéo dài",
+  "(sau động từ) xuống — chỉ hướng từ cao xuống, xa người nói",
+  "(sau tính từ) dần — chỉ mức độ tăng tiếp"
+ ],
+ "L3-0803": [
+  "hành lý"
+ ],
+ "L3-0837": [
+  "từ … đến nay, kể từ (đặt sau mốc thời gian)"
+ ],
+ "L3-0860": [
+  "trò chơi",
+  "trò chơi điện tử",
+  "chơi, vui chơi"
+ ],
+ "L3-0787": [
+  "(phó từ) khá, tương đối",
+  "tương đương, ngang",
+  "thích hợp, phù hợp"
+ ],
+ "L3-0875": [
+  "tạp chí"
+ ],
+ "L3-0970": [
+  "khoảng, chừng (đặt sau số lượng)",
+  "trái phải, hai bên",
+  "chi phối, điều khiển",
+  "người bên cạnh, tùy tùng"
+ ],
+ "L3-0100": [
+  "tràn đầy, đầy ắp",
+  "chan chứa, tràn ngập"
+ ],
+ "L3-0146": [
+  "chờ, chờ đợi"
+ ],
+ "L3-0175": [
+  "phát minh",
+  "sự phát minh"
+ ],
+ "L3-0208": [
+  "phụ trách, chịu trách nhiệm",
+  "có trách nhiệm, tận tâm"
+ ],
+ "L3-0229": [
+  "ca sĩ"
+ ],
+ "L3-0338": [
+  "kiên trì, bền bỉ",
+  "khăng khăng, nhất định giữ"
+ ],
+ "L3-0372": [
+  "cố gắng hết mức, hết sức"
+ ],
+ "L3-0485": [
+  "đô la Mỹ"
+ ],
+ "L3-0935": [
+  "lợn, heo"
+ ],
+ "L3-0277": [
+  "nước ép trái cây"
+ ],
+ "L3-0295": [
+  "phía sau, đằng sau",
+  "phần sau, sau này"
+ ],
+ "L3-0334": [
+  "giá, giá cả"
+ ],
+ "L3-0601": [
+  "nhiệm vụ"
+ ],
+ "L3-0763": [
+  "bài văn, bài viết",
+  "tác phẩm (văn chương)",
+  "ẩn ý, nội tình"
+ ],
+ "L3-0802": [
+  "tin, tin tưởng, tín nhiệm"
+ ],
+ "L3-0148": [
+  "vùng, khu vực, địa phương",
+  "địa khu (đơn vị hành chính)"
+ ],
+ "L3-0179": [
+  "phát triển",
+  "sự phát triển",
+  "kết nạp (thành viên)"
+ ],
+ "L3-0841": [
+  "ý nghĩa",
+  "tầm quan trọng"
+ ],
+ "L3-0020": [
+  "bảo vệ, che chở",
+  "sự bảo vệ"
+ ],
+ "L3-0499": [
+  "hiện nay, hiện tại, trước mắt"
+ ],
+ "L3-0529": [
+  "chạy bộ"
+ ],
+ "L3-0639": [
+  "đá, hòn đá"
+ ],
+ "L3-0744": [
+  "hoàn mỹ, hoàn hảo"
+ ],
+ "L3-0747": [
+  "đồ chơi"
+ ],
+ "L3-0754": [
+  "vĩ đại, lớn lao"
+ ],
+ "L3-0944": [
+  "nắm lấy, giữ chặt",
+  "bắt được, tóm được",
+  "nắm bắt (cơ hội)"
+ ],
+ "L3-0740": [
+  "nghỉ hưu, về hưu"
+ ],
+ "L3-0781": [
+  "hiện đại",
+  "thời hiện đại, thời nay"
+ ],
+ "L3-0125": [
+  "làm vỡ, đập vỡ",
+  "phá vỡ (kỷ lục, quy tắc)"
+ ],
+ "L3-0244": [
+  "tiền lương, lương"
+ ],
+ "L3-0246": [
+  "công cộng, chung"
+ ],
+ "L3-0572": [
+  "hủy, hủy bỏ, bãi bỏ"
+ ],
+ "L3-0695": [
+  "nói chuyện, trò chuyện",
+  "cuộc nói chuyện"
+ ],
+ "L3-0792": [
+  "chuối, quả chuối"
+ ],
+ "L3-0809": [
+  "may mắn, may",
+  "vận may, sự may mắn"
+ ],
+ "L3-0079": [
+  "nhà máy, xưởng, công xưởng",
+  "bãi, kho (gỗ, than)"
+ ],
+ "L3-0046": [
+  "diễn đạt, bày tỏ, biểu đạt"
+ ],
+ "L3-0154": [
+  "điều tra, khảo sát",
+  "cuộc điều tra, cuộc khảo sát"
+ ],
+ "L3-0386": [
+  "tinh thần",
+  "ý chí, tâm trí",
+  "tinh thần, ý nghĩa cốt lõi (của văn kiện)"
+ ],
+ "L3-0387": [
+  "có tinh thần, hăng hái, phấn chấn",
+  "sức sống, tinh thần (sảng khoái)",
+  "tuấn tú, ưa nhìn, có thần"
+ ],
+ "L3-0477": [
+  "vô dụng, vô ích, không có tác dụng"
+ ],
+ "L3-0481": [
+  "tốt đẹp",
+  "đẹp đẽ"
+ ],
+ "L3-0582": [
+  "(phó từ) quả thật, thật sự, đúng là",
+  "xác thực, đáng tin cậy, chính xác"
+ ],
+ "L3-0760": [
+  "văn kiện, tài liệu, giấy tờ",
+  "tệp tin"
+ ],
+ "L3-0830": [
+  "diễn viên"
+ ],
+ "L3-0880": [
+  "tăng, tăng thêm, gia tăng"
+ ],
+ "L3-0903": [
+  "ủng hộ, hỗ trợ",
+  "chống đỡ, chịu đựng"
+ ],
+ "L3-0023": [
+  "bảo đảm, cam đoan",
+  "sự bảo đảm, vật bảo đảm"
+ ],
+ "L3-0099": [
+  "kéo dài, liên tục, tiếp diễn"
+ ],
+ "L3-0441": [
+  "lý luận, lý thuyết",
+  "tranh luận, phân giải phải trái"
+ ],
+ "L3-0474": [
+  "chậm rãi, từ từ",
+  "dần dần"
+ ],
+ "L3-0493": [
+  "rõ ràng, rõ rệt, hiển nhiên"
+ ],
+ "L3-0762": [
+  "văn học"
+ ],
+ "L3-0878": [
+  "gây ra, tạo thành, dẫn đến"
+ ],
+ "L3-0886": [
+  "chân thực, thật, có thật"
+ ],
+ "L3-0298": [
+  "lẫn nhau, với nhau"
+ ],
+ "L3-0400": [
+  "nghe nói, nghe đồn, theo người ta nói"
+ ],
+ "L3-0608": [
+  "ghế sô pha"
+ ],
+ "L3-0615": [
+  "bên trên, phía trên",
+  "ở trên, đã nói ở trên",
+  "cấp trên"
+ ],
+ "L3-0682": [
+  "thuộc về, thuộc (loại)"
+ ],
+ "L3-0059": [
+  "vá, sửa (chỗ rách, hỏng)",
+  "bù, bổ sung",
+  "bồi bổ, tẩm bổ"
+ ],
+ "L3-0129": [
+  "khoảng, chừng, ước chừng",
+  "có lẽ, có thể"
+ ],
+ "L3-0239": [
+  "nhà máy, xí nghiệp"
+ ],
+ "L3-0422": [
+  "(phó từ) e rằng, sợ rằng",
+  "có lẽ, chắc là"
+ ],
+ "L3-0532": [
+  "phê bình, chỉ trích",
+  "sự phê bình, lời phê bình"
+ ],
+ "L3-0655": [
+  "chợ",
+  "thị trường"
+ ],
+ "L3-0920": [
+  "ít nhất, tối thiểu"
+ ],
+ "L3-0034": [
+  "(phó từ) vốn, vốn dĩ, lúc đầu",
+  "lẽ ra, đương nhiên",
+  "vốn có, ban đầu"
+ ],
+ "L3-0235": [
+  "các loại, đủ loại, mọi loại"
+ ],
+ "L3-0331": [
+  "đồ nội thất, đồ đạc trong nhà"
+ ],
+ "L3-0446": [
+  "lợi dụng, tận dụng",
+  "sử dụng, khai thác"
+ ],
+ "L3-0590": [
+  "nhân dân"
+ ],
+ "L3-0723": [
+  "đau khổ, đau đớn",
+  "nỗi đau khổ"
+ ],
+ "L3-0934": [
+  "xung quanh, chung quanh"
+ ],
+ "L3-0050": [
+  "biểu hiện, thể hiện",
+  "sự thể hiện, biểu hiện",
+  "khoe khoang, phô trương"
+ ],
+ "L3-0167": [
+  "đối phương, phía bên kia",
+  "người kia, bên kia"
+ ],
+ "L3-0202": [
+  "phủ nhận, chối"
+ ],
+ "L3-0210": [
+  "phức tạp, rắc rối"
+ ],
+ "L3-0336": [
+  "giá trị",
+  "giá trị quan, giá trị (đạo đức, văn hóa)"
+ ],
+ "L3-0437": [
+  "ly hôn"
+ ],
+ "L3-0611": [
+  "đau lòng, buồn, thương tâm"
+ ],
+ "L3-0642": [
+  "thời đại, thời kỳ",
+  "giai đoạn, thời (trong đời người)"
+ ],
+ "L3-0774": [
+  "phía dưới, bên dưới",
+  "tiếp theo, sau đây",
+  "cấp dưới"
+ ],
+ "L3-0856": [
+  "thư từ, bưu kiện",
+  "thư điện tử"
+ ],
+ "L3-0857": [
+  "tem, tem thư"
+ ],
+ "L3-0221": [
+  "tình cảm, cảm xúc",
+  "tình cảm, tình yêu (giữa hai người)"
+ ],
+ "L3-0444": [
+  "sức mạnh, lực lượng",
+  "sức lực, tác dụng"
+ ],
+ "L3-0578": [
+  "khuyết điểm, nhược điểm, thiếu sót"
+ ],
+ "L3-0629": [
+  "sản xuất, chế tạo",
+  "sinh con, sinh đẻ"
+ ],
+ "L3-0647": [
+  "thí nghiệm, thực nghiệm",
+  "làm thí nghiệm"
+ ],
+ "L3-0823": [
+  "áp lực",
+  "sức ép"
+ ],
+ "L3-0002": [
+  "sắp xếp, bố trí",
+  "sự sắp xếp, kế hoạch"
+ ],
+ "L3-0022": [
+  "bảo hiểm",
+  "an toàn, chắc chắn"
+ ],
+ "L3-0064": [
+  "(liên từ) không những, không chỉ (… mà còn …)"
+ ],
+ "L3-0124": [
+  "đạt, đạt được, đạt tới"
+ ],
+ "L3-0253": [
+  "chung, cùng",
+  "cùng nhau"
+ ],
+ "L3-0349": [
+  "tương lai, sau này"
+ ],
+ "L3-0403": [
+  "quyết tâm",
+  "hạ quyết tâm, quyết định"
+ ],
+ "L3-0571": [
+  "khác biệt, sự khác nhau",
+  "phân biệt"
+ ],
+ "L3-0620": [
+  "thiết kế",
+  "bản thiết kế, kế hoạch"
+ ],
+ "L3-0797": [
+  "viết, sáng tác",
+  "việc viết văn, tác phẩm"
+ ],
+ "L3-0827": [
+  "biểu diễn ca hát, hát (trước khán giả)"
+ ],
+ "L3-0881": [
+  "tăng trưởng, tăng lên"
+ ],
+ "L3-0945": [
+  "chuyên gia"
+ ],
+ "L3-0094": [
+  "thành viên"
+ ],
+ "L3-0222": [
+  "cảm nhận, cảm nghĩ",
+  "cảm nhận, cảm thấy, trải nghiệm"
+ ],
+ "L3-0439": [
+  "cắt tóc, làm tóc"
+ ],
+ "L3-0549": [
+  "khí hậu",
+  "bầu không khí, tình hình (chung)"
+ ],
+ "L3-0552": [
+  "tiến lên, tiến về phía trước"
+ ],
+ "L3-0617": [
+  "lên cao, đi lên",
+  "tăng lên"
+ ],
+ "L3-0766": [
+  "phòng, gian phòng",
+  "nhà"
+ ],
+ "L3-0794": [
+  "biến mất, mất đi, tan biến"
+ ],
+ "L3-0832": [
+  "ánh nắng, ánh mặt trời",
+  "tươi sáng, lạc quan, năng động",
+  "minh bạch, công khai"
+ ],
+ "L3-0925": [
+  "chế tạo, sản xuất",
+  "gây ra, tạo ra (không khí, tin đồn)"
+ ],
+ "L3-0828": [
+  "buổi hòa nhạc, buổi biểu diễn ca nhạc"
+ ],
+ "L3-0463": [
+  "ghi, ghi chép",
+  "ghi âm, ghi hình",
+  "tuyển dụng, tuyển"
+ ],
+ "L3-0138": [
+  "địa phương, nơi đó, bản địa"
+ ],
+ "L3-0290": [
+  "hợp tác, cộng tác"
+ ],
+ "L3-0323": [
+  "phóng viên, nhà báo"
+ ],
+ "L3-0424": [
+  "quần, quần dài"
+ ],
+ "L3-0488": [
+  "đối mặt, đối diện",
+  "đương đầu"
+ ],
+ "L3-0748": [
+  "thường, thường thường, thường hay"
+ ],
+ "L3-0870": [
+  "nhân viên, công nhân viên"
+ ],
+ "L3-0240": [
+  "kỹ sư"
+ ],
+ "L3-0042": [
+  "thay đổi, biến đổi",
+  "sự thay đổi, sự biến đổi"
+ ],
+ "L3-0088": [
+  "gọi là, được gọi là"
+ ],
+ "L3-0147": [
+  "phía dưới, bên dưới",
+  "sau đó, sau này"
+ ],
+ "L3-0238": [
+  "càng, càng thêm, hơn nữa"
+ ],
+ "L3-0314": [
+  "cơ bản, căn bản",
+  "chủ yếu, nền tảng",
+  "(phó từ) về cơ bản"
+ ],
+ "L3-0321": [
+  "tính, tính toán",
+  "trù tính, cân nhắc"
+ ],
+ "L3-0358": [
+  "huấn luyện viên",
+  "người hướng dẫn, thầy dạy (lái xe…)"
+ ],
+ "L3-0382": [
+  "trải qua",
+  "kinh nghiệm, từng trải",
+  "quá trình đã trải qua"
+ ],
+ "L3-0630": [
+  "sinh tồn, tồn tại",
+  "sống sót"
+ ],
+ "L3-0657": [
+  "sự kiện, sự việc, vụ việc"
+ ],
+ "L3-0687": [
+  "tư tưởng",
+  "suy nghĩ, ý nghĩ"
+ ],
+ "L3-0115": [
+  "sáng tạo, tạo ra",
+  "lập (kỷ lục)",
+  "sự sáng tạo"
+ ],
+ "L3-0118": [
+  "trước đây, ngày trước",
+  "ngày xửa ngày xưa"
+ ],
+ "L3-0166": [
+  "đối xử, đối đãi",
+  "đối phó, xử lý (vấn đề)"
+ ],
+ "L3-0172": [
+  "phát ra (âm thanh, ánh sáng)",
+  "gửi đi",
+  "ban hành, đưa ra (thông báo, mệnh lệnh)"
+ ],
+ "L3-0199": [
+  "phong phú, dồi dào",
+  "làm phong phú"
+ ],
+ "L3-0388": [
+  "cảnh sắc, phong cảnh, cảnh vật"
+ ],
+ "L3-0461": [
+  "du học"
+ ],
+ "L3-0506": [
+  "nội dung"
+ ],
+ "L3-0564": [
+  "đích thân, tự mình"
+ ],
+ "L3-0595": [
+  "nhận ra"
+ ],
+ "L3-0764": [
+  "chữ viết, văn tự",
+  "văn bản, lời văn",
+  "cách hành văn"
+ ],
+ "L3-0782": [
+  "tiền mặt"
+ ],
+ "L3-0871": [
+  "nguyện vọng, ước muốn, mong muốn"
+ ],
+ "L3-0057": [
+  "không ngừng, liên tục",
+  "không dứt, không gián đoạn"
+ ],
+ "L3-0075": [
+  "sinh ra, nảy sinh, xuất hiện",
+  "tạo ra, gây ra"
+ ],
+ "L3-0193": [
+  "bay (máy bay, chim)",
+  "chuyến bay, sự bay"
+ ],
+ "L3-0293": [
+  "rượu vang đỏ"
+ ],
+ "L3-0421": [
+  "điều hòa, máy điều hòa không khí"
+ ],
+ "L3-0457": [
+  "lãnh đạo, dẫn dắt",
+  "người lãnh đạo, cấp trên"
+ ],
+ "L3-0459": [
+  "ngoài ra, thêm vào đó",
+  "khác, cái khác (người khác)",
+  "riêng, riêng biệt"
+ ],
+ "L3-0660": [
+  "sự nghiệp",
+  "đơn vị sự nghiệp (công lập)"
+ ],
+ "L3-0664": [
+  "thích nghi, thích ứng",
+  "phù hợp với"
+ ],
+ "L3-0689": [
+  "tốc độ",
+  "nhịp độ (âm nhạc)"
+ ],
+ "L3-0821": [
+  "huấn luyện, tập luyện, đào tạo",
+  "sự huấn luyện"
+ ],
+ "L3-0864": [
+  "có hiệu quả, hữu hiệu",
+  "có hiệu lực, hợp lệ"
+ ],
+ "L3-0053": [
+  "(liên từ) và, đồng thời, hơn nữa"
+ ],
+ "L3-0082": [
+  "siêu, siêu cấp"
+ ],
+ "L3-0085": [
+  "cãi nhau, cãi vã"
+ ],
+ "L3-0098": [
+  "mức độ, trình độ"
+ ],
+ "L3-0191": [
+  "thăm, viếng thăm",
+  "truy cập (trang mạng)"
+ ],
+ "L3-0216": [
+  "vội đến, kịp đến (nơi nào)"
+ ],
+ "L3-0255": [
+  "cô gái, cô nương",
+  "con gái (khẩu ngữ)"
+ ],
+ "L3-0378": [
+  "tiến triển, tiến bộ",
+  "tiến độ, sự tiến triển"
+ ],
+ "L3-0434": [
+  "lạc quan"
+ ],
+ "L3-0562": [
+  "thân thiết, thân mật",
+  "ân cần, nhiệt tình",
+  "thân quen, gần gũi"
+ ],
+ "L3-0592": [
+  "đám đông, đoàn người"
+ ],
+ "L3-0672": [
+  "ngón tay"
+ ],
+ "L3-0674": [
+  "trước tiên, trước hết",
+  "thứ nhất, đầu tiên (khi liệt kê)"
+ ],
+ "L3-0677": [
+  "giá sách, kệ sách"
+ ],
+ "L3-0684": [
+  "số lượng"
+ ],
+ "L3-0700": [
+  "đưa lên sớm hơn, dời sớm hơn",
+  "trước (thời hạn), sớm hơn dự định"
+ ],
+ "L3-0755": [
+  "vệ sinh, sạch sẽ",
+  "sự vệ sinh, vệ sinh môi trường"
+ ],
+ "L3-0758": [
+  "ấm áp",
+  "sưởi ấm, làm ấm lòng"
+ ],
+ "L3-0786": [
+  "so với, so sánh với nhau"
+ ],
+ "L3-0790": [
+  "giống nhau, tương tự"
+ ],
+ "L3-0801": [
+  "phong bì"
+ ],
+ "L3-0913": [
+  "đành phải, buộc phải"
+ ],
+ "L3-0951": [
+  "tình trạng, tình hình"
+ ],
+ "L3-0971": [
+  "tác phẩm"
+ ],
+ "L3-0972": [
+  "tác giả"
+ ],
+ "L3-0031": [
+  "phía sau, đằng sau",
+  "sau lưng (lén lút)"
+ ],
+ "L3-0058": [
+  "(liên từ) bất kể, bất luận, dù (… cũng)"
+ ],
+ "L3-0068": [
+  "ngành, bộ phận, ban ngành"
+ ],
+ "L3-0080": [
+  "trường hợp, dịp",
+  "hoàn cảnh, nơi chốn"
+ ],
+ "L3-0345": [
+  "thành lập, xây dựng, thiết lập"
+ ],
+ "L3-0352": [
+  "giao lưu, trao đổi",
+  "sự giao lưu, sự trao đổi"
+ ],
+ "L3-0497": [
+  "gỗ, khúc gỗ",
+  "người đờ đẫn, khờ khạo"
+ ],
+ "L3-0558": [
+  "mạnh mẽ, mãnh liệt, dữ dội",
+  "gay gắt, kịch liệt"
+ ],
+ "L3-0576": [
+  "toàn cầu, toàn thế giới"
+ ],
+ "L3-0640": [
+  "dầu mỏ"
+ ],
+ "L3-0652": [
+  "thế kỷ"
+ ],
+ "L3-0783": [
+  "hiện thực, thực tế",
+  "thực tế, thực dụng"
+ ],
+ "L3-0863": [
+  "có lợi, thuận lợi"
+ ],
+ "L3-0900": [
+  "chứng cứ, bằng chứng"
+ ],
+ "L3-0948": [
+  "chuyên ngành, ngành học",
+  "chuyên nghiệp",
+  "chuyên môn"
+ ],
+ "L3-0644": [
+  "trên thực tế, thực ra"
+ ],
+ "L3-0045": [
+  "tiêu chuẩn, chuẩn mực",
+  "chuẩn, đúng chuẩn"
+ ],
+ "L3-0061": [
+  "bất an, lo lắng, không yên"
+ ],
+ "L3-0182": [
+  "phản ứng, phản hồi",
+  "sự phản ứng",
+  "phản ứng (hóa học)"
+ ],
+ "L3-0192": [
+  "đặt vào, để vào (chỗ nào)",
+  "đưa vào, chuyển đến (nơi nào)"
+ ],
+ "L3-0233": [
+  "các nơi, khắp nơi",
+  "các vùng, các địa phương"
+ ],
+ "L3-0242": [
+  "công cụ, dụng cụ",
+  "phương tiện (để đạt mục đích)"
+ ],
+ "L3-0285": [
+  "tò mò, hiếu kỳ",
+  "sự tò mò"
+ ],
+ "L3-0317": [
+  "kịp thời, đúng lúc",
+  "ngay, không chậm trễ"
+ ],
+ "L3-0371": [
+  "chỉ, vẻn vẹn, chỉ có"
+ ],
+ "L3-0415": [
+  "đáng tin cậy, đáng tin"
+ ],
+ "L3-0419": [
+  "giáo trình, chương trình học",
+  "môn học, khóa học"
+ ],
+ "L3-0473": [
+  "thỏa mãn, đáp ứng (nhu cầu)",
+  "hài lòng, mãn nguyện"
+ ],
+ "L3-0634": [
+  "sinh trưởng, phát triển",
+  "lớn lên, sinh ra và lớn lên"
+ ],
+ "L3-0761": [
+  "văn minh",
+  "nền văn minh"
+ ],
+ "L3-0778": [
+  "rõ ràng, hiển nhiên"
+ ],
+ "L3-0819": [
+  "tuyển thủ, vận động viên",
+  "thí sinh, người dự thi"
+ ],
+ "L3-0865": [
+  "dự báo",
+  "bản tin dự báo"
+ ],
+ "L3-0047": [
+  "bảng biểu, mẫu đơn",
+  "bảng"
+ ],
+ "L3-0051": [
+  "biểu diễn, trình diễn",
+  "tiết mục biểu diễn, màn trình diễn",
+  "diễn kịch, giả vờ"
+ ],
+ "L3-0091": [
+  "thành tựu, thành tích",
+  "hoàn thành, làm nên (sự nghiệp)"
+ ],
+ "L3-0195": [
+  "chi phí, phí tổn"
+ ],
+ "L3-0267": [
+  "quản lý",
+  "trông coi, chăm sóc",
+  "sự quản lý"
+ ],
+ "L3-0342": [
+  "(phó từ) quả thật là, đúng là, thật là",
+  "hoàn toàn, quả là (nói quá)"
+ ],
+ "L3-0520": [
+  "ấm, ấm áp",
+  "sưởi ấm, làm ấm"
+ ],
+ "L3-0550": [
+  "(phó từ) nhất định, dù thế nào (cũng) — dặn dò",
+  "mười triệu",
+  "hàng nghìn hàng vạn, rất nhiều"
+ ],
+ "L3-0568": [
+  "chúc mừng, ăn mừng, kỷ niệm"
+ ],
+ "L3-0594": [
+  "nhân viên, nhân sự"
+ ],
+ "L3-0767": [
+  "vũ khí"
+ ],
+ "L3-0812": [
+  "tính cách, tính tình"
+ ],
+ "L3-0959": [
+  "tự động",
+  "tự giác, tự nguyện"
+ ],
+ "L3-0005": [
+  "(giới từ) theo, dựa theo, căn cứ vào"
+ ],
+ "L3-0071": [
+  "áp dụng, thực hiện (biện pháp, phương pháp)",
+  "chọn dùng, sử dụng"
+ ],
+ "L3-0119": [
+  "làm, theo (nghề), tham gia (công việc)",
+  "xử lý (theo cách nào)"
+ ],
+ "L3-0303": [
+  "chủ đề, đề tài (câu chuyện)"
+ ],
+ "L3-0353": [
+  "giao thiệp, qua lại, tiếp xúc",
+  "hẹn hò, quen nhau",
+  "sự giao tiếp, quan hệ"
+ ],
+ "L3-0361": [
+  "tiếp cận, đến gần, gần",
+  "gần, gần như"
+ ],
+ "L3-0398": [
+  "có, mang, sở hữu (tính chất)"
+ ],
+ "L3-0414": [
+  "khoa học kỹ thuật, khoa học công nghệ"
+ ],
+ "L3-0527": [
+  "phán đoán, đánh giá",
+  "sự phán đoán"
+ ],
+ "L3-0580": [
+  "đảm bảo, bảo đảm chắc chắn"
+ ],
+ "L3-0780": [
+  "hiện trường",
+  "tại chỗ, trực tiếp"
+ ],
+ "L3-0811": [
+  "giới tính"
+ ],
+ "L3-0846": [
+  "nên, cần phải, phải"
+ ],
+ "L3-0912": [
+  "nghề nghiệp, công việc",
+  "chuyên nghiệp"
+ ],
+ "L3-0926": [
+  "chế tác, làm, sản xuất"
+ ],
+ "L3-0168": [
+  "đối thủ, địch thủ"
+ ],
+ "L3-0189": [
+  "nhà, nhà cửa"
+ ],
+ "L3-0247": [
+  "công khai",
+  "công bố, tiết lộ"
+ ],
+ "L3-0262": [
+  "quan sát, theo dõi"
+ ],
+ "L3-0265": [
+  "khán giả, người xem"
+ ],
+ "L3-0270": [
+  "phát thanh, phát sóng",
+  "chương trình phát thanh, loa phát thanh"
+ ],
+ "L3-0325": [
+  "kỷ niệm, tưởng nhớ",
+  "kỷ vật, quà lưu niệm"
+ ],
+ "L3-0326": [
+  "kỹ thuật, công nghệ",
+  "tay nghề, kỹ năng"
+ ],
+ "L3-0335": [
+  "giá, giá tiền"
+ ],
+ "L3-0425": [
+  "nhanh, nhanh chóng, tốc độ cao"
+ ],
+ "L3-0494": [
+  "số phận, vận mệnh"
+ ],
+ "L3-0501": [
+  "nam, đàn ông, nam giới"
+ ],
+ "L3-0533": [
+  "phê chuẩn, phê duyệt"
+ ],
+ "L3-0554": [
+  "đi đến, đến, tiến về"
+ ],
+ "L3-0587": [
+  "nhân tài, người tài"
+ ],
+ "L3-0618": [
+  "áo, áo ngoài"
+ ],
+ "L3-0625": [
+  "sâu sắc"
+ ],
+ "L3-0631": [
+  "sinh động, sống động"
+ ],
+ "L3-0637": [
+  "thắng lợi, chiến thắng",
+  "giành thắng lợi"
+ ],
+ "L3-0651": [
+  "từ đầu đến cuối, trước sau",
+  "luôn luôn, vẫn luôn"
+ ],
+ "L3-0779": [
+  "hiển thị, cho thấy",
+  "thể hiện, chứng tỏ"
+ ],
+ "L3-0784": [
+  "hiện tượng"
+ ],
+ "L3-0788": [
+  "liên quan, có liên quan",
+  "tương quan"
+ ],
+ "L3-0817": [
+  "tuyên bố, công bố"
+ ],
+ "L3-0842": [
+  "(liên từ) vì vậy, do đó, vì thế"
+ ],
+ "L3-0952": [
+  "trạng thái, tình trạng",
+  "phong độ, thể trạng"
+ ],
+ "L3-0958": [
+  "(giới từ) từ khi, kể từ (khi)"
+ ],
+ "L3-0659": [
+  "thực tế, trên thực tế, thực ra"
+ ],
+ "L3-0111": [
+  "truyền đến, vọng đến (âm thanh)",
+  "(tin tức) truyền đến, báo về"
+ ],
+ "L3-0178": [
+  "phát biểu",
+  "lời phát biểu, bài phát biểu"
+ ],
+ "L3-0196": [
+  "(phó từ) lần lượt, riêng rẽ, tách riêng",
+  "chia tay, xa nhau",
+  "phân biệt, khác biệt"
+ ],
+ "L3-0261": [
+  "quan tâm, chú ý, để ý",
+  "theo dõi (trên mạng xã hội)"
+ ],
+ "L3-0272": [
+  "quy định, đặt ra",
+  "quy định, điều lệ"
+ ],
+ "L3-0294": [
+  "hậu quả"
+ ],
+ "L3-0309": [
+  "hội viên, thành viên"
+ ],
+ "L3-0313": [
+  "tích cực, hăng hái",
+  "tích cực, lạc quan (thái độ)"
+ ],
+ "L3-0316": [
+  "cơ sở, nền tảng, nền móng",
+  "cơ bản, căn bản"
+ ],
+ "L3-0320": [
+  "tập trung, tập hợp",
+  "tập trung (tư tưởng, chú ý)"
+ ],
+ "L3-0374": [
+  "khẩn cấp, cấp bách"
+ ],
+ "L3-0385": [
+  "đặc sắc, tuyệt vời, hay"
+ ],
+ "L3-0476": [
+  "tật xấu, thói xấu",
+  "lỗi, hỏng hóc, trục trặc",
+  "bệnh, bệnh tật"
+ ],
+ "L3-0503": [
+  "(phó từ) chẳng lẽ, lẽ nào — dùng trong câu hỏi tu từ"
+ ],
+ "L3-0542": [
+  "phổ biến, rộng rãi",
+  "phổ quát, chung"
+ ],
+ "L3-0585": [
+  "yêu tha thiết, nhiệt tình yêu"
+ ],
+ "L3-0614": [
+  "lên, đi lên (hướng về người nói)",
+  "(sau động từ) lên — chỉ hướng lên, về phía người nói",
+  "(sau động từ) được — chỉ làm được, thành công"
+ ],
+ "L3-0646": [
+  "thực hiện, thi hành"
+ ],
+ "L3-0741": [
+  "ngoại giao"
+ ],
+ "L3-0769": [
+  "sân khấu",
+  "vũ đài, đấu trường"
+ ],
+ "L3-0829": [
+  "biểu diễn, trình diễn",
+  "buổi biểu diễn, buổi diễn"
+ ],
+ "L3-0851": [
+  "ứng dụng, áp dụng",
+  "ứng dụng (khoa học)",
+  "ứng dụng (phần mềm)"
+ ],
+ "L3-0853": [
+  "ưu thế, lợi thế"
+ ],
+ "L3-0904": [
+  "chi trả, thanh toán"
+ ],
+ "L3-0933": [
+  "trọng đại, to lớn, quan trọng"
+ ],
+ "L3-0957": [
+  "con cái"
+ ],
+ "L3-0011": [
+  "lớp, lớp học"
+ ],
+ "L3-0019": [
+  "bảo tồn, bảo quản, giữ gìn",
+  "lưu (tệp tin)"
+ ],
+ "L3-0033": [
+  "chăn, mền"
+ ],
+ "L3-0048": [
+  "bề mặt, mặt ngoài",
+  "bề ngoài, vẻ bên ngoài"
+ ],
+ "L3-0140": [
+  "trong, trong số",
+  "ở giữa, chính giữa"
+ ],
+ "L3-0174": [
+  "khởi động, nổ máy",
+  "phát động, gây ra (chiến tranh)",
+  "huy động, vận động"
+ ],
+ "L3-0200": [
+  "rủi ro, nguy cơ"
+ ],
+ "L3-0212": [
+  "cải tiến, cải thiện",
+  "sự cải tiến"
+ ],
+ "L3-0218": [
+  "(phó từ) mau, nhanh lên, ngay"
+ ],
+ "L3-0243": [
+  "công nghiệp"
+ ],
+ "L3-0289": [
+  "hợp lý, có lý"
+ ],
+ "L3-0417": [
+  "khắc phục, vượt qua (khó khăn)",
+  "chịu đựng, chịu khó"
+ ],
+ "L3-0649": [
+  "thực phẩm, đồ ăn"
+ ],
+ "L3-0705": [
+  "trải nghiệm, thể nghiệm",
+  "sự trải nghiệm"
+ ],
+ "L3-0805": [
+  "hình thức",
+  "hình dạng, dạng"
+ ],
+ "L3-0891": [
+  "sắp xếp, thu dọn, dọn dẹp",
+  "chỉnh lý, sắp xếp (tài liệu)"
+ ],
+ "L3-0895": [
+  "(phó từ) tròn, trọn, đủ (khoảng thời gian, số lượng)"
+ ],
+ "L3-0919": [
+  "đến nay, cho đến bây giờ"
+ ],
+ "L3-0924": [
+  "chế độ",
+  "quy chế, quy định"
+ ],
+ "L3-0128": [
+  "đại sứ quán"
+ ],
+ "L3-0431": [
+  "bà cụ, cụ bà",
+  "mẹ (cách gọi tôn kính)"
+ ],
+ "L3-0214": [
+  "khái niệm"
+ ],
+ "L3-0217": [
+  "(phó từ) vội, nhanh chóng, khẩn trương"
+ ],
+ "L3-0278": [
+  "quá trình"
+ ],
+ "L3-0306": [
+  "bảo vệ môi trường",
+  "thân thiện với môi trường"
+ ],
+ "L3-0367": [
+  "cởi ra, mở ra, tháo ra",
+  "giải đáp, làm sáng tỏ (bí ẩn)"
+ ],
+ "L3-0396": [
+  "tổ chức, tiến hành (sự kiện)"
+ ],
+ "L3-0491": [
+  "dân tộc"
+ ],
+ "L3-0525": [
+  "nhãn hiệu, thương hiệu",
+  "biển, bảng hiệu"
+ ],
+ "L3-0604": [
+  "hằng ngày, thường ngày"
+ ],
+ "L3-0725": [
+  "đầu óc, trí óc",
+  "đầu mối, manh mối"
+ ],
+ "L3-0796": [
+  "hiệu quả, tác dụng",
+  "hiệu ứng (âm thanh, hình ảnh)"
+ ],
+ "L3-0825": [
+  "trước mắt",
+  "hiện tại, trước mắt"
+ ],
+ "L3-0866": [
+  "dự phòng, phòng ngừa"
+ ],
+ "L3-0623": [
+  "chứng minh nhân dân, căn cước công dân"
+ ],
+ "L3-0152": [
+  "thư điện tử"
+ ],
+ "L3-0116": [
+  "sáng tác",
+  "tác phẩm (sáng tác)"
+ ],
+ "L3-0234": [
+  "các vị, các bạn, mọi người"
+ ],
+ "L3-0292": [
+  "hồng trà, trà đen"
+ ],
+ "L3-0346": [
+  "xây dựng, kiến thiết",
+  "công cuộc xây dựng"
+ ],
+ "L3-0384": [
+  "kinh doanh, buôn bán",
+  "quản lý, điều hành"
+ ],
+ "L3-0397": [
+  "cụ thể"
+ ],
+ "L3-0407": [
+  "mở cửa (cho công chúng)",
+  "mở cửa (với bên ngoài)",
+  "cởi mở, thoáng",
+  "nở (hoa)"
+ ],
+ "L3-0451": [
+  "liên hợp, liên kết, hợp lại",
+  "liên minh"
+ ],
+ "L3-0489": [
+  "diện tích"
+ ],
+ "L3-0492": [
+  "rõ ràng, minh xác",
+  "làm rõ, xác định rõ"
+ ],
+ "L3-0507": [
+  "nội tâm, trong lòng, đáy lòng"
+ ],
+ "L3-0511": [
+  "thập niên, những năm (60, 70…)",
+  "thời đại, thời kỳ"
+ ],
+ "L3-0516": [
+  "nông thôn"
+ ],
+ "L3-0538": [
+  "đánh giá",
+  "sự đánh giá, lời nhận xét"
+ ],
+ "L3-0556": [
+  "hùng mạnh, lớn mạnh"
+ ],
+ "L3-0701": [
+  "đặt câu hỏi, hỏi (học sinh)"
+ ],
+ "L3-0717": [
+  "thính giả, người nghe"
+ ],
+ "L3-0777": [
+  "tỏ ra, trông có vẻ, có vẻ"
+ ],
+ "L3-0804": [
+  "hình thành, tạo thành"
+ ],
+ "L3-0815": [
+  "nhu cầu",
+  "yêu cầu, đòi hỏi"
+ ],
+ "L3-0858": [
+  "hộp thư",
+  "hộp thư điện tử"
+ ],
+ "L3-0873": [
+  "ban nhạc, dàn nhạc"
+ ],
+ "L3-0892": [
+  "ngăn nắp, gọn gàng",
+  "đều, ngay ngắn"
+ ],
+ "L3-0918": [
+  "chỉ đạo, hướng dẫn",
+  "người hướng dẫn, huấn luyện viên"
+ ],
+ "L3-0377": [
+  "tiến thêm một bước, hơn nữa"
+ ],
+ "L3-0648": [
+  "phòng thí nghiệm"
+ ],
+ "L3-0049": [
+  "cho thấy, chứng tỏ",
+  "bày tỏ rõ, nói rõ"
+ ]
+}

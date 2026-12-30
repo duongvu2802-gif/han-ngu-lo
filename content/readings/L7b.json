@@ -1,0 +1,516 @@
+[
+  {
+    "id": "r7-06",
+    "level": 7,
+    "type": "passage",
+    "title": "«Kén thông tin» trong thời đại số",
+    "titleZh": "数字时代的“信息茧房”",
+    "lines": [
+      {
+        "zh": "如今，人们获取信息的方式发生了巨大变化。打开手机，新闻、视频、文章源源不断地推送过来，而且似乎都恰好符合我们的兴趣。",
+        "vi": "Ngày nay, cách con người tiếp nhận thông tin đã thay đổi rất lớn. Mở điện thoại ra, tin tức, video, bài viết liên tục được đẩy tới, và dường như đều vừa khớp với sở thích của chúng ta."
+      },
+      {
+        "zh": "这背后是算法推荐技术在发挥作用：平台根据用户的浏览记录、点赞和停留时间推测其喜好，进而不断推送同类内容。",
+        "vi": "Đằng sau đó là công nghệ đề xuất bằng thuật toán: nền tảng dựa vào lịch sử duyệt, lượt thích và thời gian dừng lại của người dùng để suy đoán sở thích, từ đó liên tục đẩy nội dung cùng loại."
+      },
+      {
+        "zh": "这样一来，用户的确节省了筛选信息的时间，阅读体验也颇为舒适。",
+        "vi": "Như vậy, người dùng quả thực tiết kiệm được thời gian sàng lọc thông tin, trải nghiệm đọc cũng khá dễ chịu."
+      },
+      {
+        "zh": "然而，学者们很早就提出了“信息茧房”的概念：人们如果长期只接触自己感兴趣或认同的信息，就会像蚕一样，把自己包裹在由信息织成的茧中。",
+        "vi": "Tuy nhiên, các học giả từ lâu đã đưa ra khái niệm «kén thông tin»: nếu con người lâu dài chỉ tiếp xúc với thông tin mình quan tâm hoặc tán đồng, họ sẽ giống như con tằm, tự bọc mình trong chiếc kén dệt bằng thông tin."
+      },
+      {
+        "zh": "久而久之，人的视野会越发狭窄，对不同观点的包容度也随之降低。",
+        "vi": "Lâu dần, tầm nhìn của con người sẽ ngày càng hẹp, mức độ bao dung với quan điểm khác cũng theo đó giảm đi."
+      },
+      {
+        "zh": "更值得警惕的是，在社交媒体上，观点相近的人容易聚集在一起，相互强化，形成所谓的“回音室效应”。一旦遇到相反意见，便很容易产生对立情绪。",
+        "vi": "Đáng cảnh giác hơn là, trên mạng xã hội, những người có quan điểm gần nhau dễ tụ lại, củng cố lẫn nhau, hình thành cái gọi là «hiệu ứng buồng vang». Một khi gặp ý kiến trái chiều, họ rất dễ nảy sinh tâm lý đối đầu."
+      },
+      {
+        "zh": "当然，话又说回来，算法本身并无善恶之分，关键在于如何设计和使用。",
+        "vi": "Tất nhiên, nói đi cũng phải nói lại, bản thân thuật toán không có thiện ác, mấu chốt nằm ở cách thiết kế và sử dụng."
+      },
+      {
+        "zh": "一些平台已经开始尝试在推荐中加入多样化的内容；与此同时，也允许用户自主关闭个性化推荐。",
+        "vi": "Một số nền tảng đã bắt đầu thử đưa nội dung đa dạng vào phần đề xuất; đồng thời cũng cho phép người dùng tự tắt chức năng đề xuất cá nhân hóa."
+      },
+      {
+        "zh": "对个人而言，不妨有意识地拓宽阅读范围，主动接触不同领域、不同立场的信息。",
+        "vi": "Về phía cá nhân, chúng ta không ngại chủ động mở rộng phạm vi đọc, tích cực tiếp xúc với thông tin thuộc các lĩnh vực, lập trường khác nhau."
+      },
+      {
+        "zh": "综上所述，在信息爆炸的时代，真正稀缺的不是信息本身，而是独立思考的能力。",
+        "vi": "Tóm lại, trong thời đại bùng nổ thông tin, thứ thực sự khan hiếm không phải là thông tin, mà là năng lực tư duy độc lập."
+      }
+    ],
+    "questions": [
+      {
+        "q": "平台主要根据什么推测用户的喜好？",
+        "vi": "Nền tảng chủ yếu dựa vào đâu để suy đoán sở thích người dùng?",
+        "options": [
+          "用户的年龄和职业",
+          "用户的浏览记录、点赞和停留时间",
+          "专家的建议",
+          "报纸的排行榜"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "“信息茧房”指的是什么？",
+        "vi": "«Kén thông tin» chỉ điều gì?",
+        "options": [
+          "人们完全不使用手机",
+          "信息传播速度太慢",
+          "人们长期只接触自己感兴趣或认同的信息",
+          "蚕丝生产技术"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "根据文章，“回音室效应”是怎样形成的？",
+        "vi": "Theo bài, «hiệu ứng buồng vang» hình thành như thế nào?",
+        "options": [
+          "观点相近的人聚集在一起，相互强化",
+          "用户自主关闭了个性化推荐",
+          "平台推送了多样化的内容",
+          "人们阅读了不同立场的信息"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "作者对算法本身持什么态度？",
+        "vi": "Tác giả có thái độ thế nào với bản thân thuật toán?",
+        "options": [
+          "算法应该被全部禁止",
+          "算法完全有益无害",
+          "算法与信息茧房无关",
+          "算法本身无善恶，关键在于如何设计和使用"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "作者认为，信息时代真正稀缺的是什么？",
+        "vi": "Tác giả cho rằng điều thực sự khan hiếm trong thời đại thông tin là gì?",
+        "options": [
+          "信息本身",
+          "独立思考的能力",
+          "智能手机",
+          "社交媒体"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r7-07",
+    "level": 7,
+    "type": "passage",
+    "title": "Bảo tồn số hóa hang đá Mạc Cao (Đôn Hoàng)",
+    "titleZh": "敦煌莫高窟的数字化保护",
+    "lines": [
+      {
+        "zh": "莫高窟位于甘肃敦煌，始建于公元四世纪，历经一千多年的开凿，现存洞窟七百余个、壁画四万五千多平方米，被誉为“东方艺术宝库”。",
+        "vi": "Hang Mạc Cao nằm ở Đôn Hoàng, Cam Túc, bắt đầu xây dựng từ thế kỷ IV, trải qua hơn một nghìn năm đục đẽo, hiện còn hơn 700 hang và hơn 45.000 mét vuông bích họa, được mệnh danh là «kho báu nghệ thuật phương Đông»."
+      },
+      {
+        "zh": "然而，这些珍贵的壁画极为脆弱。风沙侵蚀、温湿度变化，以及游客呼出的二氧化碳，都会使壁画逐渐褪色、起甲甚至脱落。",
+        "vi": "Tuy nhiên, những bức bích họa quý giá này vô cùng mong manh. Sự xâm thực của gió cát, biến đổi nhiệt độ – độ ẩm, cùng khí CO2 du khách thở ra đều khiến bích họa dần phai màu, bong vảy, thậm chí rơi rụng."
+      },
+      {
+        "zh": "随着游客数量逐年增加，保护与开放之间的矛盾越发突出：开放过多，文物受损；限制参观，公众又难以领略其魅力。",
+        "vi": "Khi lượng du khách tăng qua từng năm, mâu thuẫn giữa bảo tồn và mở cửa ngày càng nổi bật: mở cửa quá mức thì di vật bị tổn hại; hạn chế tham quan thì công chúng lại khó cảm nhận được sức hút của nó."
+      },
+      {
+        "zh": "早在上世纪八十年代末，敦煌研究院的学者们就提出了一个大胆的设想：利用计算机技术为莫高窟建立数字档案，让文物“永久保存、永续利用”。",
+        "vi": "Ngay từ cuối thập niên 80 thế kỷ trước, các học giả của Viện nghiên cứu Đôn Hoàng đã đưa ra một ý tưởng táo bạo: dùng công nghệ máy tính lập hồ sơ số cho Mạc Cao, để di sản được «lưu giữ vĩnh viễn, sử dụng lâu dài»."
+      },
+      {
+        "zh": "经过三十多年的努力，研究院已完成了数百个洞窟的数字化采集，精度极高，连壁画上细微的笔触都清晰可见。",
+        "vi": "Sau hơn ba mươi năm nỗ lực, viện đã hoàn thành thu thập số hóa hàng trăm hang, độ chính xác cực cao, đến cả những nét bút nhỏ trên bích họa cũng thấy rõ."
+      },
+      {
+        "zh": "这样一来，研究人员无需频频进入洞窟，便可在电脑上开展研究；普通人也能通过网络“走进”洞窟，欣赏千年前的艺术珍品。",
+        "vi": "Nhờ vậy, nhà nghiên cứu không cần thường xuyên vào hang mà vẫn nghiên cứu được trên máy tính; người bình thường cũng có thể qua mạng «bước vào» hang, thưởng thức kiệt tác nghệ thuật nghìn năm trước."
+      },
+      {
+        "zh": "与此同时，景区推行了预约参观和“先看数字电影、再进实体洞窟”的模式，既缩短了游客在洞窟内的停留时间，又提高了参观质量。",
+        "vi": "Đồng thời, khu di tích áp dụng hình thức đặt lịch tham quan và mô hình «xem phim số trước, vào hang thật sau», vừa rút ngắn thời gian du khách lưu lại trong hang, vừa nâng cao chất lượng tham quan."
+      },
+      {
+        "zh": "有人担心，数字化会让人们不再愿意亲临现场。按说，这种担心不无道理，但事实证明，精美的数字影像反倒激发了更多人实地参观的兴趣。",
+        "vi": "Có người lo số hóa sẽ khiến người ta không còn muốn đến tận nơi. Theo lý mà nói, nỗi lo này không phải vô căn cứ, nhưng thực tế cho thấy hình ảnh số tinh xảo trái lại còn khơi dậy hứng thú tham quan thực địa của nhiều người hơn."
+      },
+      {
+        "zh": "莫高窟的实践表明，科技与文化遗产保护并非对立，而是可以相辅相成。",
+        "vi": "Thực tiễn ở Mạc Cao cho thấy khoa học công nghệ và bảo tồn di sản văn hóa không đối lập, mà có thể bổ trợ cho nhau."
+      }
+    ],
+    "questions": [
+      {
+        "q": "莫高窟现存洞窟大约有多少个？",
+        "vi": "Hang Mạc Cao hiện còn khoảng bao nhiêu hang?",
+        "options": [
+          "四百余个",
+          "七百余个",
+          "四万五千个",
+          "一千多个"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "下列哪一项不是文中提到的壁画受损原因？",
+        "vi": "Điều nào sau đây KHÔNG phải nguyên nhân làm hỏng bích họa được nhắc trong bài?",
+        "options": [
+          "风沙侵蚀",
+          "温湿度变化",
+          "游客呼出的二氧化碳",
+          "地震"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "为莫高窟建立数字档案的设想是什么时候提出的？",
+        "vi": "Ý tưởng lập hồ sơ số cho Mạc Cao được đưa ra khi nào?",
+        "options": [
+          "上世纪八十年代末",
+          "公元四世纪",
+          "本世纪初",
+          "三年前"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "“先看数字电影、再进实体洞窟”的模式有什么好处？",
+        "vi": "Mô hình «xem phim số trước, vào hang thật sau» có lợi ích gì?",
+        "options": [
+          "增加门票收入",
+          "让游客不再进入洞窟",
+          "缩短游客在洞窟内的停留时间，提高参观质量",
+          "减少研究人员的数量"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "事实证明，数字影像对实地参观产生了什么影响？",
+        "vi": "Thực tế cho thấy hình ảnh số ảnh hưởng thế nào đến việc tham quan thực địa?",
+        "options": [
+          "使参观人数大幅减少",
+          "激发了更多人实地参观的兴趣",
+          "没有产生任何影响",
+          "导致洞窟被关闭"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r7-08",
+    "level": 7,
+    "type": "passage",
+    "title": "Già hóa dân số và mô hình dưỡng lão tại cộng đồng",
+    "titleZh": "人口老龄化与社区居家养老",
+    "lines": [
+      {
+        "zh": "根据国家统计局的数据，截至2023年底，中国六十岁及以上人口已接近三亿，占总人口的两成以上。人口老龄化已成为不可回避的社会现实。",
+        "vi": "Theo số liệu của Tổng cục Thống kê, tính đến cuối năm 2023, dân số từ 60 tuổi trở lên của Trung Quốc đã gần 300 triệu, chiếm hơn 20% tổng dân số. Già hóa dân số đã trở thành hiện thực xã hội không thể né tránh."
+      },
+      {
+        "zh": "在传统观念中，“养儿防老”历来是中国家庭主要的养老方式。然而，随着城市化进程加快和家庭规模缩小，越来越多的年轻人远离家乡工作，“空巢老人”的数量不断增加。",
+        "vi": "Trong quan niệm truyền thống, «nuôi con để dưỡng già» xưa nay là cách dưỡng lão chủ yếu của gia đình Trung Quốc. Tuy nhiên, cùng với đô thị hóa tăng tốc và quy mô gia đình thu nhỏ, ngày càng nhiều người trẻ đi làm xa quê, số «người già tổ trống» không ngừng tăng."
+      },
+      {
+        "zh": "住进养老院似乎是一种选择，但不少老人并不愿意离开熟悉的环境，何况优质养老机构床位紧张，费用也颇高。",
+        "vi": "Vào viện dưỡng lão dường như là một lựa chọn, nhưng nhiều cụ không muốn rời môi trường quen thuộc, huống hồ các cơ sở dưỡng lão chất lượng cao thì thiếu giường, chi phí lại khá cao."
+      },
+      {
+        "zh": "在这样的背景下，“社区居家养老”模式应运而生。所谓社区居家养老，即老人仍住在自己家中，由社区提供日间照料、助餐、医疗保健、精神慰藉等服务。",
+        "vi": "Trong bối cảnh đó, mô hình «dưỡng lão tại nhà dựa vào cộng đồng» ra đời. Cái gọi là dưỡng lão tại nhà dựa vào cộng đồng, tức là người già vẫn sống tại nhà mình, cộng đồng cung cấp các dịch vụ như chăm sóc ban ngày, hỗ trợ bữa ăn, y tế, an ủi tinh thần."
+      },
+      {
+        "zh": "以上海为例，许多街道建起了“长者食堂”，老人花十几元便能吃上一顿营养均衡的午餐；行动不便的，还可以享受送餐上门服务。",
+        "vi": "Lấy Thượng Hải làm ví dụ, nhiều phường đã xây «nhà ăn người cao tuổi», các cụ chỉ cần hơn mười tệ là có bữa trưa cân bằng dinh dưỡng; ai đi lại bất tiện còn được giao cơm tận nhà."
+      },
+      {
+        "zh": "一些社区还引入了智能设备：老人在家中摔倒，传感器会自动报警，工作人员数分钟内即可赶到。",
+        "vi": "Một số cộng đồng còn đưa vào thiết bị thông minh: người già ngã trong nhà, cảm biến sẽ tự động báo động, nhân viên có thể đến nơi chỉ trong vài phút."
+      },
+      {
+        "zh": "当然，这一模式尚存在不少问题，如专业护理人员短缺、服务标准不统一、农村地区覆盖不足等。",
+        "vi": "Tất nhiên, mô hình này vẫn còn nhiều vấn đề, như thiếu nhân lực điều dưỡng chuyên nghiệp, tiêu chuẩn dịch vụ không thống nhất, độ phủ ở nông thôn chưa đủ."
+      },
+      {
+        "zh": "总的来说，养老不只是家庭的责任，更需要政府、社区、市场和社会组织共同参与。",
+        "vi": "Nhìn chung, dưỡng lão không chỉ là trách nhiệm của gia đình, mà càng cần chính phủ, cộng đồng, thị trường và các tổ chức xã hội cùng tham gia."
+      },
+      {
+        "zh": "毕竟，每个人终究都会老去。如何让老人老有所养、老有所乐，考验着一个社会的文明程度。",
+        "vi": "Suy cho cùng, ai rồi cũng sẽ già. Làm thế nào để người già được phụng dưỡng, được vui vẻ lúc tuổi già là thước đo trình độ văn minh của một xã hội."
+      }
+    ],
+    "questions": [
+      {
+        "q": "截至2023年底，中国六十岁及以上人口约占总人口的多少？",
+        "vi": "Tính đến cuối năm 2023, dân số từ 60 tuổi trở lên chiếm khoảng bao nhiêu tổng dân số Trung Quốc?",
+        "options": [
+          "一成左右",
+          "两成以上",
+          "三成以上",
+          "一半左右"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "文中提到的不少老人不愿住养老院的原因，不包括哪一项？",
+        "vi": "Lý do nhiều cụ không muốn vào viện dưỡng lão được nêu trong bài KHÔNG bao gồm điều nào?",
+        "options": [
+          "不愿离开熟悉的环境",
+          "优质机构床位紧张",
+          "费用颇高",
+          "养老院不允许家人探望"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "什么是“社区居家养老”？",
+        "vi": "«Dưỡng lão tại nhà dựa vào cộng đồng» là gì?",
+        "options": [
+          "老人全部住进养老院",
+          "子女辞职回家照顾老人",
+          "老人住在自己家中，由社区提供服务",
+          "老人搬到农村生活"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "上海的“长者食堂”有什么特点？",
+        "vi": "«Nhà ăn người cao tuổi» ở Thượng Hải có đặc điểm gì?",
+        "options": [
+          "价格不高，营养均衡",
+          "只提供晚餐",
+          "只对年轻人开放",
+          "需要提前一个月预约"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "下列哪一项是文中提到的这一模式存在的问题？",
+        "vi": "Điều nào sau đây là vấn đề của mô hình này được nêu trong bài?",
+        "options": [
+          "老人数量减少",
+          "专业护理人员短缺",
+          "智能设备价格太低",
+          "服务标准过于统一"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "r7-09",
+    "level": 7,
+    "type": "passage",
+    "title": "Sự hưng suy của chế độ khoa cử",
+    "titleZh": "科举制度的兴衰",
+    "lines": [
+      {
+        "zh": "科举制度是中国古代通过考试选拔官员的制度，始于隋朝，完善于唐宋，至清末1905年废除，前后延续了一千三百年之久。",
+        "vi": "Chế độ khoa cử là chế độ tuyển chọn quan lại bằng thi cử thời cổ đại Trung Quốc, bắt đầu từ nhà Tùy, hoàn thiện vào thời Đường – Tống, đến cuối Thanh năm 1905 thì bị bãi bỏ, kéo dài tới 1.300 năm."
+      },
+      {
+        "zh": "在科举制度出现之前，官员的选拔主要依靠推荐，门第出身往往起决定性作用，寒门子弟很难进入仕途。",
+        "vi": "Trước khi có khoa cử, việc tuyển chọn quan lại chủ yếu dựa vào tiến cử, xuất thân gia thế thường đóng vai trò quyết định, con em nhà nghèo rất khó bước vào con đường làm quan."
+      },
+      {
+        "zh": "科举制度的出现打破了这一局面。凡读书人，无论出身贵贱，原则上皆可报名应试，凭借才学获取功名。",
+        "vi": "Sự ra đời của khoa cử đã phá vỡ cục diện này. Phàm là người đọc sách, bất kể xuất thân sang hèn, về nguyên tắc đều có thể đăng ký dự thi, dựa vào tài học để đạt công danh."
+      },
+      {
+        "zh": "这一制度在相当程度上促进了社会阶层的流动，也使读书求学的风气遍及全国。“朝为田舍郎，暮登天子堂”正是这种理想的写照。",
+        "vi": "Chế độ này ở mức độ đáng kể đã thúc đẩy sự dịch chuyển giai tầng xã hội, cũng khiến phong trào học hành lan khắp cả nước. Câu «sáng còn là trai cày ruộng, chiều đã bước lên điện thiên tử» chính là hình ảnh của lý tưởng ấy."
+      },
+      {
+        "zh": "与此同时，科举制度对周边国家也产生了深远影响。朝鲜、越南等国都曾仿照中国实行科举考试，越南的科举一直延续到1919年才废止。",
+        "vi": "Đồng thời, khoa cử còn ảnh hưởng sâu rộng đến các nước lân cận. Triều Tiên, Việt Nam… đều từng phỏng theo Trung Quốc tổ chức thi cử; khoa cử ở Việt Nam kéo dài mãi đến năm 1919 mới bị bãi bỏ."
+      },
+      {
+        "zh": "然而，到了明清时期，科举考试的内容逐渐僵化。考生必须按照固定格式写作“八股文”，所论内容局限于儒家经典，独立思考反倒受到压制。",
+        "vi": "Tuy nhiên, đến thời Minh – Thanh, nội dung thi dần trở nên cứng nhắc. Thí sinh phải viết «văn bát cổ» theo khuôn mẫu cố định, nội dung bàn luận bó hẹp trong kinh điển Nho gia, tư duy độc lập trái lại bị kìm hãm."
+      },
+      {
+        "zh": "许多读书人为了功名，一连考了几十年，皓首穷经，却对现实社会和自然科学知之甚少。",
+        "vi": "Nhiều sĩ tử vì công danh đã thi liền mấy chục năm, bạc đầu nghiền ngẫm kinh sách, nhưng lại biết rất ít về xã hội hiện thực và khoa học tự nhiên."
+      },
+      {
+        "zh": "进入近代，面对西方列强的冲击，这一制度越发难以适应时代需要，终于在1905年退出了历史舞台。",
+        "vi": "Bước vào thời cận đại, trước sự tác động của các cường quốc phương Tây, chế độ này càng khó đáp ứng nhu cầu thời đại, cuối cùng rời khỏi vũ đài lịch sử năm 1905."
+      },
+      {
+        "zh": "不过话又说回来，科举所体现的“公平竞争、择优录取”精神，对今天的考试制度和文官制度仍有借鉴意义。",
+        "vi": "Nhưng nói đi cũng phải nói lại, tinh thần «cạnh tranh công bằng, chọn người ưu tú» mà khoa cử thể hiện vẫn có giá trị tham khảo đối với chế độ thi cử và chế độ công chức ngày nay."
+      }
+    ],
+    "questions": [
+      {
+        "q": "科举制度始于哪个朝代？",
+        "vi": "Chế độ khoa cử bắt đầu từ triều đại nào?",
+        "options": [
+          "唐朝",
+          "隋朝",
+          "宋朝",
+          "清朝"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "科举制度出现以前，官员主要通过什么方式选拔？",
+        "vi": "Trước khi có khoa cử, quan lại chủ yếu được tuyển chọn bằng cách nào?",
+        "options": [
+          "考试",
+          "抽签",
+          "推荐",
+          "选举"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "越南的科举考试在哪一年废止？",
+        "vi": "Khoa cử ở Việt Nam bị bãi bỏ vào năm nào?",
+        "options": [
+          "1905年",
+          "1894年",
+          "1919年",
+          "1945年"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "明清时期科举考试的主要问题是什么？",
+        "vi": "Vấn đề chính của khoa cử thời Minh – Thanh là gì?",
+        "options": [
+          "内容僵化，压制独立思考",
+          "考试太容易",
+          "考生人数太少",
+          "只考自然科学"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "作者认为，科举制度的哪种精神至今仍有借鉴意义？",
+        "vi": "Tác giả cho rằng tinh thần nào của khoa cử đến nay vẫn có giá trị tham khảo?",
+        "options": [
+          "写作八股文",
+          "重视门第出身",
+          "皓首穷经",
+          "公平竞争、择优录取"
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": "r7-10",
+    "level": 7,
+    "type": "passage",
+    "title": "Trí tuệ nhân tạo và thị trường lao động",
+    "titleZh": "人工智能与就业市场",
+    "lines": [
+      {
+        "zh": "近年来，以大语言模型为代表的人工智能技术发展迅猛。它不仅能写文章、做翻译，还能编写程序、分析数据，其能力之强令许多人始料未及。",
+        "vi": "Những năm gần đây, công nghệ trí tuệ nhân tạo mà tiêu biểu là các mô hình ngôn ngữ lớn phát triển như vũ bão. Nó không chỉ viết bài, dịch thuật mà còn lập trình, phân tích dữ liệu; năng lực mạnh mẽ của nó khiến nhiều người không lường trước được."
+      },
+      {
+        "zh": "与此同时，一个问题越发引人关注：机器会不会抢走人类的饭碗？",
+        "vi": "Đồng thời, một câu hỏi ngày càng thu hút sự chú ý: liệu máy móc có cướp mất «bát cơm» của con người?"
+      },
+      {
+        "zh": "回顾历史，这种担忧并不新鲜。十九世纪初，英国纺织工人曾因担心失业而砸毁机器；然而，工业革命最终创造的工作岗位，远远多于它所消灭的。",
+        "vi": "Nhìn lại lịch sử, nỗi lo này chẳng mới mẻ gì. Đầu thế kỷ XIX, công nhân dệt ở Anh từng đập phá máy móc vì sợ mất việc; thế nhưng cách mạng công nghiệp rốt cuộc tạo ra nhiều việc làm hơn hẳn số việc làm nó xóa bỏ."
+      },
+      {
+        "zh": "不过话又说回来，这一次的情况颇为不同。以往的机器主要替代体力劳动，而人工智能冲击的恰恰是翻译、客服、会计、设计等脑力工作。",
+        "vi": "Nhưng nói đi cũng phải nói lại, lần này tình hình khá khác. Máy móc trước đây chủ yếu thay thế lao động chân tay, còn trí tuệ nhân tạo lại tác động chính vào các công việc trí óc như dịch thuật, chăm sóc khách hàng, kế toán, thiết kế."
+      },
+      {
+        "zh": "有研究指出，凡是规则明确、重复性强的任务，都极易被自动化；而需要创造力、复杂沟通和情感关怀的工作，短期内则难以被取代。",
+        "vi": "Có nghiên cứu chỉ ra rằng phàm những nhiệm vụ có quy tắc rõ ràng, tính lặp lại cao đều rất dễ bị tự động hóa; còn những công việc cần sáng tạo, giao tiếp phức tạp và quan tâm cảm xúc thì trong ngắn hạn khó bị thay thế."
+      },
+      {
+        "zh": "事实上，更常见的情况并非“机器取代人”，而是“会用机器的人取代不会用的人”。一名熟练使用人工智能工具的设计师，效率可能提高数倍。",
+        "vi": "Thực tế, tình huống phổ biến hơn không phải «máy thay người», mà là «người biết dùng máy thay người không biết dùng». Một nhà thiết kế thành thạo công cụ AI có thể tăng hiệu suất lên gấp mấy lần."
+      },
+      {
+        "zh": "这样一来，劳动者的技能更新便显得尤为重要。各国政府纷纷推出职业培训计划，高校也开始调整专业设置，进而帮助人们适应新的岗位需求。",
+        "vi": "Như vậy, việc cập nhật kỹ năng của người lao động trở nên đặc biệt quan trọng. Chính phủ các nước lần lượt đưa ra chương trình đào tạo nghề, các trường đại học cũng bắt đầu điều chỉnh ngành học, từ đó giúp mọi người thích ứng với nhu cầu vị trí việc làm mới."
+      },
+      {
+        "zh": "当然，技术进步带来的收益如何公平分配、被淘汰的劳动者如何获得保障，这些问题尚无定论，需要全社会共同探讨。",
+        "vi": "Tất nhiên, lợi ích từ tiến bộ công nghệ phân phối thế nào cho công bằng, người lao động bị đào thải được bảo đảm ra sao — những vấn đề này vẫn chưa có lời giải, cần cả xã hội cùng bàn bạc."
+      },
+      {
+        "zh": "总而言之，人工智能终究只是工具。与其焦虑地等待被取代，不如主动学习，与机器合作，让它成为提升自身价值的助手。",
+        "vi": "Tóm lại, trí tuệ nhân tạo suy cho cùng chỉ là công cụ. Thay vì lo âu chờ bị thay thế, chi bằng chủ động học hỏi, hợp tác với máy móc, biến nó thành trợ thủ nâng cao giá trị bản thân."
+      }
+    ],
+    "questions": [
+      {
+        "q": "十九世纪初，英国纺织工人为什么砸毁机器？",
+        "vi": "Đầu thế kỷ XIX, công nhân dệt ở Anh vì sao đập phá máy móc?",
+        "options": [
+          "机器质量太差",
+          "担心失业",
+          "工资太低",
+          "政府要求他们这样做"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "作者认为这一次人工智能带来的冲击有什么不同？",
+        "vi": "Tác giả cho rằng tác động của AI lần này khác ở điểm nào?",
+        "options": [
+          "主要替代体力劳动",
+          "只影响农业",
+          "主要冲击脑力工作",
+          "不会影响任何工作"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "根据研究，哪类工作最容易被自动化？",
+        "vi": "Theo nghiên cứu, loại công việc nào dễ bị tự động hóa nhất?",
+        "options": [
+          "规则明确、重复性强的任务",
+          "需要创造力的工作",
+          "需要复杂沟通的工作",
+          "需要情感关怀的工作"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "文中说更常见的情况是什么？",
+        "vi": "Bài viết nói tình huống phổ biến hơn là gì?",
+        "options": [
+          "机器完全取代人类",
+          "人类拒绝使用机器",
+          "设计师全部失业",
+          "会用机器的人取代不会用的人"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "作者对人工智能的最终看法是什么？",
+        "vi": "Quan điểm cuối cùng của tác giả về AI là gì?",
+        "options": [
+          "应该禁止发展人工智能",
+          "它只是工具，应主动学习并与之合作",
+          "人类注定会被它取代",
+          "它对就业没有任何影响"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+]

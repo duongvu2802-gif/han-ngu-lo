@@ -1,0 +1,594 @@
+[
+ {
+  "no": 426,
+  "level": 7,
+  "group": "词类",
+  "category": "动词",
+  "details": "能愿动词",
+  "content": "需"
+ },
+ {
+  "no": 427,
+  "level": 7,
+  "group": "词类",
+  "category": "代词",
+  "details": "疑问代词",
+  "content": "何"
+ },
+ {
+  "no": 428,
+  "level": 7,
+  "group": "词类",
+  "category": "代词",
+  "details": "指示代词",
+  "content": "该、另、兹"
+ },
+ {
+  "no": 429,
+  "level": 7,
+  "group": "词类",
+  "category": "量词",
+  "details": "名量词",
+  "content": "（1）栋、粒、枚、则、盏（2）复合量词：人次"
+ },
+ {
+  "no": 430,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "关联副词",
+  "content": "亦"
+ },
+ {
+  "no": 431,
+  "level": 7,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出方向、路径",
+  "content": "顺着"
+ },
+ {
+  "no": 432,
+  "level": 7,
+  "group": "词类",
+  "category": "连词",
+  "details": "连接词或词组",
+  "content": "及"
+ },
+ {
+  "no": 433,
+  "level": 7,
+  "group": "词类",
+  "category": "连词",
+  "details": "连接分句或句子",
+  "content": "继而、要不是"
+ },
+ {
+  "no": 434,
+  "level": 7,
+  "group": "词类",
+  "category": "助词",
+  "details": "结构助词",
+  "content": "之"
+ },
+ {
+  "no": 435,
+  "level": 7,
+  "group": "短语",
+  "category": "结构类型",
+  "details": "基本结构类型",
+  "content": "数词+量词+抽象事物"
+ },
+ {
+  "no": 436,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "爱A不A"
+ },
+ {
+  "no": 437,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "半A半B"
+ },
+ {
+  "no": 438,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "东A西B"
+ },
+ {
+  "no": 439,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "非A非B"
+ },
+ {
+  "no": 440,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "忽A忽B"
+ },
+ {
+  "no": 441,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "连A带B"
+ },
+ {
+  "no": 442,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "时A时B"
+ },
+ {
+  "no": 443,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "自A自B"
+ },
+ {
+  "no": 444,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "巴不得"
+ },
+ {
+  "no": 445,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "别提了"
+ },
+ {
+  "no": 446,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "除此之外"
+ },
+ {
+  "no": 447,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "归根到底"
+ },
+ {
+  "no": 448,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "可不是"
+ },
+ {
+  "no": 449,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "没说的"
+ },
+ {
+  "no": 450,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "无论如何"
+ },
+ {
+  "no": 451,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "由此可见"
+ },
+ {
+  "no": 452,
+  "level": 7,
+  "group": "固定格式",
+  "category": "不知……好",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 453,
+  "level": 7,
+  "group": "固定格式",
+  "category": "所谓……就是……",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 454,
+  "level": 7,
+  "group": "固定格式",
+  "category": "无非/不过/只不过/只是……而已/罢了",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 455,
+  "level": 7,
+  "group": "固定格式",
+  "category": "以……为……",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 456,
+  "level": 7,
+  "group": "固定格式",
+  "category": "因……而……",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 457,
+  "level": 7,
+  "group": "句子成分",
+  "category": "宾语",
+  "details": "宾语的语义类型3：  \n（1）方式宾语（2）工具宾语（3）材料宾语（4）目的宾语",
+  "content": ""
+ },
+ {
+  "no": 458,
+  "level": 7,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "程度补语",
+  "content": "程度补语3：（1）形容词/动词+得+不行（2）形容词/动词+得+要命/要死"
+ },
+ {
+  "no": 459,
+  "level": 7,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "状态补语",
+  "content": "状态补语3：“个”引导的补语"
+ },
+ {
+  "no": 460,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "“把”字句",
+  "content": "“把”字句5：表致使  \n（主语+）把+宾语（施事）+动词+了"
+ },
+ {
+  "no": 461,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "被动句",
+  "content": "被动句5：（1）被……所……（2）为……所……"
+ },
+ {
+  "no": 462,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "比较句",
+  "content": "比较句6：（1）比起……（来） \n（2）A +形容词+于+ B  \n（3）A +比+名词+还+名词"
+ },
+ {
+  "no": 463,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "并列复句",
+  "content": "一面……，一面……"
+ },
+ {
+  "no": 464,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "承接复句",
+  "content": "……，此后……"
+ },
+ {
+  "no": 465,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "承接复句",
+  "content": "起初……，……才……"
+ },
+ {
+  "no": 466,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "递进复句",
+  "content": "别说……，连……也/都……；连……也/都……，别说……；别说……， 即使……也……；即使……也……，别说……"
+ },
+ {
+  "no": 467,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "递进复句",
+  "content": "……，况且……"
+ },
+ {
+  "no": 468,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "递进复句",
+  "content": "连……，更不用说……"
+ },
+ {
+  "no": 469,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "递进复句",
+  "content": "……，乃至……"
+ },
+ {
+  "no": 470,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "递进复句",
+  "content": "……，且……"
+ },
+ {
+  "no": 471,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "递进复句",
+  "content": "……，甚至于……"
+ },
+ {
+  "no": 472,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "选择复句",
+  "content": "或……，或……"
+ },
+ {
+  "no": 473,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "选择复句",
+  "content": "宁可/宁愿……，也……"
+ },
+ {
+  "no": 474,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "选择复句",
+  "content": "与其……，不如……"
+ },
+ {
+  "no": 475,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "选择复句",
+  "content": "与其……，宁可/宁愿……"
+ },
+ {
+  "no": 476,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "转折复句",
+  "content": "……，而……（则）……"
+ },
+ {
+  "no": 477,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "转折复句",
+  "content": "……，……倒/反倒……"
+ },
+ {
+  "no": 478,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "假设复句",
+  "content": "倘若/若……，……"
+ },
+ {
+  "no": 479,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "假设复句",
+  "content": "倘若/假设/假使/若……，就/那（么）……"
+ },
+ {
+  "no": 480,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "假设复句",
+  "content": "幸亏……，要不然/不然/要不/否则……"
+ },
+ {
+  "no": 481,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "条件复句",
+  "content": "别管……，都……"
+ },
+ {
+  "no": 482,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "条件复句",
+  "content": "任……，也……"
+ },
+ {
+  "no": 483,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "因果复句",
+  "content": "（因）……，故……"
+ },
+ {
+  "no": 484,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "因果复句",
+  "content": "鉴于……，……"
+ },
+ {
+  "no": 485,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "因果复句",
+  "content": "（由于）……，以致……"
+ },
+ {
+  "no": 486,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "因果复句",
+  "content": "……，以至于……"
+ },
+ {
+  "no": 487,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "因果复句",
+  "content": "之所以……，是因为/是由于……"
+ },
+ {
+  "no": 488,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "让步复句",
+  "content": "固然……，也……"
+ },
+ {
+  "no": 489,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "让步复句",
+  "content": "……固然……，但是/可是/不过……"
+ },
+ {
+  "no": 490,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "让步复句",
+  "content": "即便……，也……"
+ },
+ {
+  "no": 491,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "让步复句",
+  "content": "虽说……，但是/可是/不过……"
+ },
+ {
+  "no": 492,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "让步复句",
+  "content": "纵然……，也……"
+ },
+ {
+  "no": 493,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "目的复句",
+  "content": "……，以……"
+ },
+ {
+  "no": 494,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "目的复句",
+  "content": "……，以免/免得……"
+ },
+ {
+  "no": 495,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "解说复句",
+  "content": "……，也就是说……"
+ },
+ {
+  "no": 496,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "紧缩复句",
+  "content": "（要+）动词+就+动词+个+补语"
+ },
+ {
+  "no": 497,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "紧缩复句",
+  "content": "动词（+宾语1）+就+动词（+宾语1），别……"
+ },
+ {
+  "no": 498,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "多重复句",
+  "content": "三重或三重以上的复句"
+ },
+ {
+  "no": 499,
+  "level": 7,
+  "group": "强调的方法",
+  "category": "用反问句表示强调 \n反问句3：何必/何苦……呢？",
+  "details": "",
+  "content": ""
+ }
+]

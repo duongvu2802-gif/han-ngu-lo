@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #faf7f2;
+  --color-ink: #1c1917;
+  --color-brand: #b91c1c;
+  --color-brand-dark: #991b1b;
+  --color-brand-soft: #fef2f2;
+  --color-gold: #b45309;
+  --color-t1: #dc2626;
+  --color-t2: #16a34a;
+  --color-t3: #2563eb;
+  --color-t4: #9333ea;
+  --color-t5: #78716c;
+  --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  --font-han: "KaiTi", "STKaiti", "Kaiti SC", "AR PL UKai CN", "Noto Serif CJK SC", "Microsoft YaHei", serif;
+}
+
+html, body, #root { min-height: 100%; }
+body { background: var(--color-paper); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+
+.han { font-family: var(--font-han); }
+ruby { ruby-position: over; }
+ruby rt { font-size: 0.4em; font-family: var(--font-sans); letter-spacing: -0.02em; line-height: 1; }
+
+.card { background: #fff; border: 1px solid #e7e5e4; border-radius: 1rem; box-shadow: 0 1px 2px rgb(0 0 0 / 0.04); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border-radius: .75rem; padding: .6rem 1.1rem; font-weight: 600; transition: all .15s; cursor: pointer; user-select: none; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn-primary { background: var(--color-brand); color: #fff; }
+.btn-primary:hover:not(:disabled) { background: var(--color-brand-dark); }
+.btn-ghost { background: #fff; border: 1px solid #d6d3d1; color: var(--color-ink); }
+.btn-ghost:hover:not(:disabled) { background: #f5f5f4; }
+.btn-soft { background: var(--color-brand-soft); color: var(--color-brand); }
+.btn-soft:hover:not(:disabled) { background: #fee2e2; }
+.chip { display: inline-flex; align-items: center; gap: .25rem; border-radius: 999px; padding: .15rem .6rem; font-size: .75rem; font-weight: 600; }
+.opt { width: 100%; text-align: left; border: 2px solid #e7e5e4; background: #fff; border-radius: .9rem; padding: .75rem 1rem; transition: all .12s; cursor: pointer; }
+.opt:hover:not(:disabled) { border-color: #a8a29e; }
+.opt.correct { border-color: #16a34a; background: #f0fdf4; }
+.opt.wrong { border-color: #dc2626; background: #fef2f2; }
+.opt.selected { border-color: var(--color-brand); background: var(--color-brand-soft); }
+.input { width: 100%; border: 2px solid #e7e5e4; border-radius: .75rem; padding: .6rem .9rem; background: #fff; outline: none; }
+.input:focus { border-color: var(--color-brand); }
+.prose-vi p { margin: .4rem 0; line-height: 1.7; }
+.prose-vi strong { color: var(--color-brand-dark); }
+
+@keyframes pop { 0% { transform: scale(.96); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
+.pop { animation: pop .18s ease-out; }

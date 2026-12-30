@@ -1,0 +1,2710 @@
+{
+ "L1-0380": [
+  "tôi, mình, tớ"
+ ],
+ "L1-0067": [
+  "(trợ từ) của — chỉ sở hữu, nối định ngữ với danh từ",
+  "(trợ từ) tạo cụm danh từ: cái…, người…",
+  "(trợ từ cuối câu) nhấn mạnh sự khẳng định"
+ ],
+ "L1-0210": [
+  "(trợ từ) đã, rồi — chỉ hành động hoàn thành",
+  "(trợ từ cuối câu) rồi — chỉ sự thay đổi"
+ ],
+ "L1-0271": [
+  "bạn, anh, chị, em (ngôi thứ hai)"
+ ],
+ "L1-0354": [
+  "anh ấy, ông ấy, cậu ấy (ngôi thứ ba, nam)",
+  "người ấy (khi không phân biệt giới tính)",
+  "khác (vd: nơi khác, ngày khác)"
+ ],
+ "L1-0337": [
+  "là",
+  "đúng, phải",
+  "vâng, dạ (đáp lời)",
+  "(nhấn mạnh) quả thật là, đúng là"
+ ],
+ "L1-0034": [
+  "không, chẳng (phủ định)",
+  "không (câu trả lời phủ định)"
+ ],
+ "L1-0427": [
+  "một, số một",
+  "cả, toàn bộ (vd: cả ngày)",
+  "(một… là…) hễ, vừa… là…"
+ ],
+ "L1-0455": [
+  "ở, có mặt; còn (sống)",
+  "(giới từ) ở, tại",
+  "(phó từ) đang — chỉ hành động đang diễn ra"
+ ],
+ "L1-0464": [
+  "này, đây",
+  "cái này, việc này"
+ ],
+ "L1-0441": [
+  "có, sở hữu",
+  "có (tồn tại), vd: trên bàn có sách"
+ ],
+ "L1-0120": [
+  "(lượng từ) cái, chiếc, người… — lượng từ thông dụng nhất"
+ ],
+ "L1-0356": [
+  "cô ấy, chị ấy, bà ấy"
+ ],
+ "L1-0305": [
+  "người",
+  "con người, mọi người"
+ ],
+ "L1-0146": [
+  "rất, lắm",
+  "(đặt trước tính từ làm vị ngữ, có khi không nhấn mạnh)"
+ ],
+ "L1-0227": [
+  "(trợ từ nghi vấn cuối câu) không? — câu hỏi có/không"
+ ],
+ "L1-0423": [
+  "muốn, cần, đòi",
+  "phải, cần phải",
+  "sắp, sẽ",
+  "nếu, nếu như"
+ ],
+ "L1-0381": [
+  "chúng tôi, chúng ta"
+ ],
+ "L1-0160": [
+  "biết (làm gì, do học mà có)",
+  "sẽ, có thể sẽ (chỉ khả năng)",
+  "cuộc họp, hội nghị",
+  "gặp gỡ, gặp mặt"
+ ],
+ "L1-0205": [
+  "đến, tới",
+  "(thay cho động từ cụ thể) làm, để tôi làm",
+  "(bổ ngữ xu hướng) lại, về phía người nói",
+  "(sau số từ) khoảng, ngoài, hơn"
+ ],
+ "L1-0359": [
+  "ngày",
+  "trời, bầu trời",
+  "(lượng từ) ngày — đếm số ngày",
+  "thời tiết, trời (vd: trời nóng)"
+ ],
+ "L1-0232": [
+  "(phó từ) chưa, không — phủ định hành động đã qua",
+  "không có"
+ ],
+ "L1-0315": [
+  "trên, phía trên",
+  "trước, lần trước (vd: tuần trước)",
+  "lên, đi lên, lên (xe)",
+  "đi (học, làm); lên (lớp)"
+ ],
+ "L1-0064": [
+  "đến, tới",
+  "cho đến, đến (thời gian, địa điểm)",
+  "(bổ ngữ kết quả) được, thấy — chỉ đạt được"
+ ],
+ "L1-0302": [
+  "đi, đến (nơi khác)",
+  "bỏ đi, loại bỏ",
+  "(chỉ thời gian) đã qua, vd: năm ngoái"
+ ],
+ "L1-0349": [
+  "nói",
+  "giải thích, kể",
+  "mắng, phê bình",
+  "học thuyết, thuyết"
+ ],
+ "L1-0400": [
+  "nghĩ, suy nghĩ",
+  "muốn, mong muốn",
+  "nhớ (ai, nơi nào)",
+  "cho rằng, đoán"
+ ],
+ "L1-0138": [
+  "tốt, hay, giỏi",
+  "được, ừ, được rồi (đồng ý)",
+  "(trước động từ) dễ…, vd: dễ làm",
+  "(bổ ngữ) xong, xong xuôi"
+ ],
+ "L1-0254": [
+  "kia, đó, ấy",
+  "vậy thì, thế thì"
+ ],
+ "L1-0328": [
+  "gì, cái gì",
+  "bất cứ gì, cái gì đó"
+ ],
+ "L1-0270": [
+  "có thể, có khả năng",
+  "được phép (dùng trong câu hỏi, phủ định)",
+  "năng lực, khả năng",
+  "năng lượng"
+ ],
+ "L1-0192": [
+  "nhìn, xem, ngắm",
+  "đọc (sách, báo)",
+  "thăm, thăm hỏi",
+  "khám (bệnh); thấy, cho rằng"
+ ],
+ "L1-0094": [
+  "nhiều",
+  "hơn, dư, lẻ (sau số từ), vd: hơn mười",
+  "bao nhiêu, bao (hỏi mức độ), vd: cao bao nhiêu",
+  "thật là, biết bao (cảm thán)"
+ ],
+ "L1-0418": [
+  "học, học tập",
+  "bắt chước, học theo",
+  "môn học, ngành học, học thuyết"
+ ],
+ "L1-0089": [
+  "đều, tất cả",
+  "ngay cả, thậm chí (… cũng)",
+  "đã (… rồi)"
+ ],
+ "L1-0500": [
+  "làm (việc gì)",
+  "làm, nấu (món ăn), may (quần áo)",
+  "làm, trở thành (vd: làm giáo viên)",
+  "dùng làm, coi như"
+ ],
+ "L1-0389": [
+  "dưới, phía dưới",
+  "sau, kế tiếp (vd: tuần sau)",
+  "xuống, đi xuống",
+  "(mưa, tuyết) rơi; tan (học, làm)"
+ ],
+ "L1-0061": [
+  "to, lớn",
+  "lớn tuổi, cả (vd: anh cả)",
+  "(trước động từ) rất, hết sức"
+ ],
+ "L1-0186": [
+  "thì, liền (sau mệnh đề điều kiện)",
+  "ngay, liền, lập tức",
+  "chỉ, chỉ có",
+  "chính là, đúng là"
+ ],
+ "L1-0169": [
+  "nhà, gia đình",
+  "(lượng từ) nhà, hiệu — cho gia đình, cửa hàng, công ty",
+  "nhà… (người chuyên môn), vd: nhà khoa học"
+ ],
+ "L1-0145": [
+  "và, với (nối danh từ)",
+  "(giới từ) với, cùng với",
+  "hòa, hòa nhã, hài hòa",
+  "(thể thao) hòa"
+ ],
+ "L1-0131": [
+  "qua, đi qua, băng qua",
+  "trải qua, sống (qua ngày)",
+  "đón, ăn (Tết, sinh nhật)",
+  "quá (mức)"
+ ],
+ "L1-0236": [
+  "không có",
+  "(phó từ) chưa, không — phủ định hành động",
+  "không bằng (so sánh)"
+ ],
+ "L1-0213": [
+  "trong, bên trong",
+  "mặt trong, lớp lót (áo)",
+  "dặm (đơn vị đo chiều dài, bằng 500 mét)"
+ ],
+ "L1-0092": [
+  "đúng, chính xác",
+  "(giới từ) đối với, với",
+  "đối xử, đối đãi",
+  "(lượng từ) đôi, cặp"
+ ],
+ "L1-0076": [
+  "(lượng từ) giờ (chỉ giờ); một chút, một ít",
+  "điểm, chấm, dấu chấm",
+  "gọi (món ăn)",
+  "chấm; châm (lửa); gật (đầu)"
+ ],
+ "L1-0121": [
+  "cho, đưa cho, tặng",
+  "(giới từ) cho, giúp (làm gì cho ai)",
+  "(giới từ) bị, được (dùng trong câu bị động)"
+ ],
+ "L1-0042": [
+  "xe, xe cộ",
+  "ô tô, xe hơi"
+ ],
+ "L1-0355": [
+  "họ, bọn họ, các anh ấy"
+ ],
+ "L1-0335": [
+  "việc, sự việc, chuyện",
+  "công việc",
+  "sự cố, chuyện rắc rối"
+ ],
+ "L1-0388": [
+  "thích, ưa thích"
+ ],
+ "L1-0188": [
+  "mở (cửa, hộp…)",
+  "lái (xe, tàu)",
+  "bật (đèn, máy)",
+  "tổ chức, mở (cuộc họp); (hoa) nở; (nước) sôi"
+ ],
+ "L1-0287": [
+  "dậy, đứng dậy, thức dậy",
+  "nổi lên, xuất hiện, bắt đầu",
+  "(bổ ngữ) lên — chỉ hướng lên trên",
+  "(lượng từ) vụ, trận — cho sự việc, sự cố"
+ ],
+ "L1-0474": [
+  "biết",
+  "hiểu, nhận thức được"
+ ],
+ "L1-0151": [
+  "lời, lời nói, câu nói",
+  "tiếng (ngôn ngữ), vd: tiếng Trung",
+  "chuyện, câu chuyện"
+ ],
+ "L1-0066": [
+  "(trợ từ kết cấu) một cách… — nối trạng ngữ với động từ"
+ ],
+ "L1-0069": [
+  "đất, mặt đất",
+  "ruộng đất, đất đai",
+  "nơi, vùng, địa điểm",
+  "sàn nhà"
+ ],
+ "L1-0128": [
+  "nước, quốc gia",
+  "(thuộc) quốc gia, của nước"
+ ],
+ "L1-0469": [
+  "(trợ từ) đang… — chỉ hành động, trạng thái kéo dài",
+  "(trợ từ) chỉ cách thức đi kèm, vd: ngồi mà ăn"
+ ],
+ "L1-0046": [
+  "ăn",
+  "uống (thuốc)",
+  "ăn ở (nhà ăn, quán)",
+  "chịu, bị (thiệt, khổ)"
+ ],
+ "L1-0048": [
+  "ra, đi ra, xuất",
+  "xảy ra, phát sinh",
+  "sản xuất, ra (sản phẩm), xuất bản",
+  "(bổ ngữ) ra — chỉ hướng ra ngoài, kết quả"
+ ],
+ "L1-0476": [
+  "giữa, ở giữa, trung tâm",
+  "trong (phạm vi), trong khi",
+  "đang (trong quá trình), vd: đang phát triển"
+ ],
+ "L1-0132": [
+  "vẫn, vẫn còn",
+  "còn, thêm nữa",
+  "còn hơn, hơn nữa (so sánh)",
+  "cũng tạm, tương đối (vd: cũng được)"
+ ],
+ "L1-0153": [
+  "trả, trả lại, hoàn trả"
+ ],
+ "L1-0440": [
+  "dùng, sử dụng",
+  "(giới từ) bằng, dùng (công cụ, cách)",
+  "cần (thường dùng với phủ định: không cần)",
+  "công dụng, tác dụng"
+ ],
+ "L1-0077": [
+  "điện",
+  "bị điện giật"
+ ],
+ "L1-0401": [
+  "nhỏ, bé",
+  "trẻ, nhỏ tuổi",
+  "(đặt trước họ) gọi thân mật người trẻ"
+ ],
+ "L1-0022": [
+  "(lượng từ) quyển, cuốn — cho sách vở",
+  "gốc, rễ, căn bản",
+  "của mình, này (vd: trường này)",
+  "vốn, vốn dĩ, ban đầu"
+ ],
+ "L1-0172": [
+  "(lượng từ) gian, căn — cho phòng",
+  "giữa, trong khoảng",
+  "phòng, gian phòng"
+ ],
+ "L1-0341": [
+  "sách",
+  "thư, thư tín",
+  "văn bản, giấy tờ"
+ ],
+ "L1-0492": [
+  "nhất (đặt trước tính từ, động từ), vd: tốt nhất"
+ ],
+ "L1-0056": [
+  "đánh, đập",
+  "gọi (điện thoại)",
+  "chơi (bóng, bài)",
+  "đánh (máy chữ); mở (ô); bắt (xe)"
+ ],
+ "L1-0296": [
+  "mời",
+  "xin, vui lòng (lời đề nghị lịch sự)",
+  "mời ăn, đãi, khao",
+  "xin, thỉnh cầu (xin nghỉ…)"
+ ],
+ "L1-0038": [
+  "thường, thường thường",
+  "bình thường, thông thường",
+  "lâu dài, không đổi"
+ ],
+ "L1-0273": [
+  "năm",
+  "(lượng từ) năm — đếm số năm",
+  "tuổi, tuổi tác",
+  "Tết, năm mới"
+ ],
+ "L1-0425": [
+  "cũng",
+  "ngay cả… cũng (nhấn mạnh)",
+  "vừa… vừa…, cũng… cũng…"
+ ],
+ "L1-0173": [
+  "thấy, nhìn thấy",
+  "gặp, gặp mặt",
+  "ý kiến, quan điểm"
+ ],
+ "L1-0379": [
+  "hỏi",
+  "hỏi thăm"
+ ],
+ "L1-0470": [
+  "(phó từ) thật, thật là, quả thật",
+  "thật, thực, chân thật",
+  "rõ, rõ ràng (vd: nghe rõ)"
+ ],
+ "L1-0054": [
+  "(giới từ) từ — chỉ điểm xuất phát",
+  "(giới từ) qua, ngang qua",
+  "theo, đi theo, nghe theo",
+  "(trước phủ định) chưa từng, xưa nay"
+ ],
+ "L1-0291": [
+  "trước, phía trước",
+  "trước (thời gian), trước đây",
+  "đầu, đầu tiên (vd: ba người đầu)",
+  "cũ, cựu (vd: cựu chủ tịch)"
+ ],
+ "L1-0024": [
+  "(giới từ) hơn, so với (câu so sánh)",
+  "so sánh, so",
+  "tỉ số, tỉ lệ (vd: 2 so với 1)",
+  "ra hiệu, khoa tay"
+ ],
+ "L1-0154": [
+  "về, trở về, quay về",
+  "trả lời, hồi đáp",
+  "quay (đầu, người) lại",
+  "(lượng từ) lần, lượt; hồi (tiểu thuyết)"
+ ],
+ "L1-0333": [
+  "lúc, khi, khi nào",
+  "thời gian, thời giờ"
+ ],
+ "L1-0416": [
+  "được, ổn, được đấy",
+  "giỏi, có năng lực",
+  "đi, đi lại",
+  "làm, thực hiện"
+ ],
+ "L1-0250": [
+  "nào, cái nào",
+  "đâu, làm sao (câu phản vấn)"
+ ],
+ "L1-0308": [
+  "ngày",
+  "ngày (trong tháng)",
+  "mặt trời",
+  "Nhật Bản (viết tắt)"
+ ],
+ "L1-0358": [
+  "quá, lắm (mức độ quá cao)",
+  "rất, thật (dùng trong câu cảm thán)",
+  "(dùng với phủ định) không… lắm"
+ ],
+ "L1-0025": [
+  "đừng, chớ",
+  "khác (vd: người khác)",
+  "chia tay, từ biệt",
+  "cài, kẹp, ghim"
+ ],
+ "L1-0124": [
+  "làm việc",
+  "công việc, việc làm, nghề nghiệp",
+  "(máy móc) hoạt động, vận hành"
+ ],
+ "L1-0372": [
+  "muộn, trễ",
+  "tối, buổi tối, ban đêm"
+ ],
+ "L1-0274": [
+  "ông, bà, ngài, anh, chị (ngôi thứ hai, kính trọng)"
+ ],
+ "L1-0147": [
+  "sau, phía sau, đằng sau",
+  "sau, sau này, sau khi",
+  "hoàng hậu"
+ ],
+ "L1-0228": [
+  "mua"
+ ],
+ "L1-0207": [
+  "già, già cả",
+  "cũ, lâu năm",
+  "(trước họ, thứ tự) gọi thân mật, vd: anh Vương",
+  "luôn, cứ, mãi (phó từ)"
+ ],
+ "L1-0294": [
+  "tiền, tiền bạc",
+  "đồng tiền, tiền xu",
+  "tiền (đơn vị khối lượng, bằng 5 gam)"
+ ],
+ "L1-0361": [
+  "nghe",
+  "nghe theo, vâng lời",
+  "(lượng từ) lon — cho đồ uống đóng lon"
+ ],
+ "L1-0204": [
+  "nhanh, mau",
+  "sắp, sắp sửa (… rồi)",
+  "nhanh lên, mau lên",
+  "sắc, bén; vui vẻ, sảng khoái"
+ ],
+ "L1-0472": [
+  "(phó từ) đang, đang lúc",
+  "đúng, vừa đúng, chính",
+  "thẳng, ngay ngắn",
+  "chính, chủ yếu; dương (số)"
+ ],
+ "L1-0332": [
+  "mười"
+ ],
+ "L1-0384": [
+  "phía tây, hướng tây",
+  "phương Tây, (kiểu) Tây"
+ ],
+ "L1-0460": [
+  "thế nào, làm sao, như thế nào",
+  "sao, tại sao",
+  "(với phủ định) không… lắm, không mấy"
+ ],
+ "L1-0122": [
+  "(giới từ) với, cùng với",
+  "(liên từ) và",
+  "đi theo, theo sau",
+  "gót (chân, giày)"
+ ],
+ "L1-0005": [
+  "(trợ từ cuối câu) nhé, đi — chỉ đề nghị, rủ rê",
+  "(trợ từ cuối câu) chứ, phải không — chỉ phỏng đoán"
+ ],
+ "L1-0339": [
+  "tay, bàn tay",
+  "người làm nghề, người giỏi (vd: tay đua, ca sĩ)"
+ ],
+ "L1-0485": [
+  "ở, sống, cư trú",
+  "trọ, ở lại (khách sạn)",
+  "(bổ ngữ) chặt, vững — chỉ sự cố định",
+  "dừng, ngừng"
+ ],
+ "L1-0013": [
+  "giúp, giúp đỡ",
+  "(lượng từ) bọn, nhóm, đám — cho người"
+ ],
+ "L1-0115": [
+  "cao",
+  "cao (trình độ, mức độ), giỏi",
+  "(âm thanh) to, cao",
+  "(kính ngữ) quý, của ngài"
+ ],
+ "L1-0181": [
+  "hôm nay",
+  "ngày nay, hiện nay"
+ ],
+ "L1-0453": [
+  "lại, nữa, một lần nữa (việc chưa xảy ra)",
+  "rồi mới, sau đó mới",
+  "dù… đến mấy (cũng)",
+  "hơn nữa, thêm (trước tính từ)"
+ ],
+ "L1-0490": [
+  "đi, đi bộ",
+  "rời đi, đi khỏi",
+  "(xe, đồng hồ) chạy",
+  "qua, theo (đường nào)"
+ ],
+ "L1-0399": [
+  "bây giờ, hiện nay, hiện tại"
+ ],
+ "L1-0001": [
+  "yêu, thương",
+  "thích, ham (làm gì)",
+  "hay, dễ (xảy ra), vd: hay khóc"
+ ],
+ "L1-0457": [
+  "sớm",
+  "buổi sáng",
+  "chào buổi sáng (lời chào)",
+  "từ lâu, đã sớm"
+ ],
+ "L1-0276": [
+  "nữ, gái (giới tính)",
+  "phụ nữ, người nữ",
+  "con gái"
+ ],
+ "L1-0284": [
+  "bạn, bạn bè",
+  "người yêu (bạn trai, bạn gái)"
+ ],
+ "L1-0215": [
+  "hai (trước lượng từ)",
+  "đôi bên, cả hai",
+  "vài, một vài",
+  "lạng (đơn vị khối lượng, bằng 50 gam)"
+ ],
+ "L1-0311": [
+  "ba"
+ ],
+ "L1-0117": [
+  "nói cho biết, bảo, cho biết"
+ ],
+ "L1-0165": [
+  "mấy, bao nhiêu (hỏi số nhỏ)",
+  "vài, mấy (số không xác định)"
+ ],
+ "L1-0084": [
+  "phía đông, hướng đông",
+  "chủ, chủ nhà (vd: làm chủ chiêu đãi)"
+ ],
+ "L1-0411": [
+  "mới",
+  "vừa mới, mới (phó từ)"
+ ],
+ "L1-0325": [
+  "ai",
+  "bất kỳ ai, ai cũng"
+ ],
+ "L1-0109": [
+  "(lượng từ) phút",
+  "(lượng từ) điểm (điểm số); xu (tiền)",
+  "chia, tách, phân chia",
+  "phân biệt"
+ ],
+ "L1-0301": [
+  "quả bóng, bóng",
+  "quả cầu, hình cầu",
+  "trái đất, địa cầu",
+  "trận bóng, môn bóng"
+ ],
+ "L1-0087": [
+  "động, cử động, di chuyển",
+  "động đến, đụng vào",
+  "xúc động, cảm động",
+  "dùng, sử dụng (vd: động não)"
+ ],
+ "L1-0053": [
+  "(lượng từ) lần, lượt",
+  "thứ, thứ hai, kế tiếp",
+  "kém, kém chất lượng"
+ ],
+ "L1-0345": [
+  "nước",
+  "sông, nước (sông, hồ)",
+  "chất lỏng, nước (vd: nước hoa quả)"
+ ],
+ "L1-0150": [
+  "hoa, bông hoa",
+  "tiêu, tiêu tốn (tiền, thời gian)",
+  "hoa văn, sặc sỡ",
+  "(mắt) hoa, mờ"
+ ],
+ "L1-0324": [
+  "ít",
+  "thiếu, mất, không có",
+  "bớt, đừng (làm gì)"
+ ],
+ "L1-0488": [
+  "chữ, chữ viết",
+  "chữ, từ (vd: mấy chữ)",
+  "nét chữ"
+ ],
+ "L1-0409": [
+  "viết"
+ ],
+ "L1-0367": [
+  "ngoài, bên ngoài",
+  "nước ngoài, ngoại (vd: ngoại ngữ)",
+  "ngoài ra, khác"
+ ],
+ "L1-0289": [
+  "đứng dậy, ngồi dậy, thức dậy",
+  "(bổ ngữ) lên — chỉ hướng lên trên",
+  "(bổ ngữ) bắt đầu… — chỉ hành động bắt đầu",
+  "(sau động từ cảm giác) xem ra, trông có vẻ"
+ ],
+ "L1-0055": [
+  "sai, nhầm",
+  "lỗi, sai sót",
+  "(phủ định: không tệ) khá tốt, không tồi",
+  "lỡ, bỏ lỡ (cơ hội)"
+ ],
+ "L1-0483": [
+  "nặng",
+  "nghiêm trọng, nặng (bệnh)",
+  "coi trọng, chú trọng",
+  "trọng lượng, sức nặng"
+ ],
+ "L1-0187": [
+  "cảm thấy, thấy",
+  "cho rằng, nghĩ rằng"
+ ],
+ "L1-0261": [
+  "nam, trai (giới tính)",
+  "đàn ông, con trai"
+ ],
+ "L1-0125": [
+  "đóng, khép",
+  "tắt (đèn, máy)",
+  "nhốt, giam",
+  "cửa ải; liên quan"
+ ],
+ "L1-0068": [
+  "đợi, chờ",
+  "vân vân, v.v. (sau liệt kê)",
+  "đợi đến khi, khi",
+  "hạng, bậc, cấp"
+ ],
+ "L1-0334": [
+  "thời gian",
+  "thời điểm, giờ (cụ thể)"
+ ],
+ "L1-0099": [
+  "cơm",
+  "bữa ăn, bữa cơm"
+ ],
+ "L1-0272": [
+  "các bạn, các anh, các chị (ngôi thứ hai số nhiều)"
+ ],
+ "L1-0462": [
+  "tìm, tìm kiếm",
+  "tìm (ai), đến gặp",
+  "trả lại (tiền thừa), thối tiền"
+ ],
+ "L1-0248": [
+  "ngày mai",
+  "tương lai, mai sau"
+ ],
+ "L1-0268": [
+  "khó, khó khăn",
+  "khó (làm gì), vd: khó hiểu",
+  "khó nghe, khó coi (không hay)",
+  "làm khó, gây khó dễ"
+ ],
+ "L1-0182": [
+  "vào, đi vào",
+  "tiến, tiến lên",
+  "(bổ ngữ) vào — chỉ hướng vào trong",
+  "nhập (hàng), thu nhận"
+ ],
+ "L1-0238": [
+  "cửa, cổng",
+  "(lượng từ) môn — cho môn học; khẩu (pháo)",
+  "cách, bí quyết; môn phái"
+ ],
+ "L1-0144": [
+  "uống"
+ ],
+ "L1-0347": [
+  "ngủ",
+  "nằm (ngủ) trên"
+ ],
+ "L1-0495": [
+  "hôm qua"
+ ],
+ "L1-0103": [
+  "đặt, để",
+  "thả, phóng thích",
+  "nghỉ (học, lễ), vd: nghỉ hè",
+  "đốt (pháo), chiếu (phim), mở (nhạc)"
+ ],
+ "L1-0336": [
+  "thử, làm thử",
+  "thi, kỳ thi, thí nghiệm"
+ ],
+ "L1-0108": [
+  "rất, vô cùng, hết sức",
+  "bất thường, phi thường"
+ ],
+ "L1-0449": [
+  "mưa"
+ ],
+ "L1-0175": [
+  "dạy, dạy bảo"
+ ],
+ "L1-0086": [
+  "đồ, đồ vật, đồ đạc",
+  "thứ, cái (vật nói chung)",
+  "đồ, thằng (chỉ người, ý mắng hoặc âu yếm)"
+ ],
+ "L1-0452": [
+  "tháng",
+  "mặt trăng, trăng",
+  "hằng tháng, theo tháng"
+ ],
+ "L1-0090": [
+  "đọc, đọc to",
+  "học (ở trường), theo học"
+ ],
+ "L1-0166": [
+  "nhớ, ghi nhớ",
+  "ghi, ghi chép",
+  "dấu, ký hiệu",
+  "(lượng từ) cú, cái — cho cú đánh, cú sút"
+ ],
+ "L1-0135": [
+  "trẻ con, trẻ em",
+  "con, con cái"
+ ],
+ "L1-0221": [
+  "đường, con đường",
+  "(lượng từ) tuyến — cho xe buýt, vd: tuyến số 5",
+  "chặng đường, hành trình",
+  "loại, kiểu"
+ ],
+ "L1-0269": [
+  "(trợ từ nghi vấn) thế, vậy, nhỉ",
+  "(trợ từ) … thì sao? — hỏi tiếp, vd: còn bạn thì sao?",
+  "(trợ từ) đang — chỉ trạng thái đang tiếp diễn",
+  "(trợ từ) nhấn mạnh, khẳng định"
+ ],
+ "L1-0473": [
+  "đang (làm gì)"
+ ],
+ "L1-0471": [
+  "thật sự, thật là, quả thật",
+  "thật, thực (không giả)"
+ ],
+ "L1-0176": [
+  "kêu, gọi; gọi (món ăn, xe)",
+  "tên là, gọi là",
+  "bảo, sai, khiến (ai làm gì)",
+  "bị (dùng trong câu bị động)"
+ ],
+ "L1-0078": [
+  "điện thoại",
+  "cuộc gọi, cú điện thoại",
+  "số điện thoại"
+ ],
+ "L1-0133": [
+  "hay, hay là (câu hỏi lựa chọn)",
+  "vẫn, vẫn còn",
+  "tốt hơn là, nên"
+ ],
+ "L1-0230": [
+  "bận, bận rộn",
+  "vội, vội vàng",
+  "bận làm, lo làm (việc gì)"
+ ],
+ "L1-0382": [
+  "năm (số 5)"
+ ],
+ "L1-0202": [
+  "miệng, mồm",
+  "(lượng từ) người (nhân khẩu); miếng, ngụm",
+  "cửa, lối (ra vào), cửa khẩu"
+ ],
+ "L1-0466": [
+  "đây, ở đây, chỗ này"
+ ],
+ "L1-0438": [
+  "cùng nhau, cùng",
+  "cùng một nơi, chung",
+  "tổng cộng"
+ ],
+ "L1-0101": [
+  "phòng, căn phòng"
+ ],
+ "L1-0408": [
+  "cười, mỉm cười",
+  "cười nhạo, chê cười"
+ ],
+ "L1-0420": [
+  "học, học tập",
+  "học hỏi, học tập (noi theo)"
+ ],
+ "L1-0468": [
+  "những… này, mấy cái này"
+ ],
+ "L1-0249": [
+  "cầm, nắm, lấy",
+  "mang, đem",
+  "bắt, tóm",
+  "(giới từ) lấy, dùng, bằng"
+ ],
+ "L1-0461": [
+  "bến, trạm, ga",
+  "đứng",
+  "dừng lại",
+  "trung tâm, trạm (dịch vụ)"
+ ],
+ "L1-0451": [
+  "xa, xa xôi",
+  "(trong so sánh) hơn nhiều, xa"
+ ],
+ "L1-0009": [
+  "lớp, lớp học",
+  "ca, ca làm việc",
+  "(lượng từ) chuyến — cho xe, tàu, máy bay theo lịch",
+  "tiểu đội, đội, nhóm"
+ ],
+ "L1-0006": [
+  "trắng, màu trắng",
+  "uổng công, vô ích",
+  "không mất tiền, miễn phí",
+  "rõ ràng, sáng tỏ"
+ ],
+ "L1-0098": [
+  "hai, số 2"
+ ],
+ "L1-0419": [
+  "học sinh, sinh viên"
+ ],
+ "L1-0498": [
+  "ngồi",
+  "đi (xe, tàu, máy bay)"
+ ],
+ "L1-0209": [
+  "thầy giáo, cô giáo, giáo viên"
+ ],
+ "L1-0196": [
+  "thi, dự thi",
+  "kiểm tra, khảo (bài)",
+  "thi đỗ, thi vào (vd: thi đỗ đại học)"
+ ],
+ "L1-0421": [
+  "trường học, trường"
+ ],
+ "L1-0312": [
+  "núi, đồi"
+ ],
+ "L1-0102": [
+  "nhà, căn nhà",
+  "phòng, căn hộ"
+ ],
+ "L1-0435": [
+  "giống nhau, như nhau",
+  "giống như, như"
+ ],
+ "L1-0051": [
+  "mặc (quần áo), đi (giày, tất)",
+  "xuyên qua, đi qua",
+  "xâu, xỏ (kim, chỉ)"
+ ],
+ "L1-0439": [
+  "một số, một vài, một ít",
+  "(sau tính từ) hơn một chút"
+ ],
+ "L1-0095": [
+  "bao nhiêu (hỏi số lượng)",
+  "số mấy (số điện thoại, số phòng…)"
+ ],
+ "L1-0386": [
+  "rửa, giặt",
+  "tắm",
+  "rửa (ảnh), tráng (phim)",
+  "xáo, tráo (bài)"
+ ],
+ "L1-0377": [
+  "quên"
+ ],
+ "L1-0397": [
+  "trước, trước tiên, đầu tiên",
+  "tạm, trước đã (làm gì)",
+  "trước đây, lúc đầu"
+ ],
+ "L1-0413": [
+  "tuần, tuần lễ",
+  "thứ (trong tuần), vd: thứ hai"
+ ],
+ "L1-0119": [
+  "bài hát, bài ca",
+  "hát, ca"
+ ],
+ "L1-0194": [
+  "thấy, nhìn thấy"
+ ],
+ "L1-0015": [
+  "túi, bao, cặp",
+  "(lượng từ) gói, bao — cho đồ đóng gói",
+  "gói, bọc",
+  "bao, bao trọn, đảm bảo (vd: bao ăn ở)"
+ ],
+ "L1-0350": [
+  "nói, nói chuyện",
+  "lời nói",
+  "tán gẫu, nói chuyện phiếm"
+ ],
+ "L1-0028": [
+  "bệnh, ốm",
+  "bị ốm, mắc bệnh",
+  "lỗi, khuyết điểm"
+ ],
+ "L1-0106": [
+  "bay"
+ ],
+ "L1-0161": [
+  "tàu hỏa, xe lửa"
+ ],
+ "L1-0110": [
+  "gió",
+  "phong cách, phong tục, tác phong",
+  "tin tức, tiếng gió"
+ ],
+ "L1-0157": [
+  "về nhà"
+ ],
+ "L1-0477": [
+  "Trung Quốc"
+ ],
+ "L1-0351": [
+  "bốn, số 4"
+ ],
+ "L1-0158": [
+  "về, quay về, trở về (phía người nói)",
+  "(bổ ngữ) lại, về — chỉ hướng trở về"
+ ],
+ "L1-0217": [
+  "sáu, số 6"
+ ],
+ "L1-0283": [
+  "chạy",
+  "chạy trốn, bỏ chạy",
+  "đi, chạy (công việc), chạy vạy",
+  "(hơi) bay mất, rò rỉ"
+ ],
+ "L1-0251": [
+  "đâu, ở đâu",
+  "bất cứ đâu, chỗ nào",
+  "đâu có, quá khen (đáp lời khen)"
+ ],
+ "L1-0052": [
+  "giường"
+ ],
+ "L1-0245": [
+  "tên, tên gọi"
+ ],
+ "L1-0212": [
+  "lạnh, rét",
+  "lạnh nhạt, lạnh lùng"
+ ],
+ "L1-0344": [
+  "cây, cây cối",
+  "trồng, vun trồng",
+  "dựng, thiết lập (vd: dựng hình mẫu)"
+ ],
+ "L1-0199": [
+  "bài, bài học",
+  "giờ học, tiết học",
+  "môn học"
+ ],
+ "L1-0071": [
+  "nơi, chỗ, địa điểm",
+  "chỗ, điểm, phần (vd: chỗ chưa hiểu)",
+  "địa phương (đối với trung ương)"
+ ],
+ "L1-0111": [
+  "khô, ráo",
+  "cạn, hết sạch (vd: uống cạn)",
+  "nuôi, đỡ đầu (vd: mẹ nuôi)",
+  "uổng công, suông"
+ ],
+ "L1-0113": [
+  "làm, làm việc",
+  "giỏi, có năng lực, tháo vát",
+  "cán bộ (trong từ ghép)",
+  "thân cây, phần chính"
+ ],
+ "L1-0405": [
+  "giờ, tiếng đồng hồ"
+ ],
+ "L1-0493": [
+  "tốt nhất",
+  "tốt nhất là, nên"
+ ],
+ "L1-0082": [
+  "phim, điện ảnh"
+ ],
+ "L1-0360": [
+  "thời tiết"
+ ],
+ "L1-0304": [
+  "nóng",
+  "hâm nóng, làm nóng",
+  "nhiệt, sức nóng",
+  "cơn sốt, trào lưu (vd: cơn sốt du lịch)"
+ ],
+ "L1-0080": [
+  "ti vi, truyền hình"
+ ],
+ "L1-0035": [
+  "món ăn, thức ăn",
+  "rau",
+  "kém, dở (khẩu ngữ)"
+ ],
+ "L1-0306": [
+  "quen, quen biết",
+  "biết, nhận ra",
+  "nhận thức, sự hiểu biết"
+ ],
+ "L1-0348": [
+  "ngủ, đi ngủ"
+ ],
+ "L1-0484": [
+  "quan trọng"
+ ],
+ "L1-0129": [
+  "nhà nước, quốc gia, đất nước"
+ ],
+ "L1-0459": [
+  "buổi sáng, sáng sớm"
+ ],
+ "L1-0259": [
+  "sữa",
+  "vú, ngực",
+  "cho bú"
+ ],
+ "L1-0152": [
+  "xấu, tồi, hư",
+  "hỏng, hư hỏng",
+  "(sau động từ, tính từ) quá, cực kỳ, vd: mệt quá"
+ ],
+ "L1-0353": [
+  "(lượng từ) tuổi",
+  "năm (năm tháng)"
+ ],
+ "L1-0224": [
+  "mẹ, má"
+ ],
+ "L1-0429": [
+  "bác sĩ, thầy thuốc"
+ ],
+ "L1-0456": [
+  "ở nhà",
+  "có mặt (ở cơ quan, không đi công tác)"
+ ],
+ "L1-0463": [
+  "tìm thấy, tìm được"
+ ],
+ "L1-0116": [
+  "vui, vui mừng, vui vẻ",
+  "thích, muốn (làm gì)"
+ ],
+ "L1-0442": [
+  "một số, có người, có cái"
+ ],
+ "L1-0396": [
+  "mưa, trời mưa"
+ ],
+ "L1-0037": [
+  "kém, tồi, dở",
+  "thiếu, còn thiếu (vd: kém năm phút)",
+  "khác, chênh lệch",
+  "sai, nhầm"
+ ],
+ "L1-0264": [
+  "đàn ông, nam giới"
+ ],
+ "L1-0040": [
+  "hát",
+  "hô, gọi to"
+ ],
+ "L1-0017": [
+  "(lượng từ) cốc, ly, chén — cho đồ uống",
+  "cốc, ly, chén",
+  "cúp (giải thưởng)"
+ ],
+ "L1-0004": [
+  "bố, ba, cha"
+ ],
+ "L1-0285": [
+  "vé",
+  "phiếu (bầu)",
+  "tiền giấy"
+ ],
+ "L1-0058": [
+  "gọi điện thoại"
+ ],
+ "L1-0362": [
+  "nghe thấy, nghe được"
+ ],
+ "L1-0079": [
+  "máy tính, máy vi tính"
+ ],
+ "L1-0352": [
+  "tặng, biếu",
+  "đưa, giao, chuyển (hàng, thư)",
+  "tiễn, đưa (ai đi)"
+ ],
+ "L1-0310": [
+  "thịt",
+  "cùi, thịt (quả)"
+ ],
+ "L1-0097": [
+  "con trai"
+ ],
+ "L1-0467": [
+  "đây, ở đây, chỗ này"
+ ],
+ "L1-0195": [
+  "nhìn thấy, trông thấy"
+ ],
+ "L1-0252": [
+  "đâu, ở đâu",
+  "bất cứ đâu, chỗ nào đó",
+  "(câu phản vấn) làm sao, đâu có"
+ ],
+ "L1-0428": [
+  "quần áo, áo"
+ ],
+ "L1-0374": [
+  "buổi tối, ban đêm"
+ ],
+ "L1-0486": [
+  "chuẩn bị",
+  "định, dự định",
+  "sự chuẩn bị"
+ ],
+ "L1-0050": [
+  "ra ngoài, đi ra",
+  "(bổ ngữ) ra — chỉ hướng ra xa người nói"
+ ],
+ "L1-0036": [
+  "trà, chè",
+  "cây chè"
+ ],
+ "L1-0211": [
+  "mệt, mệt mỏi",
+  "làm mệt, làm vất vả"
+ ],
+ "L1-0008": [
+  "trăm, một trăm",
+  "nhiều, đủ loại (vd: bách hóa)"
+ ],
+ "L1-0010": [
+  "nửa, một nửa",
+  "rưỡi (sau số từ), vd: hai giờ rưỡi",
+  "giữa, lưng chừng (vd: nửa đường)"
+ ],
+ "L1-0143": [
+  "ngày, mùng (trong tháng)",
+  "số (thứ tự), số hiệu",
+  "cỡ, số (quần áo, giày)",
+  "kèn, hiệu lệnh"
+ ],
+ "L1-0229": [
+  "chậm",
+  "khoan, từ từ, đừng vội"
+ ],
+ "L1-0045": [
+  "bến xe, ga tàu, trạm xe"
+ ],
+ "L1-0049": [
+  "ra, đi ra (phía người nói)",
+  "xuất hiện, nảy sinh",
+  "(bổ ngữ) ra — chỉ hoàn thành, nhận ra được"
+ ],
+ "L1-0286": [
+  "bảy, số 7"
+ ],
+ "L1-0003": [
+  "tám, số 8"
+ ],
+ "L1-0027": [
+  "người khác"
+ ],
+ "L1-0062": [
+  "trường đại học, đại học"
+ ],
+ "L1-0019": [
+  "phía bắc, hướng bắc"
+ ],
+ "L1-0197": [
+  "thi, kiểm tra",
+  "kỳ thi, bài kiểm tra"
+ ],
+ "L1-0280": [
+  "phụ nữ, đàn bà",
+  "vợ (khẩu ngữ)"
+ ],
+ "L1-0323": [
+  "đi học"
+ ],
+ "L1-0107": [
+  "máy bay"
+ ],
+ "L1-0410": [
+  "cảm ơn"
+ ],
+ "L1-0395": [
+  "buổi chiều"
+ ],
+ "L1-0203": [
+  "(lượng từ) đồng — đơn vị tiền (khẩu ngữ)",
+  "(lượng từ) miếng, mảnh, cục, tấm",
+  "cục, tảng, miếng"
+ ],
+ "L1-0246": [
+  "hiểu, hiểu rõ",
+  "rõ ràng, dễ hiểu",
+  "hiểu biết, biết điều"
+ ],
+ "L1-0256": [
+  "đó, ở đó, chỗ đó"
+ ],
+ "L1-0155": [
+  "trả lời, đáp",
+  "câu trả lời"
+ ],
+ "L1-0167": [
+  "nhớ, còn nhớ"
+ ],
+ "L1-0258": [
+  "những… đó, những… kia"
+ ],
+ "L1-0189": [
+  "lái xe"
+ ],
+ "L1-0330": [
+  "tức giận, nổi giận",
+  "sức sống, sinh khí"
+ ],
+ "L1-0065": [
+  "được, nhận được, có được",
+  "đạt được, giành được"
+ ],
+ "L1-0487": [
+  "cái bàn, bàn"
+ ],
+ "L1-0398": [
+  "ông, ngài (gọi nam giới)",
+  "chồng",
+  "thầy, thầy giáo (cách gọi cũ)"
+ ],
+ "L1-0494": [
+  "cuối cùng, sau cùng"
+ ],
+ "L1-0218": [
+  "tòa nhà (nhiều tầng), nhà lầu",
+  "tầng, lầu"
+ ],
+ "L1-0134": [
+  "còn có, vẫn còn",
+  "ngoài ra, còn nữa"
+ ],
+ "L1-0096": [
+  "đói",
+  "để đói, bỏ đói"
+ ],
+ "L1-0127": [
+  "đắt",
+  "quý, quý giá",
+  "(kính ngữ) quý (vd: quý danh, quý công ty)"
+ ],
+ "L1-0479": [
+  "tiếng Trung, tiếng Hoa"
+ ],
+ "L1-0338": [
+  "có phải… không, phải không (câu hỏi)"
+ ],
+ "L1-0118": [
+  "anh trai, anh"
+ ],
+ "L1-0185": [
+  "chín, số 9"
+ ],
+ "L1-0266": [
+  "phía nam, hướng nam"
+ ],
+ "L1-0039": [
+  "thường, thường thường, hay"
+ ],
+ "L1-0303": [
+  "năm ngoái, năm trước"
+ ],
+ "L1-0450": [
+  "(lượng từ) đồng, tệ — đơn vị tiền tệ",
+  "đầu tiên, đầu (vd: Tết Nguyên đán)",
+  "cơ bản, nguyên (vd: nguyên tố)"
+ ],
+ "L1-0290": [
+  "ô tô, xe hơi"
+ ],
+ "L1-0014": [
+  "giúp, giúp đỡ, giúp một tay"
+ ],
+ "L1-0226": [
+  "lập tức, ngay, ngay lập tức"
+ ],
+ "L1-0275": [
+  "sữa bò, sữa"
+ ],
+ "L1-0047": [
+  "ăn cơm, ăn",
+  "kiếm sống, sinh sống"
+ ],
+ "L1-0277": [
+  "con gái"
+ ],
+ "L1-0378": [
+  "quên"
+ ],
+ "L1-0417": [
+  "nghỉ, nghỉ ngơi"
+ ],
+ "L1-0373": [
+  "bữa tối, cơm tối"
+ ],
+ "L1-0231": [
+  "(lượng từ) hào — đơn vị tiền (khẩu ngữ), bằng 0,1 tệ",
+  "lông, tóc",
+  "mốc"
+ ],
+ "L1-0237": [
+  "em gái"
+ ],
+ "L1-0091": [
+  "đọc sách",
+  "học, đi học"
+ ],
+ "L1-0288": [
+  "dậy, ngủ dậy, thức dậy"
+ ],
+ "L1-0331": [
+  "sinh nhật, ngày sinh"
+ ],
+ "L1-0366": [
+  "thư viện"
+ ],
+ "L1-0059": [
+  "mở, mở ra",
+  "bật (đèn, máy)"
+ ],
+ "L1-0074": [
+  "em trai"
+ ],
+ "L1-0430": [
+  "bệnh viện"
+ ],
+ "L1-0447": [
+  "phải, bên phải, phía tay phải"
+ ],
+ "L1-0496": [
+  "trái, bên trái, phía tay trái",
+  "(chính trị) cánh tả"
+ ],
+ "L1-0257": [
+  "đó, ở đó, chỗ đó"
+ ],
+ "L1-0041": [
+  "hát, ca hát"
+ ],
+ "L1-0299": [
+  "xin hỏi, cho hỏi"
+ ],
+ "L1-0033": [
+  "không cần, khỏi phải"
+ ],
+ "L1-0357": [
+  "các cô ấy, các chị ấy, họ (nữ)"
+ ],
+ "L1-0243": [
+  "bánh mì"
+ ],
+ "L1-0093": [
+  "xin lỗi",
+  "có lỗi với, phụ lòng (ai)"
+ ],
+ "L1-0340": [
+  "điện thoại di động"
+ ],
+ "L1-0044": [
+  "trên xe"
+ ],
+ "L1-0326": [
+  "trên người, trên mình",
+  "mang theo người (vd: không mang tiền)",
+  "ở (ai), nơi (ai)"
+ ],
+ "L1-0208": [
+  "người già, người cao tuổi",
+  "cha mẹ già, ông bà"
+ ],
+ "L1-0171": [
+  "người nhà, người trong gia đình"
+ ],
+ "L1-0162": [
+  "sân bay"
+ ],
+ "L1-0223": [
+  "trên đường, dọc đường",
+  "trên đường đi, đang đi"
+ ],
+ "L1-0369": [
+  "nước ngoài, ngoại quốc"
+ ],
+ "L1-0383": [
+  "bữa trưa, cơm trưa"
+ ],
+ "L1-0279": [
+  "bạn gái, người yêu (nữ)"
+ ],
+ "L1-0432": [
+  "một lát, một lúc, một chốc",
+  "lát nữa, chốc nữa",
+  "lúc thì… lúc thì…"
+ ],
+ "L1-0026": [
+  "khác, cái khác"
+ ],
+ "L1-0180": [
+  "năm nay"
+ ],
+ "L1-0327": [
+  "cơ thể, thân thể",
+  "sức khỏe"
+ ],
+ "L1-0329": [
+  "bị ốm, bị bệnh"
+ ],
+ "L1-0346": [
+  "hoa quả, trái cây"
+ ],
+ "L1-0491": [
+  "đi bộ, đi đường"
+ ],
+ "L1-0178": [
+  "chị gái, chị"
+ ],
+ "L1-0072": [
+  "trên mặt đất, dưới đất, trên sàn"
+ ],
+ "L1-0170": [
+  "ở nhà, trong nhà",
+  "gia đình, nhà (mình)"
+ ],
+ "L1-0316": [
+  "đi làm",
+  "làm việc, trực (ca)"
+ ],
+ "L1-0365": [
+  "bạn học, bạn cùng lớp",
+  "học cùng trường",
+  "em, bạn (gọi học sinh)"
+ ],
+ "L1-0174": [
+  "gặp mặt, gặp nhau"
+ ],
+ "L1-0415": [
+  "chủ nhật"
+ ],
+ "L1-0216": [
+  "không, số không",
+  "linh, lẻ (đọc số), vd: một trăm linh năm",
+  "lẻ, vụn vặt (vd: tiền lẻ)"
+ ],
+ "L1-0136": [
+  "tiếng Hán, tiếng Trung Quốc"
+ ],
+ "L1-0314": [
+  "cửa hàng, cửa hiệu"
+ ],
+ "L1-0206": [
+  "đến, tới"
+ ],
+ "L1-0156": [
+  "trở về, quay về (nơi nào)"
+ ],
+ "L1-0139": [
+  "ngon"
+ ],
+ "L1-0183": [
+  "vào, đi vào (phía người nói)",
+  "(bổ ngữ) vào — chỉ hướng vào phía người nói"
+ ],
+ "L1-0446": [
+  "có ích, hữu ích"
+ ],
+ "L1-0454": [
+  "tạm biệt, hẹn gặp lại"
+ ],
+ "L1-0021": [
+  "Bắc Kinh (thủ đô Trung Quốc)"
+ ],
+ "L1-0295": [
+  "ví tiền, bóp"
+ ],
+ "L1-0247": [
+  "năm sau, sang năm"
+ ],
+ "L1-0282": [
+  "bên cạnh, cạnh"
+ ],
+ "L1-0458": [
+  "bữa sáng, cơm sáng"
+ ],
+ "L1-0436": [
+  "một bên, một phía",
+  "vừa… vừa… (hai hành động cùng lúc)",
+  "bên cạnh"
+ ],
+ "L1-0263": [
+  "bạn trai, người yêu (nam)"
+ ],
+ "L1-0179": [
+  "giới thiệu",
+  "sự giới thiệu, lời giới thiệu"
+ ],
+ "L1-0130": [
+  "nước ngoài, ngoài nước"
+ ],
+ "L1-0307": [
+  "chăm chỉ, nghiêm túc, cẩn thận",
+  "coi là thật, để tâm"
+ ],
+ "L1-0031": [
+  "không đúng, sai",
+  "không ổn, có gì đó bất thường"
+ ],
+ "L1-0164": [
+  "trứng gà"
+ ],
+ "L1-0198": [
+  "khát"
+ ],
+ "L1-0255": [
+  "bên kia, đằng kia, phía đó"
+ ],
+ "L1-0444": [
+  "có lúc, có khi, đôi khi"
+ ],
+ "L1-0499": [
+  "ngồi xuống"
+ ],
+ "L1-0140": [
+  "đẹp, ưa nhìn",
+  "hay (phim, sách)",
+  "(làm cho) bẽ mặt, khó coi"
+ ],
+ "L1-0370": [
+  "ngoại ngữ, tiếng nước ngoài"
+ ],
+ "L1-0159": [
+  "về, quay về (rời chỗ người nói)",
+  "(bổ ngữ) về — chỉ hướng trở về"
+ ],
+ "L1-0234": [
+  "không sao, không có gì",
+  "không có gì (đáp lời cảm ơn)"
+ ],
+ "L1-0137": [
+  "chữ Hán"
+ ],
+ "L1-0443": [
+  "nổi tiếng, có tiếng"
+ ],
+ "L1-0225": [
+  "đường, đường phố, đường cái"
+ ],
+ "L1-0322": [
+  "buổi sáng (trước 12 giờ trưa)"
+ ],
+ "L1-0114": [
+  "làm gì",
+  "để làm gì, làm gì vậy (hỏi lý do)"
+ ],
+ "L1-0105": [
+  "tan học"
+ ],
+ "L1-0320": [
+  "lên lớp, vào học",
+  "đi học; dạy (lớp)"
+ ],
+ "L1-0393": [
+  "lần sau, lần tới"
+ ],
+ "L1-0480": [
+  "buổi trưa, trưa"
+ ],
+ "L1-0073": [
+  "bản đồ"
+ ],
+ "L1-0281": [
+  "nữ sinh, học sinh nữ",
+  "con gái, cô gái"
+ ],
+ "L1-0363": [
+  "nghe thấy"
+ ],
+ "L1-0002": [
+  "sở thích",
+  "thích, ham thích, đam mê"
+ ],
+ "L1-0029": [
+  "người bệnh, bệnh nhân"
+ ],
+ "L1-0083": [
+  "rạp chiếu phim"
+ ],
+ "L1-0426": [
+  "(lượng từ) trang",
+  "trang, tờ (sách)"
+ ],
+ "L1-0018": [
+  "cốc, ly, chén"
+ ],
+ "L1-0126": [
+  "đóng lại (cửa)",
+  "tắt (đèn, thiết bị)"
+ ],
+ "L1-0184": [
+  "vào, đi vào (xa người nói)",
+  "(bổ ngữ) vào — chỉ hướng vào trong"
+ ],
+ "L1-0233": [
+  "không sao, không có gì",
+  "không liên quan"
+ ],
+ "L1-0242": [
+  "cơm, cơm trắng"
+ ],
+ "L1-0403": [
+  "cô, chị (gọi phụ nữ trẻ)",
+  "cô gái, tiểu thư"
+ ],
+ "L1-0168": [
+  "nhớ kỹ, ghi nhớ",
+  "học thuộc"
+ ],
+ "L1-0260": [
+  "bà nội",
+  "bà (gọi người phụ nữ lớn tuổi)"
+ ],
+ "L1-0265": [
+  "nam sinh, học sinh nam",
+  "con trai, chàng trai"
+ ],
+ "L1-0191": [
+  "nói đùa, đùa",
+  "đùa cợt, trêu chọc"
+ ],
+ "L1-0437": [
+  "một chút, một ít",
+  "(sau tính từ) hơn một chút",
+  "(với phủ định) chẳng chút nào, một chút cũng không"
+ ],
+ "L1-0343": [
+  "hiệu sách, nhà sách"
+ ],
+ "L1-0414": [
+  "chủ nhật"
+ ],
+ "L1-0319": [
+  "lần trước"
+ ],
+ "L1-0424": [
+  "ông nội",
+  "ông (gọi người già)"
+ ],
+ "L1-0481": [
+  "trường trung học (cấp hai và cấp ba)"
+ ],
+ "L1-0123": [
+  "công nhân"
+ ],
+ "L1-0431": [
+  "một nửa"
+ ],
+ "L1-0475": [
+  "kiến thức, tri thức"
+ ],
+ "L1-0112": [
+  "sạch, sạch sẽ",
+  "gọn gàng; hết sạch"
+ ],
+ "L1-0239": [
+  "cửa, trước cửa, cổng"
+ ],
+ "L1-0309": [
+  "ngày tháng, ngày"
+ ],
+ "L1-0392": [
+  "xuống xe"
+ ],
+ "L1-0063": [
+  "sinh viên (đại học)"
+ ],
+ "L1-0100": [
+  "khách sạn",
+  "nhà hàng, quán ăn"
+ ],
+ "L1-0253": [
+  "những… nào, những cái nào"
+ ],
+ "L1-0371": [
+  "chơi, vui chơi",
+  "đi chơi"
+ ],
+ "L1-0387": [
+  "nhà vệ sinh"
+ ],
+ "L1-0141": [
+  "hay, êm tai, dễ nghe"
+ ],
+ "L1-0375": [
+  "trên mạng, trực tuyến"
+ ],
+ "L1-0081": [
+  "ti vi, máy thu hình"
+ ],
+ "L1-0104": [
+  "nghỉ (lễ, hè, Tết), được nghỉ"
+ ],
+ "L1-0190": [
+  "họp, dự họp, mở cuộc họp"
+ ],
+ "L1-0149": [
+  "ngày kia, ngày mốt",
+  "hậu thiên, có sau khi sinh (không bẩm sinh)"
+ ],
+ "L1-0390": [
+  "tan làm, tan ca, hết giờ làm"
+ ],
+ "L1-0406": [
+  "trường tiểu học"
+ ],
+ "L1-0412": [
+  "năm mới"
+ ],
+ "L1-0007": [
+  "ban ngày"
+ ],
+ "L1-0030": [
+  "không… lắm, không mấy",
+  "ít khi, không thường",
+  "không lớn"
+ ],
+ "L1-0043": [
+  "vé xe, vé tàu"
+ ],
+ "L1-0497": [
+  "bên trái, phía bên trái"
+ ],
+ "L1-0219": [
+  "trên lầu, tầng trên"
+ ],
+ "L1-0262": [
+  "bé trai, cậu bé, con trai"
+ ],
+ "L1-0088": [
+  "động tác, cử động, hành động"
+ ],
+ "L1-0240": [
+  "vé vào cửa"
+ ],
+ "L1-0293": [
+  "hôm kia"
+ ],
+ "L1-0385": [
+  "phía tây, bên tây"
+ ],
+ "L1-0448": [
+  "bên phải, phía bên phải"
+ ],
+ "L1-0222": [
+  "ngã tư, giao lộ, đầu đường"
+ ],
+ "L1-0404": [
+  "bạn nhỏ, các em nhỏ, trẻ em",
+  "cháu, bé (người lớn gọi trẻ em)"
+ ],
+ "L1-0163": [
+  "vé máy bay"
+ ],
+ "L1-0321": [
+  "lên mạng, truy cập mạng"
+ ],
+ "L1-0402": [
+  "trẻ con, đứa trẻ, em bé"
+ ],
+ "L1-0020": [
+  "phía bắc, bên bắc"
+ ],
+ "L1-0200": [
+  "sách giáo khoa"
+ ],
+ "L1-0300": [
+  "mời ngồi"
+ ],
+ "L1-0313": [
+  "trung tâm thương mại, trung tâm mua sắm",
+  "cửa hàng bách hóa"
+ ],
+ "L1-0478": [
+  "giữa, ở giữa",
+  "trong số, trong",
+  "trong khoảng (thời gian)"
+ ],
+ "L1-0220": [
+  "dưới lầu, tầng dưới"
+ ],
+ "L1-0267": [
+  "phía nam, bên nam"
+ ],
+ "L1-0422": [
+  "học viện, trường cao đẳng",
+  "khoa, viện (trong trường đại học)"
+ ],
+ "L1-0465": [
+  "bên này, phía này, ở đây"
+ ],
+ "L1-0433": [
+  "cùng nhau, cùng",
+  "cùng một chỗ"
+ ],
+ "L1-0318": [
+  "lên xe"
+ ],
+ "L1-0342": [
+  "cặp sách, ba lô đi học"
+ ],
+ "L1-0394": [
+  "tan học, hết giờ học, ra chơi"
+ ],
+ "L1-0085": [
+  "phía đông, bên đông"
+ ],
+ "L1-0070": [
+  "địa điểm, nơi, chỗ"
+ ],
+ "L1-0193": [
+  "đi khám bệnh",
+  "khám bệnh (bác sĩ)"
+ ],
+ "L1-0201": [
+  "bài khóa, bài đọc"
+ ],
+ "L1-0297": [
+  "xin nghỉ, xin phép nghỉ"
+ ],
+ "L1-0278": [
+  "bé gái, cô bé, con gái"
+ ],
+ "L1-0407": [
+  "học sinh tiểu học"
+ ],
+ "L1-0368": [
+  "bên ngoài, phía ngoài",
+  "nơi khác, xa nhà"
+ ],
+ "L1-0482": [
+  "học sinh trung học"
+ ],
+ "L1-0011": [
+  "nửa năm"
+ ],
+ "L1-0012": [
+  "nửa ngày",
+  "mãi, lâu lắm, cả buổi"
+ ],
+ "L1-0057": [
+  "bắt xe tắc xi, đi tắc xi"
+ ],
+ "L1-0298": [
+  "mời vào"
+ ],
+ "L1-0032": [
+  "không có gì, đừng khách sáo (đáp lời cảm ơn)",
+  "không khách khí, bất lịch sự"
+ ],
+ "L1-0177": [
+  "tòa nhà giảng đường, khu nhà học"
+ ],
+ "L1-0235": [
+  "không sao, không có gì",
+  "rảnh, không có việc gì"
+ ],
+ "L1-0023": [
+  "vở, sổ, quyển vở"
+ ],
+ "L1-0148": [
+  "phía sau, đằng sau",
+  "phần sau, sau này"
+ ],
+ "L1-0292": [
+  "phía trước, đằng trước",
+  "phần trước, ở trên (đã nói)"
+ ],
+ "L1-0317": [
+  "phía trên, bên trên",
+  "ở trên (đã nói), phần trên",
+  "cấp trên"
+ ],
+ "L1-0391": [
+  "phía dưới, bên dưới",
+  "dưới đây, phần sau",
+  "cấp dưới"
+ ],
+ "L1-0142": [
+  "vui, hay, thú vị"
+ ],
+ "L1-0434": [
+  "(sau động từ) một chút, một cái, thử",
+  "một lát, một chốc",
+  "bỗng chốc, đột nhiên"
+ ],
+ "L1-0016": [
+  "bánh bao"
+ ],
+ "L1-0060": [
+  "chơi bóng"
+ ],
+ "L1-0214": [
+  "bên trong, trong"
+ ],
+ "L1-0364": [
+  "nghe viết, chính tả",
+  "bài chính tả"
+ ],
+ "L1-0376": [
+  "bạn trên mạng, bạn qua mạng",
+  "cư dân mạng, người dùng mạng"
+ ],
+ "L1-0244": [
+  "mì, mì sợi"
+ ],
+ "L1-0075": [
+  "thứ… (đứng trước số từ chỉ thứ tự), vd: thứ hai"
+ ],
+ "L1-0445": [
+  "có một số, có một vài, có một ít",
+  "hơi, có phần (trước tính từ, động từ)"
+ ],
+ "L1-0489": [
+  "(hậu tố danh từ) đặt sau từ gốc, vd: cái bàn, cái ghế"
+ ],
+ "L1-0241": [
+  "(hậu tố) các, những — số nhiều cho đại từ, danh từ chỉ người"
+ ],
+ "L2-0245": [
+  "cuộc họp, hội nghị",
+  "hội, hiệp hội, đoàn thể",
+  "hội (lễ hội), dịp"
+ ],
+ "L2-0214": [
+  "rất, thật, quá (cảm thán, trước tính từ)",
+  "nhiều, lâu (trước số lượng, thời gian)",
+  "để, để mà (vd: mang theo để dùng)"
+ ],
+ "L2-0387": [
+  "vậy thì, thế thì, nếu thế thì"
+ ],
+ "L2-0570": [
+  "(giới từ) cho, vì (ai) — chỉ đối tượng được phục vụ",
+  "(giới từ) vì, do, để (chỉ nguyên nhân, mục đích)"
+ ],
+ "L2-0115": [
+  "được, nhận được, đạt được",
+  "mắc, bị (bệnh)",
+  "(toán) bằng, ra (vd: hai nhân ba bằng sáu)",
+  "được, xong (khẩu ngữ)"
+ ],
+ "L2-0118": [
+  "(trợ từ kết cấu) nối động từ với bổ ngữ mức độ, kết quả",
+  "(trợ từ) chỉ khả năng, vd: ăn được, đi được"
+ ],
+ "L2-0477": [
+  "sinh, đẻ, sinh ra",
+  "mọc, nảy sinh, phát sinh",
+  "sống, đời sống",
+  "sống, chưa chín; lạ, chưa quen"
+ ],
+ "L2-0148": [
+  "bao nhiêu, bao (hỏi mức độ), vd: cao bao nhiêu",
+  "biết bao, thật là (cảm thán)",
+  "nhiều hơn, thêm (vd: ăn thêm)"
+ ],
+ "L2-0589": [
+  "(lượng từ) cái, lần — cho động tác (vd: gõ mấy cái)",
+  "(sau động từ) một chút, thử (vd: chờ một chút)"
+ ],
+ "L2-0210": [
+  "(trợ từ) đã từng — chỉ kinh nghiệm đã trải qua",
+  "(trợ từ) xong, rồi — chỉ hành động đã hoàn tất"
+ ],
+ "L2-0112": [
+  "(lượng từ) món — cho món ăn",
+  "(lượng từ) câu, bài — cho câu hỏi, đề bài",
+  "(lượng từ) tia, vệt, lớp — cho vật dạng dải, cửa",
+  "đường, đạo lý, đạo"
+ ],
+ "L2-0145": [
+  "(giới từ) đối với, với, về",
+  "đối xử, đối đãi",
+  "hướng về, đối diện",
+  "so, đối chiếu, khớp (vd: so đáp án)"
+ ],
+ "L2-0154": [
+  "gửi, phát (thư, tin nhắn)",
+  "phát, phân phát",
+  "phát sinh; nổi (giận), phát (sốt)",
+  "phát đạt, phát tài"
+ ],
+ "L2-0172": [
+  "nên, phải, cần",
+  "đến lượt (ai làm gì)",
+  "có lẽ, chắc là (sẽ)",
+  "đáng đời, đáng (bị)"
+ ],
+ "L2-0063": [
+  "thành, trở thành, biến thành",
+  "hoàn thành, làm xong, thành công",
+  "được, ổn (khẩu ngữ)",
+  "một phần mười (vd: ba phần mười)"
+ ],
+ "L2-0730": [
+  "chỉ, chỉ có"
+ ],
+ "L2-0322": [
+  "có thể, được (phép), được không",
+  "được, khá, không tệ"
+ ],
+ "L2-0243": [
+  "(lượng từ) lần, lượt, chuyến",
+  "(lượng từ) hồi — cho chương tiểu thuyết",
+  "về, quay về; trả lời"
+ ],
+ "L2-0460": [
+  "để, cho, cho phép (ai làm gì)",
+  "bảo, khiến (ai làm gì)",
+  "nhường",
+  "(giới từ) bị (câu bị động)"
+ ],
+ "L2-0617": [
+  "thư, thư từ",
+  "tin, tin tưởng",
+  "tin tức, thông tin (vd: tin nhắn)",
+  "uy tín, chữ tín"
+ ],
+ "L2-0339": [
+  "luôn, cứ, mãi, hoài",
+  "rất, lắm (vd: rất xa)"
+ ],
+ "L2-0751": [
+  "tự mình, bản thân, chính mình",
+  "của mình, riêng"
+ ],
+ "L2-0104": [
+  "nhưng, song, tuy nhiên",
+  "chỉ (văn viết)"
+ ],
+ "L2-0431": [
+  "khí, hơi, không khí",
+  "giận, tức giận; chọc tức",
+  "mùi, hơi (vd: mùi thơm)",
+  "khí (sinh khí), tinh thần"
+ ],
+ "L2-0652": [
+  "đã, rồi"
+ ],
+ "L2-0675": [
+  "nên, cần phải",
+  "chắc là, hẳn là"
+ ],
+ "L2-0356": [
+  "(lượng từ) lạng — đơn vị khối lượng, bằng 50 gam",
+  "hai"
+ ],
+ "L2-0515": [
+  "nó (chỉ vật, động vật)"
+ ],
+ "L2-0380": [
+  "tên, danh, tên gọi",
+  "(lượng từ) người, vị — cho người (văn viết)",
+  "nổi tiếng, có tiếng",
+  "hạng (vd: hạng nhất)"
+ ],
+ "L2-0055": [
+  "dài",
+  "chiều dài, độ dài",
+  "sở trường, ưu điểm"
+ ],
+ "L2-0715": [
+  "mọc, lớn lên, sinh trưởng",
+  "tăng, tăng thêm",
+  "trưởng, người đứng đầu",
+  "lớn tuổi, bề trên"
+ ],
+ "L2-0529": [
+  "đề, câu hỏi, bài (thi)",
+  "đề mục, chủ đề, đầu đề",
+  "đề (chữ), viết lên"
+ ],
+ "L2-0107": [
+  "làm, đảm nhiệm (vd: làm giáo viên)",
+  "(giới từ) khi, lúc (… thì)",
+  "(giới từ) trước (mặt), tại (chỗ)",
+  "nên, đáng; tương xứng"
+ ],
+ "L2-0035": [
+  "đừng, không được (cấm chỉ)",
+  "không muốn, không cần"
+ ],
+ "L2-0164": [
+  "chia, phân chia",
+  "phân phát, chia cho",
+  "phân biệt",
+  "tách ra, rời ra"
+ ],
+ "L2-0557": [
+  "xong, hết, hoàn thành",
+  "hết, cạn (vd: hết tiền)",
+  "(bổ ngữ) xong — chỉ hành động kết thúc"
+ ],
+ "L2-0265": [
+  "(lượng từ) chiếc, cái — cho quần áo (áo)",
+  "(lượng từ) việc, món — cho sự việc, đồ vật"
+ ],
+ "L2-0232": [
+  "tiêu, tiêu tốn (tiền, thời gian)",
+  "mất, tốn (công sức)"
+ ],
+ "L2-0578": [
+  "vấn đề",
+  "câu hỏi",
+  "trục trặc, sự cố"
+ ],
+ "L2-0571": [
+  "tại sao, vì sao"
+ ],
+ "L2-0452": [
+  "(phó từ) đều, hoàn toàn, toàn bộ",
+  "toàn, cả, toàn bộ (vd: cả nhà)",
+  "đầy đủ, trọn vẹn"
+ ],
+ "L2-0319": [
+  "có lẽ, có thể (phó từ)",
+  "có thể, có khả năng (xảy ra)",
+  "khả năng"
+ ],
+ "L2-0255": [
+  "thêm, cho thêm",
+  "cộng (toán học)",
+  "tăng, tăng thêm"
+ ],
+ "L2-0120": [
+  "(trợ từ) vân vân, v.v. — đặt sau phần liệt kê",
+  "(trợ từ) gồm… — kết thúc liệt kê đầy đủ",
+  "hạng, bậc, cấp (vd: hạng nhất)"
+ ],
+ "L2-0187": [
+  "càng, hơn, càng thêm",
+  "hơn nữa, lại còn"
+ ],
+ "L2-0549": [
+  "đầu",
+  "(lượng từ) con — cho gia súc (bò, lợn…)",
+  "đầu, đầu mút, phần đầu",
+  "người đứng đầu, thủ lĩnh"
+ ],
+ "L2-0601": [
+  "giống, giống như",
+  "như, chẳng hạn như",
+  "hình như, có vẻ như",
+  "tượng, ảnh chân dung"
+ ],
+ "L2-0468": [
+  "nếu, nếu như"
+ ],
+ "L2-0677": [
+  "tiếng Anh"
+ ],
+ "L2-0465": [
+  "cho rằng, cho là, nghĩ rằng"
+ ],
+ "L2-0058": [
+  "(lượng từ) trận, buổi, cuộc — cho thi đấu, biểu diễn",
+  "sân, bãi, nơi (vd: sân bóng)",
+  "cảnh, màn (kịch)"
+ ],
+ "L2-0344": [
+  "(giới từ) cách (khoảng cách, thời gian)",
+  "rời, rời khỏi, xa",
+  "thiếu, không có (vd: không thể thiếu)"
+ ],
+ "L2-0023": [
+  "phải, nhất định phải, bắt buộc"
+ ],
+ "L2-0685": [
+  "có người, ai đó",
+  "(nhà vệ sinh, chỗ ngồi) có người"
+ ],
+ "L2-0543": [
+  "thông, thông suốt, đi qua được",
+  "(đường, điện thoại) thông, liên lạc",
+  "hiểu thông, thạo",
+  "(lượng từ) cuộc, cú — cho cuộc gọi, bức điện"
+ ],
+ "L2-0572": [
+  "(lượng từ) vị, người — cho người (kính trọng)",
+  "vị trí, chỗ",
+  "chữ số, hàng (vd: hàng chục)"
+ ],
+ "L2-0534": [
+  "(lượng từ) con, cái, chiếc — cho vật dài (đường, sông, cá)",
+  "(lượng từ) điều, mục — cho tin tức, quy định",
+  "dải, sợi"
+ ],
+ "L2-0101": [
+  "mang, đem theo, cầm theo",
+  "dẫn, dắt, đưa (ai đi)",
+  "có, kèm theo (vd: có hoa văn)",
+  "dải, đai, thắt lưng; vùng, khu vực"
+ ],
+ "L2-0024": [
+  "bên, phía, cạnh",
+  "mép, rìa, viền",
+  "vừa… vừa… (hai hành động cùng lúc)",
+  "biên giới"
+ ],
+ "L2-0117": [
+  "(trợ từ) nếu… thì — đặt cuối mệnh đề điều kiện"
+ ],
+ "L2-0025": [
+  "thay đổi, biến đổi",
+  "trở nên, biến thành"
+ ],
+ "L2-0046": [
+  "mới (chỉ việc xảy ra muộn hoặc có điều kiện)",
+  "vừa mới",
+  "chỉ, mới có (trước số lượng)",
+  "tài năng, người tài"
+ ],
+ "L2-0196": [
+  "chó, con chó"
+ ],
+ "L2-0301": [
+  "rượu",
+  "đồ uống có cồn, rượu bia"
+ ],
+ "L2-0376": [
+  "(lượng từ) mét — đơn vị đo chiều dài",
+  "gạo",
+  "hạt (vd: hạt kê)"
+ ],
+ "L2-0297": [
+  "gần",
+  "gần đây (thời gian)",
+  "gần, xấp xỉ, gần như"
+ ],
+ "L2-0514": [
+  "tất cả, mọi",
+  "sở hữu, của (ai)"
+ ],
+ "L2-0667": [
+  "vì, bởi vì, do"
+ ],
+ "L2-0713": [
+  "đứng",
+  "dừng, đỗ lại",
+  "đứng về phía, ủng hộ"
+ ],
+ "L2-0211": [
+  "biển",
+  "rất nhiều, biển (vd: biển người)"
+ ],
+ "L2-0721": [
+  "như vậy, thế này, như thế",
+  "(chỉ mức độ) thế này, đến thế",
+  "(với số lượng) chừng này, ngần này"
+ ],
+ "L2-0028": [
+  "bảng, biểu, biểu mẫu",
+  "đồng hồ (đeo tay, bỏ túi)",
+  "đồng hồ đo (vd: đồng hồ điện)",
+  "họ (bên ngoại), vd: anh họ"
+ ],
+ "L2-0599": [
+  "(giới từ) hướng về, về phía",
+  "(giới từ) với, hướng tới (ai), vd: học tập theo ai",
+  "hướng, phương hướng",
+  "luôn, từ trước đến nay"
+ ],
+ "L2-0491": [
+  "thành phố, thị (đơn vị hành chính)",
+  "chợ, thị trường"
+ ],
+ "L2-0267": [
+  "nói, kể",
+  "giảng, giải thích",
+  "chú trọng, coi trọng (vd: chú trọng vệ sinh)",
+  "về mặt, xét về"
+ ],
+ "L2-0634": [
+  "mắt",
+  "(lượng từ) cái (nhìn), lần nhìn; miệng (giếng)",
+  "lỗ nhỏ, lỗ (kim)"
+ ],
+ "L2-0323": [
+  "(lượng từ) gam — đơn vị khối lượng",
+  "khắc phục, vượt qua",
+  "kiềm chế, chế ngự"
+ ],
+ "L2-0501": [
+  "đếm",
+  "kể ra, liệt kê",
+  "được kể là, thuộc loại (nhất)"
+ ],
+ "L2-0742": [
+  "(lượng từ) tuần",
+  "tuần, tuần lễ",
+  "hằng tuần"
+ ],
+ "L2-0334": [
+  "kéo",
+  "kéo (đàn), chơi (nhạc cụ có vĩ)",
+  "chở (hàng, khách)",
+  "đi ngoài, đi tiêu"
+ ],
+ "L2-0001": [
+  "(trợ từ cuối câu) à, nhé, nha — cảm thán, khẳng định",
+  "(trợ từ cuối câu) chứ, vậy — làm dịu câu hỏi"
+ ],
+ "L2-0525": [
+  "xách, cầm (thòng xuống)",
+  "nêu, đưa ra, đề xuất",
+  "nhắc tới, đề cập",
+  "nâng, nâng cao, đưa lên"
+ ],
+ "L2-0415": [
+  "(lượng từ) miếng, lát, viên (thuốc)",
+  "(lượng từ) vùng, dải, mảnh — cho mặt bằng, cảnh vật",
+  "phim, phim ảnh",
+  "miếng mỏng, tấm, mảnh"
+ ],
+ "L2-0389": [
+  "như thế, như vậy, thế (chỉ cách thức, mức độ)",
+  "vậy thì, thế thì",
+  "khoảng, chừng (trước số lượng)"
+ ],
+ "L2-0406": [
+  "sợ, e sợ",
+  "e là, sợ rằng",
+  "không chịu được (vd: sợ nóng)"
+ ],
+ "L2-0269": [
+  "nộp, giao, đóng (tiền)",
+  "kết bạn, giao du",
+  "giao nhau, cắt nhau"
+ ],
+ "L2-0439": [
+  "nhẹ",
+  "nhẹ nhàng, khẽ",
+  "ít, trẻ (tuổi)",
+  "xem nhẹ, coi thường"
+ ],
+ "L2-0375": [
+  "mèo, con mèo"
+ ],
+ "L2-0479": [
+  "cuộc sống, đời sống",
+  "sống, sinh sống",
+  "sinh hoạt"
+ ],
+ "L2-0494": [
+  "nhận, thu nhận",
+  "thu, thu dọn, cất",
+  "thu (tiền, phí)",
+  "thu hoạch"
+ ],
+ "L2-0360": [
+  "để lại (lời nhắn…)",
+  "ở lại",
+  "giữ lại, lưu lại"
+ ],
+ "L2-0288": [
+  "(lượng từ) tiết, giờ — cho tiết học; toa, đốt",
+  "ngày lễ, ngày tết",
+  "đốt, khớp, đoạn",
+  "tiết kiệm"
+ ],
+ "L2-0566": [
+  "lưới",
+  "mạng, mạng lưới",
+  "mạng (máy tính), trên mạng"
+ ],
+ "L2-0181": [
+  "vừa, vừa mới",
+  "vừa vặn, vừa đúng",
+  "vừa đủ, chỉ vừa"
+ ],
+ "L2-0509": [
+  "tính, tính toán",
+  "coi là, xem như, được tính là",
+  "thôi, bỏ qua (vd: thôi bỏ đi)",
+  "rốt cuộc, cuối cùng (cũng)"
+ ],
+ "L2-0282": [
+  "đón (người)",
+  "nghe, nhận (điện thoại)",
+  "nhận, tiếp nhận",
+  "nối, tiếp nối; bắt (bóng)"
+ ],
+ "L2-0373": [
+  "đầy, chật",
+  "đủ, tròn (thời hạn), vd: tròn một năm",
+  "hoàn toàn, rất",
+  "hài lòng, thỏa mãn"
+ ],
+ "L2-0139": [
+  "(lượng từ) độ — cho nhiệt độ, góc; số (điện)",
+  "mức độ, giới hạn",
+  "trải qua, độ (vd: nghỉ lễ)"
+ ],
+ "L2-0688": [
+  "lại, lại nữa (việc đã xảy ra)",
+  "vừa… vừa…",
+  "mà lại, nhưng lại (chỉ sự trái ngược)",
+  "(nhấn mạnh phủ định) có… đâu"
+ ],
+ "L2-0105": [
+  "nhưng, nhưng mà, tuy nhiên"
+ ],
+ "L2-0723": [
+  "như vậy, như thế này",
+  "thế này, kiểu này (trước danh từ)"
+ ],
+ "L2-0357": [
+  "sáng",
+  "sáng lên, chiếu sáng",
+  "vang, rõ (giọng)",
+  "đưa ra, phô ra"
+ ],
+ "L2-0129": [
+  "rơi, rớt",
+  "mất, đánh rơi",
+  "giảm, sụt",
+  "(bổ ngữ) mất, đi — vd: ăn hết, vứt đi"
+ ],
+ "L2-0417": [
+  "bằng, phẳng",
+  "ngang, bằng nhau; hòa (tỷ số)",
+  "bình thường, thông thường",
+  "bình yên, bình tĩnh"
+ ],
+ "L2-0594": [
+  "tin, tin tưởng"
+ ],
+ "L2-0020": [
+  "bút, cây bút",
+  "(lượng từ) khoản — cho tiền, giao dịch",
+  "nét (chữ, vẽ)"
+ ],
+ "L2-0197": [
+  "đủ",
+  "khá, rất, thật (trước tính từ)",
+  "với tới, với lấy"
+ ],
+ "L2-0689": [
+  "cá, con cá"
+ ],
+ "L2-0345": [
+  "rời, rời khỏi, rời xa"
+ ],
+ "L2-0128": [
+  "cửa hàng, cửa hiệu, quán",
+  "quán trọ, nhà trọ"
+ ],
+ "L2-0358": [
+  "(lượng từ) chiếc — cho xe cộ"
+ ],
+ "L2-0008": [
+  "làm, giải quyết, xử lý (việc, thủ tục)",
+  "tổ chức, mở (sự kiện, trường)",
+  "lo liệu, sắm sửa"
+ ],
+ "L2-0234": [
+  "vẽ",
+  "bức tranh, tranh vẽ",
+  "nét (chữ Hán)"
+ ],
+ "L2-0538": [
+  "dừng, ngừng",
+  "đỗ, đậu (xe)"
+ ],
+ "L2-0513": [
+  "vì vậy, cho nên, nên",
+  "(… sở dĩ) lý do là"
+ ],
+ "L2-0690": [
+  "ngôn ngữ"
+ ],
+ "L2-0363": [
+  "chảy",
+  "lưu truyền, lan truyền",
+  "dòng (nước), luồng",
+  "trôi dạt, lưu lạc"
+ ],
+ "L2-0663": [
+  "luôn, mãi, suốt, liên tục",
+  "thẳng (về phía trước)"
+ ],
+ "L2-0134": [
+  "hiểu, biết"
+ ],
+ "L2-0106": [
+  "trứng",
+  "vật hình trứng"
+ ],
+ "L2-0260": [
+  "giả, không thật",
+  "giả sử, nếu",
+  "mượn, nhờ vào (văn viết)"
+ ],
+ "L2-0654": [
+  "trước đây, trước kia",
+  "trước (khi), trước (thời điểm nào đó)"
+ ],
+ "L2-0226": [
+  "đỏ, màu đỏ",
+  "nổi tiếng, đắt khách, ăn khách",
+  "may mắn, thuận lợi; tiền thưởng"
+ ],
+ "L2-0012": [
+  "giúp đỡ, giúp",
+  "sự giúp đỡ"
+ ],
+ "L2-0666": [
+  "ý, ý nghĩa, nghĩa",
+  "ý kiến, ý định, mong muốn",
+  "thú vị, hứng thú",
+  "chút lòng thành, quà mọn"
+ ],
+ "L2-0632": [
+  "tuyết"
+ ],
+ "L2-0768": [
+  "(lượng từ) tòa, ngọn, cây — cho nhà, núi, cầu",
+  "chỗ ngồi, ghế",
+  "đế, bệ"
+ ],
+ "L2-0569": [
+  "(giới từ) về phía, hướng về",
+  "đi, đến (vd: tàu đi Bắc Kinh)",
+  "trước đây, đã qua"
+ ],
+ "L2-0749": [
+  "giả vờ, giả bộ",
+  "lắp, lắp đặt, cài đặt",
+  "đựng, đóng (vào), chứa",
+  "quần áo, trang phục; hóa trang"
+ ],
+ "L2-0168": [
+  "(lượng từ) phần, suất — cho món ăn, quà",
+  "(lượng từ) tờ, bản — cho báo, tài liệu, hợp đồng",
+  "phần (chia ra)"
+ ],
+ "L2-0671": [
+  "âm nhạc, nhạc"
+ ],
+ "L2-0223": [
+  "đen, màu đen",
+  "tối, tối tăm",
+  "mờ ám, phi pháp (vd: chợ đen)"
+ ],
+ "L2-0693": [
+  "sân",
+  "viện, học viện, bệnh viện (trong từ ghép)"
+ ],
+ "L2-0629": [
+  "nhiều, rất nhiều"
+ ],
+ "L2-0647": [
+  "nhất định, chắc chắn",
+  "nhất định phải (thể hiện quyết tâm)",
+  "cố định, nhất định",
+  "nào đó, mức độ nhất định"
+ ],
+ "L2-0446": [
+  "xin, cầu xin, nhờ",
+  "tìm, tìm kiếm, mưu cầu",
+  "yêu cầu, đòi hỏi"
+ ],
+ "L2-0307": [
+  "(lượng từ) câu — cho lời nói, câu văn, câu thơ",
+  "câu"
+ ],
+ "L2-0630": [
+  "chọn, lựa chọn",
+  "bầu, bầu cử, tuyển"
+ ],
+ "L2-0176": [
+  "cảm thấy, thấy"
+ ],
+ "L2-0400": [
+  "trẻ, trẻ tuổi"
+ ],
+ "L2-0450": [
+  "lấy, nhận (vd: rút tiền, lấy vé)",
+  "chọn, chọn lấy",
+  "đạt được, giành được"
+ ],
+ "L2-0173": [
+  "sửa, sửa chữa",
+  "đổi, thay đổi"
+ ],
+ "L2-0493": [
+  "việc, sự việc, chuyện",
+  "công việc"
+ ],
+ "L2-0699": [
+  "càng… càng…",
+  "vượt, vượt qua"
+ ],
+ "L2-0155": [
+  "phát hiện, tìm ra",
+  "nhận ra, thấy",
+  "sự phát hiện"
+ ],
+ "L2-0292": [
+  "mượn, vay",
+  "cho mượn, cho vay",
+  "nhờ, nhân dịp, mượn (cơ hội)"
+ ],
+ "L2-0316": [
+  "khoa (bệnh viện, trường), phòng ban",
+  "môn, ngành (học)",
+  "họ (phân loại sinh vật)"
+ ],
+ "L2-0065": [
+  "trở thành"
+ ],
+ "L2-0416": [
+  "đẹp, xinh đẹp",
+  "giỏi, xuất sắc, đẹp mắt (vd: làm đẹp)"
+ ]
+}

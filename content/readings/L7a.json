@@ -1,0 +1,118 @@
+[
+{
+  "id": "r7-01",
+  "level": 7,
+  "type": "passage",
+  "title": "Lợi và hại của đọc rời rạc",
+  "titleZh": "碎片化阅读的利与弊",
+  "lines": [
+    { "zh": "随着智能手机的普及，越来越多的人习惯于在地铁上、排队时，利用零散的时间浏览新闻、阅读短文。这种阅读方式被称为“碎片化阅读”。", "vi": "Cùng với sự phổ cập của điện thoại thông minh, ngày càng nhiều người quen tận dụng thời gian vụn vặt trên tàu điện ngầm hay lúc xếp hàng để lướt tin tức, đọc bài ngắn. Cách đọc này được gọi là “đọc rời rạc”." },
+    { "zh": "支持者认为，碎片化阅读打破了时间和空间的限制，使人们能够随时随地获取信息。对于工作繁忙的上班族而言，这无疑是一种高效的学习途径。", "vi": "Những người ủng hộ cho rằng đọc rời rạc phá vỡ giới hạn thời gian và không gian, giúp con người tiếp nhận thông tin mọi lúc mọi nơi. Với dân công sở bận rộn, đây chắc chắn là một con đường học tập hiệu quả." },
+    { "zh": "然而，批评者则指出，碎片化阅读的内容往往短小、浅显，且缺乏系统性。长期如此，人们的注意力会逐渐下降，以至于难以静下心来读完一本完整的书。", "vi": "Tuy nhiên, những người phê phán lại chỉ ra rằng nội dung đọc rời rạc thường ngắn, nông và thiếu tính hệ thống. Lâu dần, khả năng tập trung của con người sẽ giảm sút, đến mức khó lòng tĩnh tâm đọc hết một cuốn sách trọn vẹn." },
+    { "zh": "一项针对大学生的调查显示，超过六成的受访者每天在手机上阅读的时间超过两小时，而每月能读完一本纸质书的人却不到三成。由此可见，阅读的“量”虽然增加了，阅读的“质”却未必提高。", "vi": "Một cuộc khảo sát với sinh viên cho thấy hơn sáu mươi phần trăm người được hỏi mỗi ngày đọc trên điện thoại hơn hai tiếng, nhưng số người mỗi tháng đọc hết một cuốn sách giấy lại chưa đến ba mươi phần trăm. Từ đó có thể thấy, “lượng” đọc tuy tăng lên, nhưng “chất” chưa chắc đã được nâng cao." },
+    { "zh": "有学者认为，问题的关键不在于阅读工具，而在于阅读者本身。所谓深度阅读，就是在阅读过程中主动思考、提出问题，并将新知识与已有的经验联系起来。", "vi": "Có học giả cho rằng mấu chốt của vấn đề không nằm ở công cụ đọc, mà ở chính người đọc. Cái gọi là đọc sâu chính là trong quá trình đọc chủ động suy nghĩ, đặt câu hỏi và liên hệ kiến thức mới với kinh nghiệm sẵn có." },
+    { "zh": "倘若缺乏思考，即便捧着经典名著，也不过是走马观花而已。", "vi": "Nếu thiếu suy nghĩ, thì cho dù cầm trên tay tác phẩm kinh điển, cũng chẳng qua chỉ là cưỡi ngựa xem hoa mà thôi." },
+    { "zh": "因此，与其简单地否定碎片化阅读，不如学会合理利用它：用零散的时间了解信息，用完整的时间深入思考。归根到底，读什么、怎么读，决定权始终掌握在我们自己手中。", "vi": "Vì vậy, thay vì đơn giản phủ định đọc rời rạc, chi bằng học cách sử dụng nó hợp lý: dùng thời gian vụn để nắm thông tin, dùng thời gian trọn vẹn để suy nghĩ sâu. Xét cho cùng, đọc gì và đọc thế nào, quyền quyết định luôn nằm trong tay chúng ta." }
+  ],
+  "questions": [
+    { "q": "什么是“碎片化阅读”？", "vi": "“Đọc rời rạc” là gì?", "options": ["利用零散时间进行的阅读", "专门阅读经典名著", "在图书馆里阅读纸质书", "只阅读外文资料"], "answer": 0 },
+    { "q": "批评者认为碎片化阅读有什么问题？", "vi": "Những người phê phán cho rằng đọc rời rạc có vấn đề gì?", "options": ["价格太贵", "内容浅显、缺乏系统性", "需要专门的设备", "只适合老年人"], "answer": 1 },
+    { "q": "根据调查，每月能读完一本纸质书的大学生占多少？", "vi": "Theo khảo sát, sinh viên mỗi tháng đọc hết một cuốn sách giấy chiếm bao nhiêu?", "options": ["超过六成", "正好一半", "不到三成", "几乎没有"], "answer": 2 },
+    { "q": "学者认为问题的关键在于什么？", "vi": "Học giả cho rằng mấu chốt của vấn đề nằm ở đâu?", "options": ["阅读工具", "书的价格", "网络速度", "阅读者本身"], "answer": 3 },
+    { "q": "作者的观点是什么？", "vi": "Quan điểm của tác giả là gì?", "options": ["应该完全禁止碎片化阅读", "碎片化阅读比深度阅读更好", "应合理利用碎片化阅读并坚持深入思考", "手机阅读一定会取代纸质书"], "answer": 2 }
+  ]
+},
+{
+  "id": "r7-02",
+  "level": 7,
+  "type": "passage",
+  "title": "Sự trỗi dậy của “kinh tế bạc”",
+  "titleZh": "“银发经济”的兴起",
+  "lines": [
+    { "zh": "根据联合国的标准，当一个国家或地区六十五岁及以上人口占总人口的比例超过百分之七时，即意味着进入了老龄化社会。中国早在二十世纪末就已达到这一标准，此后老龄化程度不断加深。", "vi": "Theo tiêu chuẩn của Liên Hợp Quốc, khi tỷ lệ dân số từ 65 tuổi trở lên của một quốc gia hay khu vực vượt quá 7% tổng dân số, tức là đã bước vào xã hội già hóa. Trung Quốc đạt tiêu chuẩn này từ cuối thế kỷ 20, từ đó mức độ già hóa không ngừng tăng." },
+    { "zh": "人口老龄化固然给养老金和医疗体系带来了巨大压力，但也催生了一个规模庞大的新兴市场——“银发经济”。", "vi": "Già hóa dân số đúng là gây áp lực lớn cho hệ thống lương hưu và y tế, nhưng cũng làm nảy sinh một thị trường mới quy mô khổng lồ — “kinh tế bạc”." },
+    { "zh": "所谓银发经济，就是围绕老年人的需求而形成的各类产业，涵盖养老服务、健康管理、老年旅游、智能设备等诸多领域。", "vi": "Cái gọi là kinh tế bạc chính là các ngành nghề hình thành xoay quanh nhu cầu của người cao tuổi, bao gồm nhiều lĩnh vực như dịch vụ dưỡng lão, quản lý sức khỏe, du lịch cho người già, thiết bị thông minh." },
+    { "zh": "与上一代老人相比，如今的老年人受教育程度更高，经济条件更好，消费观念也更加开放。他们不再满足于“吃饱穿暖”，而是追求更高质量的晚年生活。", "vi": "So với thế hệ trước, người cao tuổi ngày nay có trình độ học vấn cao hơn, điều kiện kinh tế tốt hơn, quan niệm tiêu dùng cũng cởi mở hơn. Họ không còn thỏa mãn với “ăn no mặc ấm”, mà theo đuổi cuộc sống tuổi già chất lượng cao hơn." },
+    { "zh": "有的人报名参加老年大学，学习书法、摄影；有的人则结伴出游，走遍大江南北。", "vi": "Có người đăng ký học đại học dành cho người cao tuổi, học thư pháp, nhiếp ảnh; có người lại rủ nhau đi du lịch khắp mọi miền đất nước." },
+    { "zh": "然而，市场上真正适合老年人的产品仍然不足。不少智能手机功能复杂、字体过小，令老年用户望而却步；一些所谓的“保健品”更是夸大宣传，以致许多老人上当受骗。", "vi": "Tuy nhiên, sản phẩm thực sự phù hợp với người cao tuổi trên thị trường vẫn còn thiếu. Nhiều điện thoại thông minh chức năng phức tạp, chữ quá nhỏ khiến người dùng cao tuổi chùn bước; một số cái gọi là “thực phẩm chức năng” còn quảng cáo thổi phồng, khiến nhiều cụ bị lừa." },
+    { "zh": "鉴于此，专家建议，企业应深入研究老年人的实际需求，开发安全、实用且操作简便的产品；政府则需完善相关法规，加强市场监管，以保障老年消费者的合法权益。", "vi": "Xét điều này, các chuyên gia đề xuất doanh nghiệp nên nghiên cứu sâu nhu cầu thực tế của người cao tuổi, phát triển sản phẩm an toàn, thiết thực và dễ sử dụng; còn chính phủ cần hoàn thiện pháp quy liên quan, tăng cường giám sát thị trường để bảo vệ quyền lợi hợp pháp của người tiêu dùng cao tuổi." },
+    { "zh": "可以预见，随着老龄化的进一步发展，银发经济将成为推动经济增长的重要力量之一。如何抓住这一机遇，考验着企业的智慧与社会的责任感。", "vi": "Có thể dự đoán, cùng với sự già hóa ngày càng sâu, kinh tế bạc sẽ trở thành một trong những động lực quan trọng thúc đẩy tăng trưởng kinh tế. Làm thế nào nắm bắt cơ hội này đang thử thách trí tuệ của doanh nghiệp và tinh thần trách nhiệm của xã hội." }
+  ],
+  "questions": [
+    { "q": "按照联合国标准，什么情况意味着进入老龄化社会？", "vi": "Theo tiêu chuẩn Liên Hợp Quốc, tình huống nào nghĩa là đã bước vào xã hội già hóa?", "options": ["六十五岁及以上人口超过百分之七", "六十岁以上人口超过一半", "出生率低于百分之七", "老年人收入超过年轻人"], "answer": 0 },
+    { "q": "“银发经济”指的是什么？", "vi": "“Kinh tế bạc” là chỉ điều gì?", "options": ["银行的理财产品", "围绕老年人需求形成的产业", "白银的生产和销售", "年轻人的消费市场"], "answer": 1 },
+    { "q": "与上一代相比，如今的老年人有什么特点？", "vi": "So với thế hệ trước, người cao tuổi ngày nay có đặc điểm gì?", "options": ["更不愿意花钱", "只关心吃饱穿暖", "受教育程度更高、消费观念更开放", "大多不愿意出门"], "answer": 2 },
+    { "q": "文中提到市场上存在什么问题？", "vi": "Bài viết nhắc đến thị trường đang tồn tại vấn đề gì?", "options": ["老年产品价格太低", "老年大学太多", "老年人不喜欢旅游", "真正适合老年人的产品不足"], "answer": 3 },
+    { "q": "专家建议政府做什么？", "vi": "Chuyên gia đề xuất chính phủ làm gì?", "options": ["降低养老金", "完善法规、加强监管", "禁止销售保健品", "鼓励老人继续工作"], "answer": 1 }
+  ]
+},
+{
+  "id": "r7-03",
+  "level": 7,
+  "type": "passage",
+  "title": "Hiệu ứng đảo nhiệt đô thị",
+  "titleZh": "城市热岛效应",
+  "lines": [
+    { "zh": "夏天，当你从郊外回到市中心时，常常会感到气温明显升高。这并非错觉，而是一种被科学家称为“城市热岛效应”的现象。", "vi": "Mùa hè, khi từ ngoại ô trở về trung tâm thành phố, bạn thường cảm thấy nhiệt độ tăng rõ rệt. Đây không phải ảo giác, mà là một hiện tượng được các nhà khoa học gọi là “hiệu ứng đảo nhiệt đô thị”." },
+    { "zh": "研究表明，大城市中心区的气温往往高于周边郊区，温差一般在一到三摄氏度之间，在无风的夜晚甚至可达五摄氏度以上。从温度分布图上看，城市就像一座被凉爽的海洋包围的“热岛”。", "vi": "Nghiên cứu cho thấy nhiệt độ khu trung tâm các thành phố lớn thường cao hơn vùng ngoại ô xung quanh, chênh lệch thường từ 1 đến 3 độ C, vào những đêm không gió thậm chí có thể trên 5 độ C. Nhìn trên bản đồ phân bố nhiệt, thành phố giống như một “hòn đảo nóng” bị bao quanh bởi biển mát." },
+    { "zh": "热岛效应之所以产生，是由于多种因素共同作用。首先，城市里大量的水泥路面和建筑物吸收热量的能力很强，白天吸收的热量到了夜晚才慢慢释放出来；其次，汽车、空调和工厂不断向空气中排放热量；再次，高楼林立阻碍了空气流通，以致热量难以散发。", "vi": "Sở dĩ có hiệu ứng đảo nhiệt là do nhiều yếu tố cùng tác động. Thứ nhất, mặt đường bê tông và các tòa nhà trong thành phố hấp thụ nhiệt rất mạnh, nhiệt hấp thụ ban ngày đến đêm mới từ từ tỏa ra; thứ hai, ô tô, điều hòa và nhà máy liên tục thải nhiệt vào không khí; thứ ba, nhà cao tầng san sát cản trở lưu thông không khí, khiến nhiệt khó thoát đi." },
+    { "zh": "热岛效应不仅让人感到闷热难耐，还会增加用电量，加重空气污染，乃至影响居民的身体健康。每到盛夏，因中暑而就医的人数都会明显增加。", "vi": "Hiệu ứng đảo nhiệt không chỉ khiến người ta thấy oi bức khó chịu, mà còn làm tăng lượng điện tiêu thụ, làm ô nhiễm không khí nặng thêm, thậm chí ảnh hưởng đến sức khỏe cư dân. Mỗi khi giữa hè, số người đi khám vì say nắng đều tăng rõ rệt." },
+    { "zh": "为了缓解这一问题，许多城市开始增加绿地和水面面积，在屋顶种植花草，推广使用浅色的建筑材料，以减少热量的吸收。", "vi": "Để giảm nhẹ vấn đề này, nhiều thành phố bắt đầu tăng diện tích cây xanh và mặt nước, trồng hoa cỏ trên mái nhà, khuyến khích dùng vật liệu xây dựng màu sáng nhằm giảm hấp thụ nhiệt." },
+    { "zh": "有的城市还专门规划了“通风廊道”，让凉风能够顺着廊道吹进城区。", "vi": "Có thành phố còn quy hoạch riêng các “hành lang thông gió”, để gió mát có thể theo hành lang thổi vào nội đô." },
+    { "zh": "专家指出，缓解热岛效应并非一朝一夕之事，需从城市规划之初就加以考虑。倘若只顾建设而忽视生态，城市终将为自己的“高温”付出代价。", "vi": "Các chuyên gia chỉ ra rằng giảm nhẹ hiệu ứng đảo nhiệt không phải chuyện một sớm một chiều, cần được tính đến ngay từ đầu khi quy hoạch đô thị. Nếu chỉ lo xây dựng mà xem nhẹ sinh thái, thành phố rốt cuộc sẽ phải trả giá cho “cơn sốt” của chính mình." }
+  ],
+  "questions": [
+    { "q": "城市中心与郊区的温差一般是多少？", "vi": "Chênh lệch nhiệt độ giữa trung tâm thành phố và ngoại ô thường là bao nhiêu?", "options": ["零点五摄氏度", "一到三摄氏度", "十摄氏度以上", "没有温差"], "answer": 1 },
+    { "q": "下面哪一项不是热岛效应产生的原因？", "vi": "Điều nào dưới đây KHÔNG phải nguyên nhân gây ra hiệu ứng đảo nhiệt?", "options": ["路面和建筑物吸收热量", "汽车和空调排放热量", "高楼阻碍空气流通", "郊区种植了大量树木"], "answer": 3 },
+    { "q": "热岛效应可能带来什么后果？", "vi": "Hiệu ứng đảo nhiệt có thể gây hậu quả gì?", "options": ["用电量减少", "空气更加清新", "中暑的人数增加", "冬天变得更冷"], "answer": 2 },
+    { "q": "“通风廊道”的作用是什么？", "vi": "“Hành lang thông gió” có tác dụng gì?", "options": ["让凉风吹进城区", "方便汽车通行", "种植更多的花草", "储存雨水"], "answer": 0 },
+    { "q": "专家认为应该在什么时候考虑热岛问题？", "vi": "Chuyên gia cho rằng nên tính đến vấn đề đảo nhiệt vào lúc nào?", "options": ["夏天到来之前", "城市规划之初", "城市建成以后", "发生中暑以后"], "answer": 1 }
+  ]
+},
+{
+  "id": "r7-04",
+  "level": 7,
+  "type": "passage",
+  "title": "Hành trình vòng quanh thế giới của lá trà",
+  "titleZh": "茶叶的世界之旅",
+  "lines": [
+    { "zh": "茶起源于中国，至今已有数千年的历史。起初，人们只是把茶叶当作药材，后来才逐渐将其作为日常饮品。", "vi": "Trà khởi nguồn từ Trung Quốc, đến nay đã có lịch sử mấy nghìn năm. Ban đầu người ta chỉ dùng lá trà làm dược liệu, về sau mới dần dần coi nó là thức uống hằng ngày." },
+    { "zh": "到了唐代，饮茶之风盛行全国，陆羽撰写的《茶经》更是被誉为世界上第一部茶学专著。", "vi": "Đến đời Đường, phong trào uống trà thịnh hành khắp cả nước, cuốn “Trà kinh” do Lục Vũ soạn còn được tôn là chuyên khảo về trà đầu tiên trên thế giới." },
+    { "zh": "中国茶叶走向世界，主要经由两条路线：一条是陆路，商人们赶着马队，顺着崎岖的山路将茶叶运往西藏乃至南亚；另一条是海路，茶叶通过船只被运往东南亚、欧洲等地。", "vi": "Trà Trung Quốc ra thế giới chủ yếu qua hai con đường: một là đường bộ, thương nhân lùa đoàn ngựa theo những con đường núi gập ghềnh chở trà đến Tây Tạng, thậm chí Nam Á; hai là đường biển, trà được chở bằng thuyền đến Đông Nam Á, châu Âu và các nơi khác." },
+    { "zh": "十七世纪，茶叶传入欧洲，起初只是贵族阶层的奢侈品。英国人对茶尤为喜爱，继而形成了独具特色的“下午茶”文化。", "vi": "Thế kỷ 17, trà du nhập vào châu Âu, ban đầu chỉ là xa xỉ phẩm của giới quý tộc. Người Anh đặc biệt yêu trà, rồi từ đó hình thành văn hóa “trà chiều” độc đáo." },
+    { "zh": "有趣的是，世界各地对“茶”的称呼大致可以分为两类：经陆路传入的地区，其发音多与普通话的“茶”相近，如俄语、波斯语；而经海路传入的地区，其发音则接近福建闽南话，如英语的tea。由此可见，一个词的发音中也隐藏着一段贸易史。", "vi": "Điều thú vị là cách gọi “trà” trên khắp thế giới đại thể chia làm hai loại: những vùng tiếp nhận qua đường bộ thì cách phát âm phần lớn gần với chữ “茶” trong tiếng Phổ thông, như tiếng Nga, tiếng Ba Tư; còn những vùng tiếp nhận qua đường biển thì phát âm lại gần tiếng Mân Nam ở Phúc Kiến, như chữ tea trong tiếng Anh. Từ đó có thể thấy, trong cách phát âm của một từ cũng ẩn chứa cả một trang lịch sử thương mại." },
+    { "zh": "茶的传播不仅仅是一种商品的流通，更是文化的交流。在日本，茶与禅宗相结合，发展成为讲究礼仪的茶道；在摩洛哥，人们则习惯在绿茶中加入薄荷和糖。", "vi": "Sự lan truyền của trà không chỉ là lưu thông một loại hàng hóa, mà còn là giao lưu văn hóa. Ở Nhật Bản, trà kết hợp với Thiền tông, phát triển thành trà đạo coi trọng nghi lễ; còn ở Maroc, người ta quen cho thêm bạc hà và đường vào trà xanh." },
+    { "zh": "如今，茶已成为全球消费量仅次于水的饮品之一。一片小小的树叶，跨越千山万水，将不同的民族和文化联系在了一起。", "vi": "Ngày nay, trà đã trở thành một trong những thức uống có lượng tiêu thụ toàn cầu chỉ đứng sau nước. Một chiếc lá nhỏ bé đã vượt qua nghìn núi vạn sông, gắn kết các dân tộc và nền văn hóa khác nhau lại với nhau." }
+  ],
+  "questions": [
+    { "q": "起初人们把茶叶当作什么？", "vi": "Ban đầu người ta coi lá trà là gì?", "options": ["药材", "饮品", "礼物", "货币"], "answer": 0 },
+    { "q": "《茶经》的作者是谁？", "vi": "Tác giả của “Trà kinh” là ai?", "options": ["李白", "孔子", "陆羽", "郑和"], "answer": 2 },
+    { "q": "英语中tea的发音接近哪里的方言？", "vi": "Cách phát âm tea trong tiếng Anh gần với phương ngữ nơi nào?", "options": ["北京话", "福建闽南话", "广东话", "上海话"], "answer": 1 },
+    { "q": "在摩洛哥，人们喝茶有什么习惯？", "vi": "Ở Maroc, người ta có thói quen uống trà thế nào?", "options": ["加牛奶", "讲究茶道礼仪", "只在下午喝茶", "在绿茶中加薄荷和糖"], "answer": 3 },
+    { "q": "这篇文章主要谈的是什么？", "vi": "Bài viết này chủ yếu bàn về điều gì?", "options": ["茶叶的种植方法", "茶叶向世界传播的历史和文化意义", "英国下午茶的做法", "日本茶道的规则"], "answer": 1 }
+  ]
+},
+{
+  "id": "r7-05",
+  "level": 7,
+  "type": "passage",
+  "title": "Phương ngữ: những âm thanh đang biến mất",
+  "titleZh": "方言：正在消失的声音",
+  "lines": [
+    { "zh": "中国地域辽阔，方言众多。语言学家通常将汉语方言分为官话、吴语、粤语、闽语、客家话等几大类，不同方言之间的差异有时甚至大于欧洲某些语言之间的差异。", "vi": "Trung Quốc lãnh thổ rộng lớn, phương ngữ rất nhiều. Các nhà ngôn ngữ học thường chia phương ngữ Hán thành mấy nhóm lớn như Quan thoại, tiếng Ngô, tiếng Quảng Đông, tiếng Mân, tiếng Khách Gia; khác biệt giữa các phương ngữ đôi khi còn lớn hơn khác biệt giữa một số ngôn ngữ châu Âu." },
+    { "zh": "然而，近几十年来，随着普通话的推广和人口的大规模流动，方言的使用范围正在迅速缩小。在许多城市家庭中，父母与孩子交流时只说普通话，以免孩子入学后跟不上。", "vi": "Tuy nhiên, mấy chục năm gần đây, cùng với việc phổ biến tiếng Phổ thông và sự di chuyển dân cư quy mô lớn, phạm vi sử dụng phương ngữ đang thu hẹp nhanh chóng. Trong nhiều gia đình thành thị, cha mẹ chỉ nói tiếng Phổ thông với con, để tránh con đi học bị theo không kịp." },
+    { "zh": "结果，不少年轻人能听懂方言，却说不出来；有的甚至连听都听不懂，更不用说用方言表达复杂的情感了。", "vi": "Kết quả là nhiều người trẻ nghe hiểu phương ngữ nhưng không nói được; có người thậm chí nghe cũng không hiểu, càng khỏi nói đến dùng phương ngữ để diễn đạt tình cảm phức tạp." },
+    { "zh": "有人认为，方言消失是社会发展的必然趋势，无须过分担忧。毕竟，统一的语言有利于交流，也有利于经济发展。", "vi": "Có người cho rằng phương ngữ biến mất là xu thế tất yếu của sự phát triển xã hội, không cần quá lo lắng. Suy cho cùng, ngôn ngữ thống nhất có lợi cho giao tiếp, cũng có lợi cho phát triển kinh tế." },
+    { "zh": "但更多的学者则持不同看法。他们指出，方言不仅仅是一种交流工具，更是地方文化的载体。许多地方戏曲、民歌和俗语只有用方言才能表现出原汁原味的魅力。一种方言一旦消失，与之相关的文化记忆也会随之流失。", "vi": "Nhưng nhiều học giả hơn lại có quan điểm khác. Họ chỉ ra rằng phương ngữ không chỉ là công cụ giao tiếp, mà còn là vật mang văn hóa địa phương. Nhiều loại hí khúc, dân ca và tục ngữ địa phương chỉ khi dùng phương ngữ mới thể hiện được trọn vẹn sức hấp dẫn nguyên bản. Một phương ngữ một khi biến mất, ký ức văn hóa gắn với nó cũng sẽ mai một theo." },
+    { "zh": "推广普通话与保护方言并非水火不容。近年来，一些地方开始建立方言语音数据库，将老人的发音录制保存下来；有的学校开设了方言兴趣课程，有的电视台推出了方言节目，受到观众的广泛欢迎。", "vi": "Phổ biến tiếng Phổ thông và bảo tồn phương ngữ không phải như nước với lửa. Những năm gần đây, một số địa phương bắt đầu xây dựng cơ sở dữ liệu ngữ âm phương ngữ, ghi âm lưu giữ cách phát âm của người cao tuổi; có trường mở lớp ngoại khóa về phương ngữ, có đài truyền hình ra mắt chương trình bằng phương ngữ, được khán giả đón nhận rộng rãi." },
+    { "zh": "语言学家呼吁，应在推广普通话的同时，为方言保留一定的生存空间。正如一位学者所说：“会说普通话，让我们走得更远；会说方言，让我们记得从哪里来。”", "vi": "Các nhà ngôn ngữ học kêu gọi, song song với việc phổ biến tiếng Phổ thông, cần giữ lại một không gian sinh tồn nhất định cho phương ngữ. Như một học giả đã nói: “Biết nói tiếng Phổ thông giúp chúng ta đi xa hơn; biết nói phương ngữ giúp chúng ta nhớ mình từ đâu đến.”" }
+  ],
+  "questions": [
+    { "q": "根据文章，方言使用范围缩小的原因是什么？", "vi": "Theo bài viết, nguyên nhân phạm vi sử dụng phương ngữ thu hẹp là gì?", "options": ["方言太难学", "政府禁止说方言", "普通话的推广和人口流动", "年轻人不喜欢家乡"], "answer": 2 },
+    { "q": "有些城市父母为什么只跟孩子说普通话？", "vi": "Vì sao một số cha mẹ ở thành phố chỉ nói tiếng Phổ thông với con?", "options": ["怕孩子入学后跟不上", "普通话更好听", "他们不会说方言", "学校要求这样做"], "answer": 0 },
+    { "q": "学者认为方言除了是交流工具，还是什么？", "vi": "Học giả cho rằng phương ngữ ngoài là công cụ giao tiếp còn là gì?", "options": ["经济发展的障碍", "地方文化的载体", "过时的语言", "普通话的基础"], "answer": 1 },
+    { "q": "下面哪一项不是文中提到的保护方言的做法？", "vi": "Điều nào dưới đây KHÔNG phải cách bảo tồn phương ngữ được nhắc đến trong bài?", "options": ["建立方言语音数据库", "开设方言兴趣课程", "推出方言电视节目", "禁止在学校说普通话"], "answer": 3 },
+    { "q": "作者对推广普通话和保护方言的态度是什么？", "vi": "Thái độ của tác giả đối với việc phổ biến tiếng Phổ thông và bảo tồn phương ngữ là gì?", "options": ["只应推广普通话", "两者可以并存", "只应保护方言", "两者完全矛盾"], "answer": 1 }
+  ]
+}
+]

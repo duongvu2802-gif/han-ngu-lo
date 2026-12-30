@@ -1,0 +1,594 @@
+[
+ {
+  "no": 500,
+  "level": 7,
+  "group": "口语格式",
+  "category": "（不过/但/可是）话又说回来，……",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 501,
+  "level": 7,
+  "group": "口语格式",
+  "category": "X（也）不是，不X也不是",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 502,
+  "level": 7,
+  "group": "口语格式",
+  "category": "X也好/也罢，Y也好/也罢",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 503,
+  "level": 7,
+  "group": "口语格式",
+  "category": "X了又Y，Y了又X",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 504,
+  "level": 7,
+  "group": "口语格式",
+  "category": "X也X不……，Y也Y不……",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 505,
+  "level": 7,
+  "group": "口语格式",
+  "category": "别提（有）多X了",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 506,
+  "level": 7,
+  "group": "口语格式",
+  "category": "不知X的",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 507,
+  "level": 7,
+  "group": "口语格式",
+  "category": "话（说）是这么说，不过/可/可是……",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 508,
+  "level": 7,
+  "group": "口语格式",
+  "category": "看/瞧你那（X）样",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 509,
+  "level": 7,
+  "group": "口语格式",
+  "category": "看在X的面子上",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 510,
+  "level": 7,
+  "group": "口语格式",
+  "category": "哪有X这么Y的/有X这样Y的吗",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 511,
+  "level": 7,
+  "group": "口语格式",
+  "category": "什么X的Y的",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 512,
+  "level": 7,
+  "group": "口语格式",
+  "category": "说到/想到哪儿去了",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 513,
+  "level": 7,
+  "group": "口语格式",
+  "category": "无所谓X不X",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 514,
+  "level": 7,
+  "group": "口语格式",
+  "category": "要X有/没X，要Y有/没Y",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 515,
+  "level": 7,
+  "group": "句群",
+  "category": "形式分类",
+  "details": "带关联词语",
+  "content": "带关联词语"
+ },
+ {
+  "no": 516,
+  "level": 7,
+  "group": "句群",
+  "category": "形式分类",
+  "details": "不带关联词语",
+  "content": "不带关联词语"
+ },
+ {
+  "no": 517,
+  "level": 7,
+  "group": "句群",
+  "category": "意义分类",
+  "details": "联合关系：并列句群、承接句群、递进句群、选择句群、解说句群、总括句群",
+  "content": ""
+ },
+ {
+  "no": 518,
+  "level": 7,
+  "group": "句群",
+  "category": "意义分类",
+  "details": "偏正关系：条件句群、因果句群、目的句群、转折句群、假设句群、让步句群",
+  "content": ""
+ },
+ {
+  "no": 519,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "程度副词",
+  "content": "极为"
+ },
+ {
+  "no": 520,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "程度副词",
+  "content": "尽"
+ },
+ {
+  "no": 521,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "程度副词",
+  "content": "蛮"
+ },
+ {
+  "no": 522,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "程度副词",
+  "content": "颇"
+ },
+ {
+  "no": 523,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "程度副词",
+  "content": "稍稍"
+ },
+ {
+  "no": 524,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "程度副词",
+  "content": "尤为"
+ },
+ {
+  "no": 525,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "程度副词",
+  "content": "越发"
+ },
+ {
+  "no": 526,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "递进复句",
+  "content": "……，何况……"
+ },
+ {
+  "no": 527,
+  "level": 7,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "递进复句",
+  "content": "……，进而……"
+ },
+ {
+  "no": 528,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "范围、协同副词",
+  "content": "凡"
+ },
+ {
+  "no": 529,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "范围、协同副词",
+  "content": "皆"
+ },
+ {
+  "no": 530,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "范围、协同副词",
+  "content": "统统"
+ },
+ {
+  "no": 531,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "范围、协同副词",
+  "content": "唯独"
+ },
+ {
+  "no": 532,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "方式副词",
+  "content": "不由得"
+ },
+ {
+  "no": 533,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "方式副词",
+  "content": "一连"
+ },
+ {
+  "no": 534,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "方式副词",
+  "content": "顺便"
+ },
+ {
+  "no": 535,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "否定副词",
+  "content": "未"
+ },
+ {
+  "no": 536,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "否定副词",
+  "content": "勿"
+ },
+ {
+  "no": 537,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "频率、重复副词",
+  "content": "频频"
+ },
+ {
+  "no": 538,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "频率、重复副词",
+  "content": "再度"
+ },
+ {
+  "no": 539,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "与此同时"
+ },
+ {
+  "no": 540,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "这样一来"
+ },
+ {
+  "no": 541,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "综上所述"
+ },
+ {
+  "no": 542,
+  "level": 7,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "总的来说/总而言之"
+ },
+ {
+  "no": 543,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "情态副词",
+  "content": "必定"
+ },
+ {
+  "no": 544,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "情态副词",
+  "content": "不妨"
+ },
+ {
+  "no": 545,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "情态副词",
+  "content": "何必"
+ },
+ {
+  "no": 546,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "情态副词",
+  "content": "莫非"
+ },
+ {
+  "no": 547,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "情态副词",
+  "content": "按说"
+ },
+ {
+  "no": 548,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "时间副词",
+  "content": "即"
+ },
+ {
+  "no": 549,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "时间副词",
+  "content": "历来"
+ },
+ {
+  "no": 550,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "时间副词",
+  "content": "尚"
+ },
+ {
+  "no": 551,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "时间副词",
+  "content": "向来"
+ },
+ {
+  "no": 552,
+  "level": 7,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出对象",
+  "content": "当着"
+ },
+ {
+  "no": 553,
+  "level": 7,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出对象",
+  "content": "就5"
+ },
+ {
+  "no": 554,
+  "level": 7,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出凭借、依据",
+  "content": "趁"
+ },
+ {
+  "no": 555,
+  "level": 7,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出凭借、依据",
+  "content": "基于"
+ },
+ {
+  "no": 556,
+  "level": 7,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出凭借、依据",
+  "content": "依"
+ },
+ {
+  "no": 557,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "白白"
+ },
+ {
+  "no": 558,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "反倒"
+ },
+ {
+  "no": 559,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "分明"
+ },
+ {
+  "no": 560,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "怪不得"
+ },
+ {
+  "no": 561,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "好在"
+ },
+ {
+  "no": 562,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "乃"
+ },
+ {
+  "no": 563,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "难怪"
+ },
+ {
+  "no": 564,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "偏偏"
+ },
+ {
+  "no": 565,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "索性"
+ },
+ {
+  "no": 566,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "万万"
+ },
+ {
+  "no": 567,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "未免"
+ },
+ {
+  "no": 568,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "无非"
+ },
+ {
+  "no": 569,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "幸好"
+ },
+ {
+  "no": 570,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "幸亏"
+ },
+ {
+  "no": 571,
+  "level": 7,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "终究"
+ },
+ {
+  "no": 572,
+  "level": 7,
+  "group": "词类",
+  "category": "助词",
+  "details": "语气助词",
+  "content": "而已"
+ },
+ {
+  "no": 573,
+  "level": 7,
+  "group": "词类",
+  "category": "助词",
+  "details": "语气助词",
+  "content": "矣"
+ }
+]

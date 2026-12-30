@@ -1,0 +1,191 @@
+[
+{
+  "id": "r2-01",
+  "level": 2,
+  "type": "dialogue",
+  "title": "Hỏi đường đến ngân hàng",
+  "titleZh": "去银行怎么走",
+  "lines": [
+    { "sp": "安娜", "zh": "您好，请问去银行怎么走？", "vi": "Chào bác, xin hỏi đi ngân hàng thế nào ạ?" },
+    { "sp": "老人", "zh": "你一直往前走，到了第二个路口往右走。", "vi": "Cháu cứ đi thẳng, đến ngã tư thứ hai thì rẽ phải." },
+    { "sp": "安娜", "zh": "离这儿远吗？", "vi": "Có xa đây không ạ?" },
+    { "sp": "老人", "zh": "不太远，走路差不多十分钟。", "vi": "Không xa lắm, đi bộ khoảng mười phút." },
+    { "sp": "安娜", "zh": "银行在路的左边还是右边？", "vi": "Ngân hàng ở bên trái hay bên phải đường ạ?" },
+    { "sp": "老人", "zh": "在右边，旁边有一个大超市，很好找。", "vi": "Ở bên phải, cạnh đó có một siêu thị lớn, rất dễ tìm." },
+    { "sp": "安娜", "zh": "太谢谢您了！", "vi": "Cảm ơn bác nhiều lắm ạ!" },
+    { "sp": "老人", "zh": "不客气。银行下午五点关门，你快去吧。", "vi": "Không có gì. Ngân hàng 5 giờ chiều đóng cửa, cháu đi nhanh lên." }
+  ],
+  "questions": [
+    { "q": "安娜要去哪儿？", "vi": "Anna muốn đi đâu?", "options": ["超市", "医院", "学校", "银行"], "answer": 3 },
+    { "q": "到了第几个路口往右走？", "vi": "Đến ngã tư thứ mấy thì rẽ phải?", "options": ["第二个", "第一个", "第三个"], "answer": 0 },
+    { "q": "从这儿走到银行要多长时间？", "vi": "Từ đây đi bộ đến ngân hàng mất bao lâu?", "options": ["五分钟", "二十分钟", "差不多十分钟", "一个小时"], "answer": 2 },
+    { "q": "银行旁边有什么？", "vi": "Bên cạnh ngân hàng có gì?", "options": ["饭馆", "超市", "公园", "学校"], "answer": 1 },
+    { "q": "银行几点关门？", "vi": "Ngân hàng mấy giờ đóng cửa?", "options": ["下午四点", "下午六点", "下午五点"], "answer": 2 }
+  ]
+},
+{
+  "id": "r2-02",
+  "level": 2,
+  "type": "passage",
+  "title": "Cuối tuần của tôi",
+  "titleZh": "我的周末",
+  "lines": [
+    { "zh": "我叫小林，是大学生。从星期一到星期五我都很忙，每天都有课。", "vi": "Tôi tên là Tiểu Lâm, là sinh viên. Từ thứ Hai đến thứ Sáu tôi đều rất bận, ngày nào cũng có tiết học." },
+    { "zh": "星期六早上我常常起得很晚，九点多才起床。", "vi": "Sáng thứ Bảy tôi thường dậy rất muộn, hơn chín giờ mới dậy." },
+    { "zh": "吃了早饭以后，我先去图书馆看两个小时书，然后跟朋友一起去打篮球。", "vi": "Ăn sáng xong, tôi đến thư viện đọc sách hai tiếng trước, sau đó cùng bạn bè đi chơi bóng rổ." },
+    { "zh": "晚上我们去学校旁边的饭馆吃饭。那儿的菜又便宜又好吃。", "vi": "Buổi tối chúng tôi đi ăn ở quán cạnh trường. Món ăn ở đó vừa rẻ vừa ngon." },
+    { "zh": "星期天我一般在家休息，看看电视，给爸爸妈妈打个电话。", "vi": "Chủ nhật tôi thường ở nhà nghỉ ngơi, xem ti vi một chút, gọi điện cho bố mẹ." },
+    { "zh": "我觉得这样的周末过得很有意思。", "vi": "Tôi thấy cuối tuần như thế này rất thú vị." }
+  ],
+  "questions": [
+    { "q": "小林是做什么的？", "vi": "Tiểu Lâm làm nghề gì?", "options": ["老师", "大学生", "医生"], "answer": 1 },
+    { "q": "星期六小林几点起床？", "vi": "Thứ Bảy Tiểu Lâm mấy giờ dậy?", "options": ["九点多", "七点多", "八点", "十一点"], "answer": 0 },
+    { "q": "他在图书馆看了多长时间书？", "vi": "Cậu ấy đọc sách ở thư viện bao lâu?", "options": ["一个小时", "半天", "两个小时"], "answer": 2 },
+    { "q": "学校旁边的饭馆怎么样？", "vi": "Quán ăn cạnh trường thế nào?", "options": ["很贵", "人很少", "不好吃", "又便宜又好吃"], "answer": 3 },
+    { "q": "星期天小林一般做什么？", "vi": "Chủ nhật Tiểu Lâm thường làm gì?", "options": ["去图书馆", "在家休息", "打篮球", "去饭馆"], "answer": 1 }
+  ]
+},
+{
+  "id": "r2-03",
+  "level": 2,
+  "type": "dialogue",
+  "title": "Gọi món ở quán ăn",
+  "titleZh": "在饭馆吃饭",
+  "lines": [
+    { "sp": "服务员", "zh": "你们好！请问几位？", "vi": "Xin chào! Xin hỏi mấy người ạ?" },
+    { "sp": "大卫", "zh": "两位。有菜单吗？", "vi": "Hai người. Có thực đơn không?" },
+    { "sp": "服务员", "zh": "有，给您。你们想吃点儿什么？", "vi": "Có, của anh đây. Anh chị muốn ăn gì ạ?" },
+    { "sp": "大卫", "zh": "我们要一个鱼、二十个饺子，再要两碗米饭。", "vi": "Chúng tôi lấy một món cá, hai mươi cái sủi cảo, thêm hai bát cơm." },
+    { "sp": "服务员", "zh": "好的。你们喝点儿什么？", "vi": "Vâng. Anh chị uống gì ạ?" },
+    { "sp": "小红", "zh": "我要一杯茶，他要一瓶水。", "vi": "Tôi lấy một cốc trà, anh ấy lấy một chai nước." },
+    { "sp": "服务员", "zh": "好，请等一下，菜马上就来。", "vi": "Vâng, xin đợi một chút, món sẽ lên ngay." },
+    { "sp": "大卫", "zh": "服务员，我们吃完了，一共多少钱？", "vi": "Phục vụ ơi, chúng tôi ăn xong rồi, tổng cộng bao nhiêu tiền?" },
+    { "sp": "服务员", "zh": "一共一百二十八块。", "vi": "Tổng cộng 128 tệ." }
+  ],
+  "questions": [
+    { "q": "他们一共几个人？", "vi": "Họ tổng cộng mấy người?", "options": ["一个", "三个", "两个", "四个"], "answer": 2 },
+    { "q": "他们没要什么？", "vi": "Họ không gọi món gì?", "options": ["面条", "鱼", "饺子", "米饭"], "answer": 0 },
+    { "q": "小红喝什么？", "vi": "Tiểu Hồng uống gì?", "options": ["水", "茶", "牛奶"], "answer": 1 },
+    { "q": "他们一共花了多少钱？", "vi": "Họ tiêu tổng cộng bao nhiêu tiền?", "options": ["一百八十二块", "一百一十八块", "一百二十块", "一百二十八块"], "answer": 3 }
+  ]
+},
+{
+  "id": "r2-04",
+  "level": 2,
+  "type": "passage",
+  "title": "Người bạn thân của tôi",
+  "titleZh": "我的好朋友",
+  "lines": [
+    { "zh": "我的好朋友叫王丽，她是中国人，今年二十二岁。", "vi": "Bạn thân của tôi tên là Vương Lệ, cô ấy là người Trung Quốc, năm nay 22 tuổi." },
+    { "zh": "她个子不太高，大大的眼睛，长长的头发，非常漂亮。", "vi": "Cô ấy không cao lắm, mắt to tròn, tóc dài, rất xinh đẹp." },
+    { "zh": "我们是去年在大学认识的。她教我汉语，我教她越南语。", "vi": "Chúng tôi quen nhau ở trường đại học năm ngoái. Cô ấy dạy tôi tiếng Trung, tôi dạy cô ấy tiếng Việt." },
+    { "zh": "王丽很喜欢唱歌，而且唱得特别好听。", "vi": "Vương Lệ rất thích hát, mà còn hát cực kỳ hay." },
+    { "zh": "她对朋友很热情，大家都喜欢她。", "vi": "Cô ấy rất nhiệt tình với bạn bè, mọi người đều quý cô ấy." },
+    { "zh": "上个星期是她的生日，我送给她一本书，她很高兴。", "vi": "Tuần trước là sinh nhật cô ấy, tôi tặng cô ấy một quyển sách, cô ấy rất vui." },
+    { "zh": "下个月她就要回中国了，我有点儿难过。", "vi": "Tháng sau cô ấy sẽ về Trung Quốc rồi, tôi hơi buồn." }
+  ],
+  "questions": [
+    { "q": "王丽是哪国人？", "vi": "Vương Lệ là người nước nào?", "options": ["越南人", "日本人", "中国人"], "answer": 2 },
+    { "q": "王丽今年多大？", "vi": "Năm nay Vương Lệ bao nhiêu tuổi?", "options": ["二十二岁", "二十岁", "二十五岁", "十二岁"], "answer": 0 },
+    { "q": "“我”教王丽什么？", "vi": "“Tôi” dạy Vương Lệ cái gì?", "options": ["汉语", "唱歌", "越南语", "做饭"], "answer": 2 },
+    { "q": "王丽唱歌唱得怎么样？", "vi": "Vương Lệ hát thế nào?", "options": ["不太好", "特别好听", "一般"], "answer": 1 },
+    { "q": "下个月王丽要做什么？", "vi": "Tháng sau Vương Lệ sẽ làm gì?", "options": ["过生日", "来越南", "去大学", "回中国"], "answer": 3 }
+  ]
+},
+{
+  "id": "r2-05",
+  "level": 2,
+  "type": "dialogue",
+  "title": "Đi mua áo",
+  "titleZh": "买衣服",
+  "lines": [
+    { "sp": "服务员", "zh": "你好，想买点儿什么？", "vi": "Chào chị, chị muốn mua gì ạ?" },
+    { "sp": "玛丽", "zh": "我想买一件衣服。这件红色的怎么样？", "vi": "Tôi muốn mua một cái áo. Cái màu đỏ này thế nào?" },
+    { "sp": "服务员", "zh": "这件很好看，您可以试试。", "vi": "Cái này rất đẹp, chị có thể mặc thử." },
+    { "sp": "玛丽", "zh": "有点儿大，有没有小一点儿的？", "vi": "Hơi rộng, có cái nào nhỏ hơn một chút không?" },
+    { "sp": "服务员", "zh": "有，您看这件，跟那件一样，就是小一点儿。", "vi": "Có, chị xem cái này, giống hệt cái kia, chỉ nhỏ hơn một chút." },
+    { "sp": "玛丽", "zh": "这件正好。多少钱？", "vi": "Cái này vừa khít. Bao nhiêu tiền?" },
+    { "sp": "服务员", "zh": "两百块。", "vi": "Hai trăm tệ." },
+    { "sp": "玛丽", "zh": "太贵了，能便宜一点儿吗？", "vi": "Đắt quá, bớt một chút được không?" },
+    { "sp": "服务员", "zh": "好吧，给您一百八十块。", "vi": "Thôi được, lấy chị 180 tệ." },
+    { "sp": "玛丽", "zh": "好，我买了。", "vi": "Được, tôi mua." }
+  ],
+  "questions": [
+    { "q": "玛丽想买什么？", "vi": "Mary muốn mua gì?", "options": ["衣服", "书", "手机", "杯子"], "answer": 0 },
+    { "q": "第一件衣服怎么样？", "vi": "Cái áo thứ nhất thế nào?", "options": ["有点儿小", "不好看", "有点儿大", "太长了"], "answer": 2 },
+    { "q": "第二件跟第一件有什么不一样？", "vi": "Cái thứ hai khác cái thứ nhất ở điểm nào?", "options": ["颜色不一样", "小一点儿", "便宜很多"], "answer": 1 },
+    { "q": "玛丽最后花了多少钱？", "vi": "Cuối cùng Mary trả bao nhiêu tiền?", "options": ["两百块", "八十块", "一百块", "一百八十块"], "answer": 3 }
+  ]
+},
+{
+  "id": "r2-06",
+  "level": 2,
+  "type": "passage",
+  "title": "Thời tiết Hà Nội và Bắc Kinh",
+  "titleZh": "河内和北京的天气",
+  "lines": [
+    { "zh": "我是越南人，去年来北京学习汉语。", "vi": "Tôi là người Việt Nam, năm ngoái đến Bắc Kinh học tiếng Trung." },
+    { "zh": "河内的冬天不太冷，最冷的时候差不多十度。", "vi": "Mùa đông Hà Nội không lạnh lắm, lúc lạnh nhất khoảng mười độ." },
+    { "zh": "北京的冬天比河内冷多了，有时候是零下十几度。", "vi": "Mùa đông Bắc Kinh lạnh hơn Hà Nội nhiều, có lúc âm mười mấy độ." },
+    { "zh": "北京冬天常常下雪。我第一次看见下雪的时候，特别高兴。", "vi": "Mùa đông Bắc Kinh hay có tuyết. Lần đầu tiên thấy tuyết rơi, tôi vui lắm." },
+    { "zh": "北京的春天风很大。秋天的天气最好，不冷也不热。", "vi": "Mùa xuân Bắc Kinh gió rất to. Thời tiết mùa thu đẹp nhất, không lạnh cũng không nóng." },
+    { "zh": "夏天北京跟河内一样热，不过北京没有河内那么多雨。", "vi": "Mùa hè Bắc Kinh nóng như Hà Nội, có điều Bắc Kinh không mưa nhiều bằng Hà Nội." },
+    { "zh": "现在我越来越喜欢北京的天气了。", "vi": "Bây giờ tôi ngày càng thích thời tiết Bắc Kinh." }
+  ],
+  "questions": [
+    { "q": "“我”现在在哪儿学习？", "vi": "“Tôi” hiện học ở đâu?", "options": ["河内", "北京", "上海"], "answer": 1 },
+    { "q": "河内的冬天最冷的时候差不多多少度？", "vi": "Mùa đông Hà Nội lúc lạnh nhất khoảng bao nhiêu độ?", "options": ["零下十度", "二十度", "十度", "五度"], "answer": 2 },
+    { "q": "北京什么时候天气最好？", "vi": "Bắc Kinh lúc nào thời tiết đẹp nhất?", "options": ["秋天", "春天", "夏天", "冬天"], "answer": 0 },
+    { "q": "夏天的时候，北京跟河内比怎么样？", "vi": "Vào mùa hè, Bắc Kinh so với Hà Nội thế nào?", "options": ["北京更热", "河内不热", "北京雨更多", "一样热"], "answer": 3 },
+    { "q": "“我”第一次看见下雪的时候觉得怎么样？", "vi": "Lần đầu thấy tuyết rơi, “tôi” cảm thấy thế nào?", "options": ["很冷", "特别高兴", "有点儿难过"], "answer": 1 }
+  ]
+},
+{
+  "id": "r2-07",
+  "level": 2,
+  "type": "dialogue",
+  "title": "Đi khám bác sĩ",
+  "titleZh": "去医院看病",
+  "lines": [
+    { "sp": "医生", "zh": "你怎么了？哪儿不舒服？", "vi": "Anh bị làm sao? Khó chịu ở đâu?" },
+    { "sp": "小张", "zh": "医生，我头疼，晚上也睡得不好。", "vi": "Thưa bác sĩ, tôi đau đầu, buổi tối cũng ngủ không ngon." },
+    { "sp": "医生", "zh": "疼了多长时间了？", "vi": "Đau bao lâu rồi?" },
+    { "sp": "小张", "zh": "两天了。我也不想吃东西。", "vi": "Hai ngày rồi. Tôi cũng không muốn ăn gì." },
+    { "sp": "医生", "zh": "我看看……没什么大问题，可能是太累了。最近工作忙吗？", "vi": "Để tôi xem… Không có vấn đề gì lớn, có lẽ là do mệt quá. Dạo này công việc bận không?" },
+    { "sp": "小张", "zh": "特别忙，每天都工作到很晚。", "vi": "Cực kỳ bận, ngày nào cũng làm đến rất muộn." },
+    { "sp": "医生", "zh": "你应该好好休息，多喝水。这是药，一天吃三次。", "vi": "Anh nên nghỉ ngơi cho tốt, uống nhiều nước. Đây là thuốc, một ngày uống ba lần." },
+    { "sp": "小张", "zh": "我明天可以去上班吗？", "vi": "Ngày mai tôi đi làm được không?" },
+    { "sp": "医生", "zh": "你还是在家休息两天吧。", "vi": "Anh nên ở nhà nghỉ hai ngày thì hơn." }
+  ],
+  "questions": [
+    { "q": "小张哪儿不舒服？", "vi": "Tiểu Trương khó chịu ở đâu?", "options": ["眼睛", "头", "手", "脚"], "answer": 1 },
+    { "q": "小张不舒服多长时间了？", "vi": "Tiểu Trương không khỏe bao lâu rồi?", "options": ["一个星期", "一天", "两天"], "answer": 2 },
+    { "q": "医生觉得小张为什么不舒服？", "vi": "Bác sĩ cho rằng tại sao Tiểu Trương không khỏe?", "options": ["太累了", "吃得太多", "天气太冷", "喝水太少"], "answer": 0 },
+    { "q": "药一天吃几次？", "vi": "Thuốc một ngày uống mấy lần?", "options": ["一次", "两次", "四次", "三次"], "answer": 3 },
+    { "q": "医生让小张明天做什么？", "vi": "Bác sĩ bảo Tiểu Trương ngày mai làm gì?", "options": ["去上班", "在家休息", "再来医院"], "answer": 1 }
+  ]
+},
+{
+  "id": "r2-08",
+  "level": 2,
+  "type": "passage",
+  "title": "Tôi học tiếng Trung",
+  "titleZh": "我学汉语",
+  "lines": [
+    { "zh": "我学汉语已经一年多了。", "vi": "Tôi học tiếng Trung đã được hơn một năm." },
+    { "zh": "刚学的时候，我觉得汉语特别难，汉字又多又难写。", "vi": "Lúc mới học, tôi thấy tiếng Trung cực kỳ khó, chữ Hán vừa nhiều vừa khó viết." },
+    { "zh": "我的老师对我们很好。她常常说：“只要每天练习，就一定能学好。”", "vi": "Cô giáo của tôi rất tốt với chúng tôi. Cô thường nói: “Chỉ cần luyện tập mỗi ngày là nhất định sẽ học tốt.”" },
+    { "zh": "所以我每天早上读半个小时课文，晚上写二十个汉字。", "vi": "Vì vậy mỗi sáng tôi đọc bài khóa nửa tiếng, buổi tối viết hai mươi chữ Hán." },
+    { "zh": "现在我能听懂老师说的话，也能用汉语给中国朋友打电话了。", "vi": "Bây giờ tôi đã nghe hiểu lời cô giáo nói, cũng có thể dùng tiếng Trung gọi điện cho bạn Trung Quốc." },
+    { "zh": "虽然我的汉语还不太好，但是我越来越喜欢学汉语了。", "vi": "Tuy tiếng Trung của tôi vẫn chưa giỏi lắm, nhưng tôi ngày càng thích học tiếng Trung." },
+    { "zh": "明年我想去中国学习。", "vi": "Năm sau tôi muốn sang Trung Quốc học." }
+  ],
+  "questions": [
+    { "q": "“我”学汉语多长时间了？", "vi": "“Tôi” học tiếng Trung bao lâu rồi?", "options": ["半年", "两年", "三年多", "一年多"], "answer": 3 },
+    { "q": "刚学的时候，“我”觉得汉语怎么样？", "vi": "Lúc mới học, “tôi” thấy tiếng Trung thế nào?", "options": ["特别难", "不难", "很有意思"], "answer": 0 },
+    { "q": "老师说，怎么做就一定能学好？", "vi": "Cô giáo nói làm thế nào thì nhất định học tốt?", "options": ["多看电影", "每天练习", "去中国", "多睡觉"], "answer": 1 },
+    { "q": "“我”每天晚上做什么？", "vi": "Mỗi buổi tối “tôi” làm gì?", "options": ["读课文", "听音乐", "写二十个汉字", "看电视"], "answer": 2 },
+    { "q": "明年“我”想做什么？", "vi": "Năm sau “tôi” muốn làm gì?", "options": ["回国工作", "去中国学习", "当老师"], "answer": 1 }
+  ]
+}
+]

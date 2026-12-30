@@ -1,0 +1,570 @@
+[
+ {
+  "no": 288,
+  "level": 5,
+  "group": "词类",
+  "category": "代词",
+  "details": "指示代词",
+  "content": "彼此、如此"
+ },
+ {
+  "no": 289,
+  "level": 5,
+  "group": "词类",
+  "category": "量词",
+  "details": "名量词",
+  "content": "册、朵、幅、届、颗、匹、扇"
+ },
+ {
+  "no": 290,
+  "level": 5,
+  "group": "词类",
+  "category": "副词",
+  "details": "程度副词",
+  "content": "过于、可1、稍、稍微、尤其"
+ },
+ {
+  "no": 291,
+  "level": 5,
+  "group": "词类",
+  "category": "副词",
+  "details": "范围、协同副词",
+  "content": "大都"
+ },
+ {
+  "no": 292,
+  "level": 5,
+  "group": "词类",
+  "category": "副词",
+  "details": "时间副词",
+  "content": "不时、将、将要、仍旧、时常、时刻、依旧、一向"
+ },
+ {
+  "no": 293,
+  "level": 5,
+  "group": "词类",
+  "category": "副词",
+  "details": "频率、重复副词",
+  "content": "偶尔、再次"
+ },
+ {
+  "no": 294,
+  "level": 5,
+  "group": "词类",
+  "category": "副词",
+  "details": "方式副词",
+  "content": "偷偷"
+ },
+ {
+  "no": 295,
+  "level": 5,
+  "group": "词类",
+  "category": "副词",
+  "details": "语气副词",
+  "content": "毕竟、不免、差（一）点儿、倒是、干脆、就4、居然、可2、明明、总算"
+ },
+ {
+  "no": 296,
+  "level": 5,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出时间、处所",
+  "content": "随着"
+ },
+ {
+  "no": 297,
+  "level": 5,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出目的、原因",
+  "content": "将"
+ },
+ {
+  "no": 298,
+  "level": 5,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出施事、受事",
+  "content": "由2"
+ },
+ {
+  "no": 299,
+  "level": 5,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出凭借、依据",
+  "content": "凭"
+ },
+ {
+  "no": 300,
+  "level": 5,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出凭借、依据",
+  "content": "依据"
+ },
+ {
+  "no": 301,
+  "level": 5,
+  "group": "词类",
+  "category": "介词",
+  "details": "引出凭借、依据",
+  "content": "依照"
+ },
+ {
+  "no": 302,
+  "level": 5,
+  "group": "词类",
+  "category": "连词",
+  "details": "连接分句或句子",
+  "content": "从而、加上、完了、一旦"
+ },
+ {
+  "no": 303,
+  "level": 5,
+  "group": "词类",
+  "category": "助词",
+  "details": "其他助词",
+  "content": "也好"
+ },
+ {
+  "no": 304,
+  "level": 5,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "A来A去"
+ },
+ {
+  "no": 305,
+  "level": 5,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "A着A着"
+ },
+ {
+  "no": 306,
+  "level": 5,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "没A没B"
+ },
+ {
+  "no": 307,
+  "level": 5,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "说A就A"
+ },
+ {
+  "no": 308,
+  "level": 5,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "四字格",
+  "content": "有A有B"
+ },
+ {
+  "no": 309,
+  "level": 5,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "不得了"
+ },
+ {
+  "no": 310,
+  "level": 5,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "不敢当"
+ },
+ {
+  "no": 311,
+  "level": 5,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "得了"
+ },
+ {
+  "no": 312,
+  "level": 5,
+  "group": "短语",
+  "category": "固定短语",
+  "details": "其他",
+  "content": "用不着"
+ },
+ {
+  "no": 313,
+  "level": 5,
+  "group": "固定格式",
+  "category": "从……来看",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 314,
+  "level": 5,
+  "group": "固定格式",
+  "category": "到……为止",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 315,
+  "level": 5,
+  "group": "固定格式",
+  "category": "够……的",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 316,
+  "level": 5,
+  "group": "固定格式",
+  "category": "拿……来说",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 317,
+  "level": 5,
+  "group": "固定格式",
+  "category": "A的A，B的B",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 318,
+  "level": 5,
+  "group": "固定格式",
+  "category": "在……看来",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 319,
+  "level": 5,
+  "group": "句子成分",
+  "category": "宾语",
+  "details": "宾语的语义类型1：（1）施事宾语；（2）受事宾语",
+  "content": ""
+ },
+ {
+  "no": 320,
+  "level": 5,
+  "group": "句子成分",
+  "category": "状语",
+  "details": "多项状语",
+  "content": ""
+ },
+ {
+  "no": 321,
+  "level": 5,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "趋向补语",
+  "content": "趋向补语4 \n表示时间意义（引申用法） \n（1）表示动作行为的开始：动词+上/起来（2）表示动作行为的持续：动词+下去/下来"
+ },
+ {
+  "no": 322,
+  "level": 5,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "可能补语",
+  "content": "可能补语2：动词+得/不得"
+ },
+ {
+  "no": 323,
+  "level": 5,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "程度补语",
+  "content": "程度补语2： \n（1）形容词/心理动词+得+不得了/慌/厉害；（2）动词/形容词+坏/透+了"
+ },
+ {
+  "no": 324,
+  "level": 5,
+  "group": "句子成分",
+  "category": "补语",
+  "details": "状态补语",
+  "content": "状态补语2：动词/形容词+得+短语 \n（1）动词/形容词+得+动词短语（2）动词/形容词+得+主谓短语（3）动词/形容词+得+固定短语"
+ },
+ {
+  "no": 325,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "“有”字句",
+  "content": "“有”字句3： \n（1）表示存在、具有：主语+有+着+宾语（2）表示附着：主语+动词+有+宾语"
+ },
+ {
+  "no": 326,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "“把”字句",
+  "content": "“把”字句3：表处置 \n（1）主语+把+宾语+状语+动词 \n（2）主语+把+宾语+一+动词 \n（3）主语+把+宾语+动词+了 \n（4）主语+把+宾语1+动词+宾语2"
+ },
+ {
+  "no": 327,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "被动句",
+  "content": "被动句3：意念被动句"
+ },
+ {
+  "no": 328,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "连动句",
+  "content": "连动句3：前后两个动词性词语具有因果、转折、条件关系"
+ },
+ {
+  "no": 329,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "兼语句",
+  "content": "兼语句3 \n表致使：主语+叫/令/使/让+人称代词+动词短语"
+ },
+ {
+  "no": 330,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "特殊句型",
+  "details": "比较句",
+  "content": "比较句5：（1）跟……相比 \n（2）A+形容词+B+数量补语"
+ },
+ {
+  "no": 331,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "选择复句",
+  "content": "或是……，或是……"
+ },
+ {
+  "no": 332,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "转折复句",
+  "content": "尽管……，但是/可是……"
+ },
+ {
+  "no": 333,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "假设复句",
+  "content": "一旦……，就……"
+ },
+ {
+  "no": 334,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "假设复句",
+  "content": "要是……，（就）……，否则……"
+ },
+ {
+  "no": 335,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "条件复句",
+  "content": "除非……，才……"
+ },
+ {
+  "no": 336,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "条件复句",
+  "content": "除非……，否则/不然……"
+ },
+ {
+  "no": 337,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "因果复句",
+  "content": "……，因而……"
+ },
+ {
+  "no": 338,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "让步复句",
+  "content": "即使……，也……"
+ },
+ {
+  "no": 339,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "目的复句",
+  "content": "……，为的是……"
+ },
+ {
+  "no": 340,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "目的复句",
+  "content": "……，以便……"
+ },
+ {
+  "no": 341,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "紧缩复句",
+  "content": "没有……就没有……"
+ },
+ {
+  "no": 342,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "紧缩复句",
+  "content": "再……也……"
+ },
+ {
+  "no": 343,
+  "level": 5,
+  "group": "句子的类型",
+  "category": "复句",
+  "details": "多重复句",
+  "content": "二重复句1：单句+复句；复句+单句"
+ },
+ {
+  "no": 344,
+  "level": 5,
+  "group": "强调的方法",
+  "category": "用“再也不/没”表示强调",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 345,
+  "level": 5,
+  "group": "强调的方法",
+  "category": "用副词“可”表示强调",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 346,
+  "level": 5,
+  "group": "强调的方法",
+  "category": "用“怎么都/也+不/没”表示强调",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 347,
+  "level": 5,
+  "group": "口语格式",
+  "category": "X也不是，Y也不是",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 348,
+  "level": 5,
+  "group": "口语格式",
+  "category": "X也X不得，Y也Y不得",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 349,
+  "level": 5,
+  "group": "口语格式",
+  "category": "X是它，Y也是它",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 350,
+  "level": 5,
+  "group": "口语格式",
+  "category": "X着也是X着",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 351,
+  "level": 5,
+  "group": "口语格式",
+  "category": "X归X，Y归Y",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 352,
+  "level": 5,
+  "group": "口语格式",
+  "category": "不管怎样说",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 353,
+  "level": 5,
+  "group": "口语格式",
+  "category": "看你X的/瞧他X的",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 354,
+  "level": 5,
+  "group": "口语格式",
+  "category": "真有你/他/她的",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 355,
+  "level": 5,
+  "group": "口语格式",
+  "category": "X什么X",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 356,
+  "level": 5,
+  "group": "口语格式",
+  "category": "什么X不X（的）",
+  "details": "",
+  "content": ""
+ },
+ {
+  "no": 357,
+  "level": 5,
+  "group": "句群",
+  "category": "形式分类",
+  "details": "用代词复指",
+  "content": "（1）用人称代词复指（2）用指示代词复指（3）各种代词相间使用"
+ },
+ {
+  "no": 358,
+  "level": 5,
+  "group": "句群",
+  "category": "形式分类",
+  "details": "带省略成分",
+  "content": "（1）省略主语（2）省略宾语"
+ }
+]

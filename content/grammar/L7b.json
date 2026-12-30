@@ -1,0 +1,4988 @@
+[
+  {
+    "no": 500,
+    "level": 7,
+    "title": "（不过/但/可是）话又说回来 — nói đi cũng phải nói lại",
+    "pattern": "Ý A。（不过/但/可是）话又说回来，ý B (mặt ngược lại)",
+    "explain": "**话又说回来** dùng để chuyển sang mặt khác của vấn đề sau khi đã nêu một ý, tương đương «nhưng nói đi cũng phải nói lại». Thường đứng đầu vế/câu sau, hay đi kèm **不过/但/可是** để nhấn mạnh sự chuyển ý.\nĐây là **cách nói khẩu ngữ**, giúp lập luận cân bằng, mềm mỏng, rất hay gặp trong hội thoại, phỏng vấn, bình luận. Trong văn viết trang trọng có thể thay bằng 然而/但另一方面.",
+    "tips": [
+      "Ý sau 话又说回来 phải **đối lập hoặc bổ sung mặt khác** với ý trước; nếu hai ý cùng chiều thì dùng 而且/此外.",
+      "Không lược thành 话说回来 trong câu trang trọng; 话说回来 vẫn dùng được trong khẩu ngữ."
+    ],
+    "examples": [
+      {
+        "zh": "这份工作工资不高，压力也大。不过话又说回来，能学到不少东西。",
+        "vi": "Công việc này lương không cao, áp lực lại lớn. Nhưng nói đi cũng phải nói lại, học được khá nhiều thứ."
+      },
+      {
+        "zh": "城市生活节奏快，让人疲惫。可是话又说回来，这里的机会也确实多。",
+        "vi": "Nhịp sống thành phố nhanh, khiến người ta mệt mỏi. Nhưng nói lại thì cơ hội ở đây cũng thật sự nhiều."
+      },
+      {
+        "zh": "他脾气是急了点儿，但话又说回来，他心地善良，从不害人。",
+        "vi": "Anh ấy tính hơi nóng, nhưng nói đi cũng phải nói lại, anh ấy tốt bụng, chưa từng hại ai."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "这款手机价格偏高。不过___，质量确实无可挑剔。",
+        "vi": "Chiếc điện thoại này giá hơi cao. Nhưng ___, chất lượng thực sự không chê vào đâu được.",
+        "options": [
+          "话又说回来",
+          "换句话说",
+          "总而言之",
+          "由此可见"
+        ],
+        "answer": 0,
+        "explain": "Câu sau nêu mặt tích cực đối lập với «giá cao» → 话又说回来."
+      },
+      {
+        "type": "fill",
+        "q": "网购虽然方便，但退换货麻烦。可是话又___回来，它确实节省了时间。",
+        "answer": [
+          "说"
+        ],
+        "vi": "Mua online tuy tiện nhưng đổi trả phiền phức. Nhưng nói đi cũng phải nói lại, nó thật sự tiết kiệm thời gian.",
+        "explain": "Cấu trúc cố định 话又说回来."
+      },
+      {
+        "type": "order",
+        "words": [
+          "他",
+          "难处",
+          "话又说回来",
+          "也有",
+          "不过"
+        ],
+        "answer": "不过话又说回来他也有难处",
+        "vi": "Nhưng nói đi cũng phải nói lại, anh ấy cũng có cái khó của mình."
+      },
+      {
+        "type": "judge",
+        "q": "这家餐厅环境一般。话又说回来，菜做得非常地道。",
+        "answer": true,
+        "explain": "Đúng: ý trước chê môi trường, ý sau khen món ăn — hai mặt đối lập."
+      }
+    ]
+  },
+  {
+    "no": 501,
+    "level": 7,
+    "title": "X（也）不是，不X也不是 — làm cũng dở, không làm cũng dở",
+    "pattern": "X也不是，不X也不是 / X也不是，Y也不是",
+    "explain": "Diễn tả tình thế **khó xử, tiến thoái lưỡng nan**: làm X cũng không ổn, không làm X cũng không ổn. X thường là động từ đơn âm (说、去、收、买…).\nBiến thể: hai động từ trái nghĩa **X也不是，Y也不是** (站也不是，坐也不是; 哭也不是，笑也不是) miêu tả sự lúng túng, ngượng ngập. Thuộc **khẩu ngữ**, giàu tính miêu tả, hay dùng trong văn kể chuyện.",
+    "tips": [
+      "Phải là **也不是** ở cả hai vế, không dùng 也是.",
+      "Người Việt hay dịch «tiến thoái lưỡng nan» bằng 进退两难 — đó là thành ngữ trang trọng hơn, cùng nghĩa."
+    ],
+    "examples": [
+      {
+        "zh": "朋友请我帮忙作假证明，我答应也不是，不答应也不是。",
+        "vi": "Bạn nhờ tôi làm chứng giả, tôi nhận lời cũng dở mà từ chối cũng dở."
+      },
+      {
+        "zh": "会上领导点名批评他，他站也不是，坐也不是，脸涨得通红。",
+        "vi": "Trong cuộc họp lãnh đạo nêu tên phê bình, anh ta đứng cũng dở ngồi cũng dở, mặt đỏ bừng."
+      },
+      {
+        "zh": "这笔钱收也不是，不收也不是，真让人为难。",
+        "vi": "Khoản tiền này nhận cũng không được, không nhận cũng không xong, thật khó xử."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "他把礼物硬塞到我手里，我收___，不收也不是。",
+        "vi": "Anh ấy dúi quà vào tay tôi, tôi nhận ___, không nhận cũng dở.",
+        "options": [
+          "都不是",
+          "也不是",
+          "不就是",
+          "还不是"
+        ],
+        "answer": 1,
+        "explain": "Cấu trúc X也不是，不X也不是."
+      },
+      {
+        "type": "fill",
+        "q": "面对两家公司的邀请，他去也不是，___去也不是。",
+        "answer": [
+          "不"
+        ],
+        "vi": "Trước lời mời của hai công ty, anh ấy đi cũng dở, không đi cũng dở.",
+        "explain": "Vế sau là dạng phủ định 不X."
+      },
+      {
+        "type": "order",
+        "words": [
+          "笑也不是",
+          "他",
+          "哭也不是",
+          "尴尬得"
+        ],
+        "answer": "他尴尬得哭也不是笑也不是",
+        "vi": "Anh ấy ngượng đến mức khóc cũng dở, cười cũng dở."
+      },
+      {
+        "type": "judge",
+        "q": "这件事我说也是，不说也是，真难办。",
+        "answer": false,
+        "explain": "Sai. Phải dùng 也不是: 这件事我说也不是，不说也不是。"
+      }
+    ]
+  },
+  {
+    "no": 502,
+    "level": 7,
+    "title": "X也好/也罢，Y也好/也罢 — dù X hay Y thì…",
+    "pattern": "X也好/也罢，Y也好/也罢，(chủ ngữ) + 都/总/也 + …",
+    "explain": "Liệt kê hai (hoặc nhiều) khả năng, thường **trái ngược nhau**, để khẳng định kết quả **không thay đổi** trong mọi trường hợp. Vế sau thường có **都/总/也**.\n**也好** trung tính, dùng nhiều trong khẩu ngữ; **也罢** mang sắc thái văn viết, hơi buông xuôi, chấp nhận. Hai vế thường dùng cùng một từ (也好…也好 hoặc 也罢…也罢).",
+    "tips": [
+      "Người Việt dễ quên 都/总 ở vế kết quả, khiến câu thiếu tự nhiên.",
+      "Không trộn 也好 với 也罢 trong cùng một cặp trong văn viết chuẩn."
+    ],
+    "examples": [
+      {
+        "zh": "支持也好，反对也好，大家都可以发表自己的看法。",
+        "vi": "Dù ủng hộ hay phản đối, mọi người đều có thể phát biểu ý kiến của mình."
+      },
+      {
+        "zh": "成功也罢，失败也罢，这段经历都是宝贵的财富。",
+        "vi": "Thành công cũng được, thất bại cũng được, trải nghiệm này đều là tài sản quý giá."
+      },
+      {
+        "zh": "你去也好，不去也好，总得提前告诉我一声。",
+        "vi": "Cậu đi hay không đi thì cũng phải báo trước cho tôi một tiếng."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "喜欢也罢，不喜欢___，这门课都必须修。",
+        "vi": "Thích hay không thích, môn này đều bắt buộc phải học.",
+        "options": [
+          "也是",
+          "还是",
+          "也罢",
+          "而已"
+        ],
+        "answer": 2,
+        "explain": "Hai vế dùng cùng một từ: 也罢…也罢."
+      },
+      {
+        "type": "fill",
+        "q": "白天也好，晚上___，他总是待在实验室里。",
+        "answer": [
+          "也好"
+        ],
+        "vi": "Dù ban ngày hay buổi tối, anh ấy luôn ở trong phòng thí nghiệm.",
+        "explain": "Cặp 也好…也好, vế sau có 总."
+      },
+      {
+        "type": "order",
+        "words": [
+          "都要",
+          "难也好",
+          "容易",
+          "坚持下去",
+          "也好"
+        ],
+        "answer": "容易也好难也好都要坚持下去",
+        "vi": "Dễ hay khó thì cũng phải kiên trì."
+      },
+      {
+        "type": "judge",
+        "q": "刮风也好，下雨也好，他从来没迟到过。",
+        "answer": true,
+        "explain": "Đúng: hai khả năng + kết quả không đổi (从来没迟到过)."
+      }
+    ]
+  },
+  {
+    "no": 503,
+    "level": 7,
+    "title": "X了又Y，Y了又X — làm đi làm lại, lặp đi lặp lại",
+    "pattern": "V1 了又 V2，V2 了又 V1",
+    "explain": "Hai động từ (thường đơn âm, có quan hệ ngược chiều hoặc liên tiếp như 写—改, 穿—脱, 装—拆) luân phiên nhau, miêu tả hành động **lặp đi lặp lại nhiều lần**, thể hiện sự do dự, cẩn thận hoặc bồn chồn.\nĐây là **cấu trúc miêu tả** giàu hình ảnh, dùng nhiều trong văn tự sự, văn học. So sánh: **X了又X** (看了又看) chỉ lặp một hành động.",
+    "tips": [
+      "Phải giữ 了 sau động từ thứ nhất của mỗi vế: 写了又改，改了又写.",
+      "Thường xuất hiện cùng 把 hoặc tân ngữ đưa lên trước: 这封信他写了又改…"
+    ],
+    "examples": [
+      {
+        "zh": "这封信他写了又改，改了又写，直到深夜才满意。",
+        "vi": "Lá thư này anh ấy viết rồi sửa, sửa rồi lại viết, mãi đến khuya mới hài lòng."
+      },
+      {
+        "zh": "她在镜子前把衣服穿了又脱，脱了又穿，始终拿不定主意。",
+        "vi": "Cô ấy trước gương mặc vào rồi cởi ra, cởi ra rồi lại mặc, mãi không quyết được."
+      },
+      {
+        "zh": "这份方案删了又加，加了又删，前后修改了十几次。",
+        "vi": "Phương án này xóa rồi thêm, thêm rồi lại xóa, trước sau sửa hơn chục lần."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "他在门口走了又回，回了___走，显得十分焦虑。",
+        "vi": "Anh ta ở cửa đi rồi quay lại, quay lại rồi ___ đi, trông rất lo lắng.",
+        "options": [
+          "再",
+          "才",
+          "还",
+          "又"
+        ],
+        "answer": 3,
+        "explain": "Cấu trúc X了又Y，Y了又X dùng 又."
+      },
+      {
+        "type": "fill",
+        "q": "这份报告她修改了又检查，检查了___修改。",
+        "answer": [
+          "又"
+        ],
+        "vi": "Bản báo cáo này cô ấy sửa rồi kiểm tra, kiểm tra rồi lại sửa.",
+        "explain": "Vế thứ hai đảo thứ tự hai động từ, vẫn dùng 又."
+      },
+      {
+        "type": "order",
+        "words": [
+          "拆了",
+          "又拆",
+          "他把模型",
+          "又装",
+          "装了"
+        ],
+        "answer": "他把模型装了又拆拆了又装",
+        "vi": "Anh ấy lắp mô hình rồi tháo, tháo rồi lại lắp."
+      },
+      {
+        "type": "judge",
+        "q": "她把那封信读又读了，读了又读。",
+        "answer": false,
+        "explain": "Sai vị trí 了. Câu đúng: 她把那封信读了又读。"
+      }
+    ]
+  },
+  {
+    "no": 504,
+    "level": 7,
+    "title": "X也X不……，Y也Y不…… — muốn X cũng không X được, muốn Y cũng không Y được",
+    "pattern": "V1 也 V1 不 + bổ ngữ，V2 也 V2 不 + bổ ngữ",
+    "explain": "Lặp lại động từ với **也** + **bổ ngữ khả năng dạng phủ định** để nhấn mạnh: dù cố làm cũng **không thể** đạt kết quả. Hai vế song song tạo nhịp điệu mạnh, diễn tả tình trạng bế tắc, bất lực.\nVí dụ điển hình: 吃也吃不下，睡也睡不着 (ăn không vào, ngủ không được). Mang sắc thái **khẩu ngữ, miêu tả cảm xúc**.",
+    "tips": [
+      "Động từ được lặp phải giống nhau: 吃也吃不下 (không nói 吃也不下).",
+      "Bổ ngữ phải phù hợp động từ: 睡不着, 走不了, 拿不动, 进不去."
+    ],
+    "examples": [
+      {
+        "zh": "考试前一晚，他吃也吃不下，睡也睡不着。",
+        "vi": "Đêm trước kỳ thi, anh ấy ăn không vào, ngủ không được."
+      },
+      {
+        "zh": "门被锁住了，我们进也进不去，出也出不来。",
+        "vi": "Cửa bị khóa, chúng tôi vào không được, ra cũng không xong."
+      },
+      {
+        "zh": "这个人真固执，劝也劝不动，骂也骂不醒。",
+        "vi": "Người này thật cố chấp, khuyên cũng không nghe, mắng cũng không tỉnh."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "雨下得太大了，我们走也走不了，留也___。",
+        "vi": "Mưa to quá, chúng tôi đi không được, ở lại cũng ___.",
+        "options": [
+          "留不了",
+          "留得了",
+          "不能留了",
+          "没有留"
+        ],
+        "answer": 0,
+        "explain": "Song song với 走也走不了 → 留也留不了."
+      },
+      {
+        "type": "fill",
+        "q": "东西太多了，拿也拿不动，扔也扔不___。",
+        "answer": [
+          "掉",
+          "了",
+          "得"
+        ],
+        "vi": "Đồ nhiều quá, cầm không nổi, vứt cũng không đành.",
+        "explain": "Bổ ngữ khả năng phủ định: 扔不掉/扔不了/扔不得."
+      },
+      {
+        "type": "order",
+        "words": [
+          "睡也睡不着",
+          "最近",
+          "吃也吃不下",
+          "她"
+        ],
+        "answer": "她最近吃也吃不下睡也睡不着",
+        "vi": "Dạo này cô ấy ăn không vào, ngủ không được."
+      },
+      {
+        "type": "judge",
+        "q": "这道题我想也想不出来，查也查不到。",
+        "answer": true,
+        "explain": "Đúng: hai vế song song, mỗi vế lặp động từ + bổ ngữ khả năng phủ định."
+      }
+    ]
+  },
+  {
+    "no": 505,
+    "level": 7,
+    "title": "别提（有）多X了 — X không tả nổi",
+    "pattern": "(Chủ ngữ) + 别提（有）多 + tính từ/động từ tâm lý + 了",
+    "explain": "Cách nói **cường điệu** trong khẩu ngữ: mức độ cao đến mức «không cần nói nữa», tương đương «khỏi phải nói…», «… không tả nổi». X thường là tính từ hoặc động từ tâm lý (高兴、难过、好吃、热闹…).\nCó thể dùng cho cả nghĩa tích cực lẫn tiêu cực. Bắt buộc có **了** ở cuối. Không dùng trong văn viết trang trọng.",
+    "tips": [
+      "Đừng quên 了 cuối câu.",
+      "Không thêm 很/非常 trước X: ✗别提多很高兴了."
+    ],
+    "examples": [
+      {
+        "zh": "听说被录取了，他心里别提多高兴了。",
+        "vi": "Nghe tin trúng tuyển, trong lòng anh ấy vui không tả nổi."
+      },
+      {
+        "zh": "那天的交通别提有多堵了，十公里走了两个小时。",
+        "vi": "Giao thông hôm đó tắc khỏi phải nói, mười cây số đi mất hai tiếng."
+      },
+      {
+        "zh": "外婆包的饺子别提多好吃了。",
+        "vi": "Sủi cảo bà ngoại gói ngon không tả xiết."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "孩子们第一次看到大海，别提___兴奋了。",
+        "vi": "Lũ trẻ lần đầu thấy biển, phấn khích khỏi phải nói.",
+        "options": [
+          "很",
+          "多",
+          "太",
+          "非常"
+        ],
+        "answer": 1,
+        "explain": "Cấu trúc cố định 别提（有）多X了."
+      },
+      {
+        "type": "fill",
+        "q": "他一个人在国外，生病时别提有多孤单___。",
+        "answer": [
+          "了"
+        ],
+        "vi": "Anh ấy một mình ở nước ngoài, lúc ốm cô đơn không tả nổi.",
+        "explain": "Cuối cấu trúc bắt buộc có 了."
+      },
+      {
+        "type": "order",
+        "words": [
+          "了",
+          "那场婚礼",
+          "热闹",
+          "别提",
+          "多"
+        ],
+        "answer": "那场婚礼别提多热闹了",
+        "vi": "Đám cưới đó náo nhiệt khỏi phải nói."
+      },
+      {
+        "type": "judge",
+        "q": "这里的风景别提多美。",
+        "answer": false,
+        "explain": "Sai, thiếu 了. Câu đúng: 这里的风景别提多美了。"
+      }
+    ]
+  },
+  {
+    "no": 506,
+    "level": 7,
+    "title": "不知X的 — chẳng hiểu sao / không rõ (ai, đâu…)",
+    "pattern": "不知 + 怎么/为什么/谁/哪儿… + 的",
+    "explain": "**不知 + từ nghi vấn + 的** diễn đạt điều người nói **không rõ, không giải thích được**. Dạng thường gặp nhất là **不知怎么的** (= 不知道为什么) làm thành phần chen ở đầu câu: «chẳng hiểu sao…».\nNgoài ra có thể làm định ngữ chỉ chủ thể/nguồn gốc không rõ: 不知谁的雨伞 (cái ô của ai chẳng biết), 不知从哪儿来的消息. Sắc thái **khẩu ngữ, văn kể chuyện**; 不知 là dạng rút gọn mang màu sắc văn viết của 不知道.",
+    "tips": [
+      "Dạng chen đầu câu thường tách bằng dấu phẩy: 不知怎么的，…",
+      "Có biến thể 不知怎的 (văn viết, văn học)."
+    ],
+    "examples": [
+      {
+        "zh": "不知怎么的，他今天一句话也不说。",
+        "vi": "Chẳng hiểu sao hôm nay anh ấy không nói một lời."
+      },
+      {
+        "zh": "不知怎么的，我一看到这张照片就想起了小时候。",
+        "vi": "Không hiểu sao cứ nhìn bức ảnh này là tôi lại nhớ đến thời thơ ấu."
+      },
+      {
+        "zh": "走廊里放着一把不知谁的雨伞。",
+        "vi": "Ngoài hành lang có một cái ô chẳng biết của ai."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "___，这几天我总是睡不好觉。",
+        "vi": "___, mấy hôm nay tôi cứ ngủ không ngon.",
+        "options": [
+          "不知道的",
+          "怎么不知",
+          "不知怎么的",
+          "不怎么知"
+        ],
+        "answer": 2,
+        "explain": "Dạng cố định 不知怎么的 = chẳng hiểu sao."
+      },
+      {
+        "type": "fill",
+        "q": "不知怎么___，电脑突然自己关机了。",
+        "answer": [
+          "的"
+        ],
+        "vi": "Chẳng hiểu sao máy tính đột nhiên tự tắt.",
+        "explain": "Cấu trúc 不知怎么的."
+      },
+      {
+        "type": "order",
+        "words": [
+          "突然",
+          "怎么的",
+          "她",
+          "不知",
+          "哭了起来"
+        ],
+        "answer": "不知怎么的她突然哭了起来",
+        "vi": "Chẳng hiểu sao cô ấy đột nhiên bật khóc."
+      },
+      {
+        "type": "judge",
+        "q": "不知怎么的，会议临时取消了。",
+        "answer": true,
+        "explain": "Đúng: 不知怎么的 làm thành phần chen đầu câu."
+      }
+    ]
+  },
+  {
+    "no": 507,
+    "level": 7,
+    "title": "话（说）是这么说，不过/可/可是…… — nói thì nói vậy, nhưng…",
+    "pattern": "话（说）是这么说，不过/可/可是 + thực tế khác",
+    "explain": "Dùng để **thừa nhận về lý thuyết** lời nói trước (của mình hoặc người khác) là đúng, nhưng **thực tế lại không đơn giản** như vậy. Tương đương «nói thì dễ, nhưng…», «nói thì nói vậy, nhưng…».\nVế sau bắt buộc có từ chuyển ý **不过/可/可是/但是**. Là **khẩu ngữ**, hay dùng để phản bác nhẹ nhàng, giữ hòa khí.",
+    "tips": [
+      "Khác với 话又说回来 (chuyển sang mặt khác của vấn đề), 话是这么说 nhấn mạnh **khoảng cách giữa lời nói và thực tế**.",
+      "Không dùng 所以/因此 sau 话是这么说."
+    ],
+    "examples": [
+      {
+        "zh": "话是这么说，可真要做起来没那么容易。",
+        "vi": "Nói thì nói vậy, nhưng làm thật thì không dễ như thế."
+      },
+      {
+        "zh": "“身体是革命的本钱。”“话说是这么说，可是工作忙起来谁顾得上？”",
+        "vi": "«Sức khỏe là vốn quý.» «Nói thì vậy, nhưng công việc bận lên thì ai lo được?»"
+      },
+      {
+        "zh": "话是这么说，不过我们还是得尊重他本人的意见。",
+        "vi": "Nói thì nói vậy, nhưng chúng ta vẫn phải tôn trọng ý kiến của chính anh ấy."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "A：失败是成功之母。B：话是这么说，___连续失败三次，谁都会灰心。",
+        "vi": "A: Thất bại là mẹ thành công. B: Nói thì vậy, ___ thất bại liền ba lần thì ai cũng nản.",
+        "options": [
+          "所以",
+          "因此",
+          "而且",
+          "可是"
+        ],
+        "answer": 3,
+        "explain": "Cần từ chuyển ý: 可是."
+      },
+      {
+        "type": "fill",
+        "q": "话说是这么___，可实际情况复杂得多。",
+        "answer": [
+          "说"
+        ],
+        "vi": "Nói thì nói vậy, nhưng tình hình thực tế phức tạp hơn nhiều.",
+        "explain": "话说是这么说 — cấu trúc cố định."
+      },
+      {
+        "type": "order",
+        "words": [
+          "这么说",
+          "没人",
+          "话是",
+          "做得到",
+          "可"
+        ],
+        "answer": "话是这么说可没人做得到",
+        "vi": "Nói thì nói vậy, nhưng chẳng ai làm được."
+      },
+      {
+        "type": "judge",
+        "q": "话是这么说，所以我们更应该努力。",
+        "answer": false,
+        "explain": "Sai: vế sau phải chuyển ý. Sửa: 话是这么说，可真正做到并不容易。"
+      }
+    ]
+  },
+  {
+    "no": 508,
+    "level": 7,
+    "title": "看/瞧你那（X）样 — nhìn cái bộ dạng của cậu kìa",
+    "pattern": "看/瞧 + 你/他 + 那 + (tính từ/động từ) + 样（儿）",
+    "explain": "Cách nói **khẩu ngữ** để bình phẩm dáng vẻ, thái độ của ai đó, thường mang ý **chê trách, trêu chọc** hoặc **thân mật nhắc nhở**. X miêu tả trạng thái: 得意、紧张、小气、可怜…; cũng có thể lược X: 看你那样.\n**瞧** mang sắc thái khẩu ngữ phương Bắc rõ hơn 看. Chỉ dùng với người thân quen; với người lạ dễ bị coi là thiếu lịch sự.",
+    "tips": [
+      "Đây không phải mời «nhìn» thật, mà là lời bình phẩm — chú ý ngữ cảnh và quan hệ.",
+      "Thường theo sau là một câu giải thích/chế giễu: 瞧你那得意样，不就是…嘛!"
+    ],
+    "examples": [
+      {
+        "zh": "瞧你那得意样，不就是考了个第一嘛！",
+        "vi": "Nhìn cái mặt đắc ý của cậu kìa, chẳng qua là đứng nhất thôi mà!"
+      },
+      {
+        "zh": "看你那样，又熬夜了吧？",
+        "vi": "Nhìn bộ dạng cậu kìa, lại thức khuya rồi phải không?"
+      },
+      {
+        "zh": "看你那紧张样，面试官又不会吃了你。",
+        "vi": "Nhìn cậu căng thẳng chưa kìa, người phỏng vấn đâu có ăn thịt cậu."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "___那小气样，请大家喝杯咖啡都舍不得。",
+        "vi": "___ cái bộ keo kiệt kìa, mời mọi người cốc cà phê cũng tiếc.",
+        "options": [
+          "瞧你",
+          "给你",
+          "让你",
+          "对你"
+        ],
+        "answer": 0,
+        "explain": "瞧你那X样 = nhìn cái bộ X của cậu."
+      },
+      {
+        "type": "fill",
+        "q": "看你那___样，不就是丢了一百块钱吗？",
+        "answer": [
+          "伤心",
+          "难过",
+          "可怜"
+        ],
+        "vi": "Nhìn cái bộ buồn rầu của cậu kìa, chẳng qua mất một trăm tệ thôi mà?",
+        "explain": "X là tính từ chỉ trạng thái."
+      },
+      {
+        "type": "order",
+        "words": [
+          "样",
+          "你",
+          "高兴",
+          "瞧",
+          "那"
+        ],
+        "answer": "瞧你那高兴样",
+        "vi": "Nhìn cái bộ vui sướng của cậu kìa."
+      },
+      {
+        "type": "judge",
+        "q": "看你那样，一定又没吃早饭吧？",
+        "answer": true,
+        "explain": "Đúng: lược X, 看你那样 vẫn dùng được."
+      }
+    ]
+  },
+  {
+    "no": 509,
+    "level": 7,
+    "title": "看在X的面子上 — nể mặt X",
+    "pattern": "看在 + người/quan hệ + 的面子上，…",
+    "explain": "Diễn tả việc **nhượng bộ, tha thứ, giúp đỡ vì nể** một người hay mối quan hệ nào đó (面子 = thể diện). Tương đương «nể mặt…», «vì… mà…».\nThường đứng đầu câu, vế sau là hành động nhượng bộ: 原谅、算了、帮忙、给机会. Đây là cách nói phản ánh văn hóa trọng thể diện, dùng nhiều trong khẩu ngữ; văn viết có thể nói 出于对……的尊重.",
+    "tips": [
+      "Phải là **看在**, không phải 看着/为了.",
+      "Có biến thể rút gọn: 看在X的份上 (nể tình…)."
+    ],
+    "examples": [
+      {
+        "zh": "看在老朋友的面子上，这次就原谅他吧。",
+        "vi": "Nể mặt bạn cũ, lần này tha cho anh ta đi."
+      },
+      {
+        "zh": "经理看在多年合作的面子上，给了对方很大的折扣。",
+        "vi": "Nể mặt nhiều năm hợp tác, giám đốc đã giảm giá rất nhiều cho đối tác."
+      },
+      {
+        "zh": "看在我的面子上，你们俩别吵了。",
+        "vi": "Nể mặt tôi, hai người đừng cãi nhau nữa."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "___你父亲的面子上，我再给你一次机会。",
+        "vi": "___ cha cậu, tôi cho cậu thêm một cơ hội.",
+        "options": [
+          "对在",
+          "看在",
+          "放在",
+          "为在"
+        ],
+        "answer": 1,
+        "explain": "Cấu trúc cố định 看在X的面子上."
+      },
+      {
+        "type": "fill",
+        "q": "看在孩子的面___上，两人终于决定不离婚了。",
+        "answer": [
+          "子"
+        ],
+        "vi": "Vì nể con cái, hai người cuối cùng quyết định không ly hôn.",
+        "explain": "面子 = thể diện."
+      },
+      {
+        "type": "order",
+        "words": [
+          "这次",
+          "看在",
+          "算了吧",
+          "我的面子上",
+          "就"
+        ],
+        "answer": "看在我的面子上这次就算了吧",
+        "vi": "Nể mặt tôi, lần này bỏ qua đi."
+      },
+      {
+        "type": "judge",
+        "q": "看着朋友的面子，我答应了他的要求。",
+        "answer": false,
+        "explain": "Sai. Câu đúng: 看在朋友的面子上，我答应了他的要求。"
+      }
+    ]
+  },
+  {
+    "no": 510,
+    "level": 7,
+    "title": "哪有X这么Y的 / 有X这样Y的吗 — làm gì có ai Y như X",
+    "pattern": "哪有 + người + 这么/这样 + V/adj + 的！/ 有 + người + 这样 + V + 的吗？",
+    "explain": "Câu hỏi tu từ biểu thị **bất mãn, trách móc**: hành vi của X là quá đáng, không hợp lẽ thường. Nghĩa: «Làm gì có ai lại… như thế!», «Có ai… như anh không?».\nHai dạng: **哪有X这么Y的** (không cần 吗) và **有X这样Y的吗** (bắt buộc có 吗). Đây là **khẩu ngữ** mang cảm xúc mạnh, thường dùng khi phê phán trực diện.",
+    "tips": [
+      "Không trộn hai dạng: ✗哪有你这样说话的吗？",
+      "的 cuối câu không được lược."
+    ],
+    "examples": [
+      {
+        "zh": "哪有你这么当父母的，孩子生病了都不管！",
+        "vi": "Làm gì có ai làm cha mẹ như anh, con ốm cũng mặc kệ!"
+      },
+      {
+        "zh": "有你这样做生意的吗？收了钱却不发货。",
+        "vi": "Có ai làm ăn như anh không? Nhận tiền rồi mà không giao hàng."
+      },
+      {
+        "zh": "哪有客人这么挑剔的，菜还没上就开始抱怨。",
+        "vi": "Làm gì có khách nào khó tính như vậy, món chưa lên đã bắt đầu phàn nàn."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "___你这样开车的？红灯也敢闯！",
+        "vi": "___ ai lái xe như cậu? Đèn đỏ cũng dám vượt!",
+        "options": [
+          "没有",
+          "还有",
+          "哪有",
+          "只有"
+        ],
+        "answer": 2,
+        "explain": "哪有X这样Y的 — câu hỏi tu từ trách móc."
+      },
+      {
+        "type": "fill",
+        "q": "有你这样跟长辈说话的___？",
+        "answer": [
+          "吗"
+        ],
+        "vi": "Có ai nói chuyện với người lớn như cậu không?",
+        "explain": "Dạng 有X这样Y的吗 bắt buộc có 吗."
+      },
+      {
+        "type": "order",
+        "words": [
+          "说话",
+          "哪有",
+          "的",
+          "你",
+          "这么"
+        ],
+        "answer": "哪有你这么说话的",
+        "vi": "Làm gì có ai nói chuyện như cậu."
+      },
+      {
+        "type": "judge",
+        "q": "哪有你这样对待朋友的吗？",
+        "answer": false,
+        "explain": "Sai do trộn hai dạng. Sửa: 哪有你这样对待朋友的！ hoặc 有你这样对待朋友的吗？"
+      }
+    ]
+  },
+  {
+    "no": 511,
+    "level": 7,
+    "title": "什么X的Y的 — nào là X nào là Y (gạt đi)",
+    "pattern": "什么 + X + 的 + Y + 的，(chủ ngữ) + 都/根本 + …",
+    "explain": "Liệt kê vài thứ với thái độ **gạt bỏ, coi nhẹ, không quan tâm** hoặc than phiền về sự lan man. Tương đương «nào là… nào là…, (tôi) chẳng quan tâm».\nX, Y thường là danh từ, tính từ hoặc động từ cùng loại; vế sau thường có **都/根本/不管**. Sắc thái **khẩu ngữ** đậm. Biến thể gần: 什么X不X的 (什么面子不面子的).",
+    "tips": [
+      "Mỗi mục liệt kê đều kèm 的.",
+      "Đừng nhầm với 什么的 ở cuối câu (= vân vân) — trung tính, không mang ý gạt đi."
+    ],
+    "examples": [
+      {
+        "zh": "什么名利的地位的，他根本不放在心上。",
+        "vi": "Nào danh lợi nào địa vị, anh ấy hoàn toàn không để tâm."
+      },
+      {
+        "zh": "什么面子的里子的，先把问题解决了再说。",
+        "vi": "Thể diện với chẳng thực chất gì, giải quyết vấn đề trước đã."
+      },
+      {
+        "zh": "他一进门就说个不停，什么工作的房子的，没完没了。",
+        "vi": "Anh ta vừa vào cửa đã nói không ngừng, nào công việc nào nhà cửa, không dứt."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "什么好看___难看的，能穿就行。",
+        "vi": "Đẹp hay xấu gì đâu, mặc được là được.",
+        "options": [
+          "地",
+          "得",
+          "了",
+          "的"
+        ],
+        "answer": 3,
+        "explain": "Cấu trúc 什么X的Y的."
+      },
+      {
+        "type": "fill",
+        "q": "什么学历的经验___，老板只看你能不能干活。",
+        "answer": [
+          "的"
+        ],
+        "vi": "Bằng cấp hay kinh nghiệm gì đó, ông chủ chỉ xem bạn có làm được việc không.",
+        "explain": "Mỗi mục liệt kê đều kèm 的."
+      },
+      {
+        "type": "order",
+        "words": [
+          "都",
+          "名牌的",
+          "他",
+          "不在乎",
+          "什么",
+          "便宜的"
+        ],
+        "answer": "什么名牌的便宜的他都不在乎",
+        "vi": "Hàng hiệu hay hàng rẻ gì anh ấy đều chẳng bận tâm."
+      },
+      {
+        "type": "judge",
+        "q": "什么房子的车子的，结婚最重要的是感情。",
+        "answer": true,
+        "explain": "Đúng: liệt kê để gạt đi, nhấn mạnh 感情 mới quan trọng."
+      }
+    ]
+  },
+  {
+    "no": 512,
+    "level": 7,
+    "title": "说到/想到哪儿去了 — cậu nói/nghĩ đi đâu thế",
+    "pattern": "(你) + 说到/想到 + 哪儿（哪里）+ 去了",
+    "explain": "Câu đáp dùng để **phủ nhận nhẹ nhàng** khi đối phương hiểu lầm hoặc nghĩ quá lên, hoặc để **khiêm tốn từ chối lời cảm ơn/xin lỗi**. Nghĩa: «Cậu nói gì thế / nghĩ đi đâu vậy».\n**想到哪儿去了** dùng khi đối phương suy diễn sai; **说到哪儿去了** khi lời nói của họ không đúng/quá khách sáo. Đây là **khẩu ngữ**, thường kèm 看你/你这 ở đầu.",
+    "tips": [
+      "Không phải câu hỏi thật, không trả lời bằng địa điểm.",
+      "Phải có 去了 ở cuối."
+    ],
+    "examples": [
+      {
+        "zh": "“是不是我做错了什么？”“你想到哪儿去了，我只是有点儿累。”",
+        "vi": "«Có phải tôi làm sai gì không?» «Cậu nghĩ đi đâu vậy, tôi chỉ hơi mệt thôi.»"
+      },
+      {
+        "zh": "“你是不是嫌我穷？”“看你说到哪儿去了！”",
+        "vi": "«Có phải em chê anh nghèo không?» «Anh nói gì vậy!»"
+      },
+      {
+        "zh": "你说到哪儿去了，我们帮你是应该的。",
+        "vi": "Cậu nói gì thế, chúng tôi giúp cậu là việc nên làm."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "A：你是不是不欢迎我？B：你想到___去了，快请进！",
+        "vi": "A: Có phải cậu không chào đón tôi? B: Cậu nghĩ đi đâu vậy, mời vào nhanh!",
+        "options": [
+          "哪儿",
+          "那儿",
+          "这儿",
+          "什么"
+        ],
+        "answer": 0,
+        "explain": "Cấu trúc 想到哪儿去了."
+      },
+      {
+        "type": "fill",
+        "q": "你说到哪儿___了，我怎么会怪你呢？",
+        "answer": [
+          "去"
+        ],
+        "vi": "Cậu nói gì vậy, sao tôi lại trách cậu được?",
+        "explain": "说到哪儿去了."
+      },
+      {
+        "type": "order",
+        "words": [
+          "去了",
+          "想到",
+          "你",
+          "哪儿"
+        ],
+        "answer": "你想到哪儿去了",
+        "vi": "Cậu nghĩ đi đâu thế."
+      },
+      {
+        "type": "judge",
+        "q": "A：谢谢你帮了我这么大的忙！B：你说到哪儿去了，咱们是朋友嘛。",
+        "answer": true,
+        "explain": "Đúng: dùng để khiêm tốn từ chối lời cảm ơn."
+      }
+    ]
+  },
+  {
+    "no": 513,
+    "level": 7,
+    "title": "无所谓X不X — chẳng có gì gọi là X hay không X",
+    "pattern": "无所谓 + X不X（的）",
+    "explain": "**无所谓** nghĩa gốc là «không thể gọi là / không có chuyện…»; trong cấu trúc **无所谓X不X** nó biểu thị vấn đề X hay không X **không quan trọng, không đáng bàn**. Ví dụ: 无所谓输不输 (thắng thua chẳng quan trọng).\nX thường là động từ/tính từ. Có thể thêm 的 cuối cụm. Phân biệt với **X不X无所谓** (đặt sau) — nghĩa gần như nhau; đặt 无所谓 lên trước nhấn mạnh thái độ người nói hơn.",
+    "tips": [
+      "Đừng nhầm 无所谓 với 所谓 (cái gọi là).",
+      "X không X phải dùng cùng một từ: 客气不客气, 正式不正式."
+    ],
+    "examples": [
+      {
+        "zh": "我们是老朋友了，无所谓谢不谢的。",
+        "vi": "Chúng ta là bạn cũ rồi, chẳng có gì phải cảm ơn cả."
+      },
+      {
+        "zh": "这只是一次练习，无所谓输不输。",
+        "vi": "Đây chỉ là buổi luyện tập, thắng thua chẳng quan trọng."
+      },
+      {
+        "zh": "对他来说，无所谓喜欢不喜欢，工作就是工作。",
+        "vi": "Với anh ấy, chẳng có chuyện thích hay không thích, công việc là công việc."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "都是一家人，___客气不客气的。",
+        "vi": "Đều là người một nhà, chẳng có gì gọi là khách sáo hay không.",
+        "options": [
+          "所谓",
+          "无所谓",
+          "无论",
+          "何况"
+        ],
+        "answer": 1,
+        "explain": "无所谓X不X."
+      },
+      {
+        "type": "fill",
+        "q": "这只是个小手术，无所谓怕不___。",
+        "answer": [
+          "怕"
+        ],
+        "vi": "Đây chỉ là tiểu phẫu, chẳng có gì phải sợ hay không.",
+        "explain": "X不X dùng cùng một từ."
+      },
+      {
+        "type": "order",
+        "words": [
+          "不正式",
+          "无所谓",
+          "这种场合",
+          "正式"
+        ],
+        "answer": "这种场合无所谓正式不正式",
+        "vi": "Dịp này chẳng cần trang trọng hay không."
+      },
+      {
+        "type": "judge",
+        "q": "我无所谓去不去，你决定吧。",
+        "answer": true,
+        "explain": "Đúng: 无所谓去不去 = đi hay không với tôi không quan trọng."
+      }
+    ]
+  },
+  {
+    "no": 514,
+    "level": 7,
+    "title": "要X有X，要Y有Y / 要X没X，要Y没Y — muốn gì có nấy / chẳng có gì",
+    "pattern": "要 + X + 有/没 + X，要 + Y + 有/没 + Y",
+    "explain": "Cấu trúc song song, lặp danh từ để nhấn mạnh **có đầy đủ mọi điều kiện** (要X有X) hoặc **thiếu thốn đủ đường** (要X没X). Ví dụ: 要钱没钱，要人没人 (tiền không có, người cũng không).\nHai vế phải **cùng dùng 有 hoặc cùng dùng 没**. Thường dùng để khen/chê người, nơi chốn, điều kiện. Sắc thái **khẩu ngữ** nhưng cũng hay gặp trong văn bình luận.",
+    "tips": [
+      "Không trộn 有 và 没 trong cùng một cấu trúc.",
+      "Danh từ ở hai vị trí trong mỗi vế phải giống nhau: 要环境有环境."
+    ],
+    "examples": [
+      {
+        "zh": "这个小区要环境有环境，要交通有交通，房价自然不低。",
+        "vi": "Khu này môi trường có môi trường, giao thông có giao thông, giá nhà dĩ nhiên không thấp."
+      },
+      {
+        "zh": "我们公司刚起步，要钱没钱，要人没人。",
+        "vi": "Công ty chúng tôi mới khởi đầu, tiền không có, người cũng không."
+      },
+      {
+        "zh": "他要能力有能力，要经验有经验，是最合适的人选。",
+        "vi": "Anh ấy năng lực có, kinh nghiệm có, là ứng viên phù hợp nhất."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "这家小饭馆要味道没味道，___，怪不得没人来。",
+        "vi": "Quán nhỏ này hương vị không có, ___, thảo nào chẳng ai đến.",
+        "options": [
+          "要服务有服务",
+          "有服务没服务",
+          "要服务没服务",
+          "服务也没有了"
+        ],
+        "answer": 2,
+        "explain": "Hai vế phải cùng dùng 没."
+      },
+      {
+        "type": "fill",
+        "q": "新图书馆要设备有设备，要资料___资料。",
+        "answer": [
+          "有"
+        ],
+        "vi": "Thư viện mới thiết bị có thiết bị, tài liệu có tài liệu.",
+        "explain": "Song song với vế trước dùng 有."
+      },
+      {
+        "type": "order",
+        "words": [
+          "要人才",
+          "有资金",
+          "这家公司",
+          "有人才",
+          "要资金"
+        ],
+        "answer": "这家公司要资金有资金要人才有人才",
+        "vi": "Công ty này vốn có vốn, nhân tài có nhân tài."
+      },
+      {
+        "type": "judge",
+        "q": "这个村子要水没水，要电有电，生活十分艰苦。",
+        "answer": false,
+        "explain": "Sai: hai vế phải thống nhất. Sửa: 这个村子要水没水，要电没电，生活十分艰苦。"
+      }
+    ]
+  },
+  {
+    "no": 515,
+    "level": 7,
+    "title": "Câu đoạn (句群) có từ nối",
+    "pattern": "Câu 1。+ từ nối (因此/然而/此外/可见/总之…) + Câu 2。",
+    "explain": "**句群** (câu đoạn) là nhóm từ hai câu trở lên, liên kết chặt chẽ về nghĩa, cùng phục vụ một ý trung tâm — đơn vị lớn hơn câu phức, nhỏ hơn đoạn văn.\nLoại **có từ nối** dùng các từ/cụm từ liên kết **giữa các câu** (sau dấu chấm): 因此、所以、然而、但是、此外、另外、可见、总之、与此同时、不仅如此… Từ nối giúp lộ rõ quan hệ logic, đặc biệt quan trọng trong **văn nghị luận, báo chí, học thuật**.",
+    "tips": [
+      "Từ nối đầu câu sau thường được ngắt bằng dấu phẩy: 然而，…",
+      "Chọn từ nối phải khớp logic: tương phản → 然而; kết quả → 因此; bổ sung → 此外."
+    ],
+    "examples": [
+      {
+        "zh": "近年来，城市人口迅速增长。因此，住房问题日益突出。",
+        "vi": "Những năm gần đây, dân số đô thị tăng nhanh. Vì vậy, vấn đề nhà ở ngày càng nổi cộm."
+      },
+      {
+        "zh": "这项技术成本很低。然而，它的安全性至今仍有争议。",
+        "vi": "Công nghệ này chi phí rất thấp. Tuy nhiên, tính an toàn của nó đến nay vẫn còn tranh cãi."
+      },
+      {
+        "zh": "该地区交通便利，气候宜人。此外，当地政府还出台了多项优惠政策。",
+        "vi": "Khu vực này giao thông thuận tiện, khí hậu dễ chịu. Ngoài ra, chính quyền địa phương còn ban hành nhiều chính sách ưu đãi."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "他连续三年获得公司最佳员工奖。___，他还多次代表公司出国参加交流活动。",
+        "vi": "Anh ấy ba năm liền đạt giải nhân viên xuất sắc. ___, anh ấy còn nhiều lần đại diện công ty ra nước ngoài giao lưu.",
+        "options": [
+          "然而",
+          "因此",
+          "否则",
+          "此外"
+        ],
+        "answer": 3,
+        "explain": "Câu sau bổ sung thông tin → 此外."
+      },
+      {
+        "type": "fill",
+        "q": "实验结果与预期完全不同。___，我们不得不重新设计方案。",
+        "answer": [
+          "因此",
+          "所以",
+          "于是"
+        ],
+        "vi": "Kết quả thí nghiệm hoàn toàn khác dự đoán. Vì vậy, chúng tôi buộc phải thiết kế lại phương án.",
+        "explain": "Quan hệ nhân quả giữa hai câu."
+      },
+      {
+        "type": "order",
+        "words": [
+          "并不",
+          "效果",
+          "然而",
+          "理想"
+        ],
+        "answer": "然而效果并不理想",
+        "vi": "Tuy nhiên, hiệu quả không hề lý tưởng."
+      },
+      {
+        "type": "judge",
+        "q": "这家企业产品质量很好。然而，它的销量一直很高。",
+        "answer": false,
+        "explain": "Sai logic: hai câu không đối lập. Sửa: 这家企业产品质量很好。因此，它的销量一直很高。"
+      }
+    ]
+  },
+  {
+    "no": 516,
+    "level": 7,
+    "title": "Câu đoạn (句群) không có từ nối",
+    "pattern": "Câu 1。Câu 2。Câu 3。(liên kết bằng ý nghĩa, trật tự, lặp từ, đại từ)",
+    "explain": "Tiếng Trung rất coi trọng **意合** (liên kết bằng ý): nhiều câu đoạn không dùng từ nối mà dựa vào **trình tự thời gian/không gian**, **lặp từ khóa**, **đại từ thay thế** (这、他、其…), hoặc **cấu trúc song song** để gắn kết.\nKiểu này phổ biến trong **văn miêu tả, tự sự, văn học**, tạo nhịp văn gọn, tự nhiên. Người đọc phải tự suy ra quan hệ (nối tiếp, nhân quả, tương phản…).",
+    "tips": [
+      "Người Việt viết văn Trung hay lạm dụng 然后/所以 ở mọi câu; văn hay thường lược bớt từ nối.",
+      "Khi đọc, hãy tìm từ được lặp lại hoặc đại từ để nhận ra mạch liên kết."
+    ],
+    "examples": [
+      {
+        "zh": "天渐渐黑了。街上的行人越来越少。远处传来几声狗叫。",
+        "vi": "Trời dần tối. Người đi đường ngày càng thưa. Xa xa vọng lại vài tiếng chó sủa."
+      },
+      {
+        "zh": "他推开窗户。一阵凉风吹了进来。",
+        "vi": "Anh ấy đẩy cửa sổ ra. Một luồng gió mát thổi vào."
+      },
+      {
+        "zh": "春天来了。山上的花开了，河里的冰化了，农民们开始下地干活。",
+        "vi": "Mùa xuân đến. Hoa trên núi nở, băng trên sông tan, nông dân bắt đầu ra đồng."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "“他打开信。信里只有一句话。他看完后久久没有说话。”这个句群中句子之间是什么关系？",
+        "vi": "«Anh ấy mở thư. Trong thư chỉ có một câu. Đọc xong anh ấy lặng im rất lâu.» Các câu có quan hệ gì?",
+        "options": [
+          "承接关系",
+          "转折关系",
+          "假设关系",
+          "让步关系"
+        ],
+        "answer": 0,
+        "explain": "Các hành động nối tiếp theo thời gian → quan hệ tiếp nối (承接)."
+      },
+      {
+        "type": "fill",
+        "q": "他推开门，屋里一个人也没有。桌上放着一封信，___上写着他的名字。",
+        "answer": [
+          "信",
+          "信封"
+        ],
+        "vi": "Anh đẩy cửa, trong phòng không có ai. Trên bàn có một lá thư, trên ___ ghi tên anh.",
+        "explain": "Liên kết bằng cách lặp lại từ khóa 信."
+      },
+      {
+        "type": "order",
+        "words": [
+          "几声",
+          "远处",
+          "狗叫",
+          "传来"
+        ],
+        "answer": "远处传来几声狗叫",
+        "vi": "Xa xa vọng lại vài tiếng chó sủa."
+      },
+      {
+        "type": "judge",
+        "q": "句群中的句子之间如果没有关联词语，就不能表达逻辑关系。",
+        "answer": false,
+        "explain": "Sai: tiếng Trung có thể liên kết bằng ý (意合), trật tự câu, lặp từ, đại từ mà không cần từ nối."
+      }
+    ]
+  },
+  {
+    "no": 517,
+    "level": 7,
+    "title": "Câu đoạn quan hệ liên hợp (联合关系句群)",
+    "pattern": "并列 / 承接 / 递进 / 选择 / 解说 / 总括",
+    "explain": "Các câu trong câu đoạn có **vị trí ngang nhau**, gồm 6 loại:\n**并列** (song song): 同时、另外、也… **承接** (nối tiếp): 接着、随后、于是… **递进** (tăng tiến): 不仅如此、更重要的是、甚至… **选择**: 或者、要么… **解说** (giải thích): 也就是说、意思是、换句话说… **总括** (tổng kết): 总之、总而言之、综上所述…\nNhận diện loại quan hệ giúp đọc hiểu nhanh văn học thuật và viết đoạn văn mạch lạc.",
+    "tips": [
+      "递进 thường dùng 不仅如此/更重要的是 đầu câu sau.",
+      "总括 có thể đứng đầu (tổng — phân) hoặc cuối (phân — tổng)."
+    ],
+    "examples": [
+      {
+        "zh": "这种新材料重量轻。不仅如此，它的强度还是钢的五倍。",
+        "vi": "Loại vật liệu mới này nhẹ. Không chỉ vậy, độ bền của nó còn gấp năm lần thép. (递进)"
+      },
+      {
+        "zh": "有人喜欢读书，有人喜欢运动，有人喜欢旅行。总之，每个人都有自己的爱好。",
+        "vi": "Có người thích đọc sách, có người thích thể thao, có người thích du lịch. Tóm lại, ai cũng có sở thích riêng. (总括)"
+      },
+      {
+        "zh": "中国有句老话：“不到长城非好汉。”意思是不登上长城，就算不上真正的英雄。",
+        "vi": "Trung Quốc có câu: «Chưa đến Trường Thành chưa phải hảo hán.» Nghĩa là chưa lên Trường Thành thì chưa thể coi là anh hùng thực sự. (解说)"
+      },
+      {
+        "zh": "我们可以继续等下去。或者，干脆换一家公司合作。",
+        "vi": "Chúng ta có thể tiếp tục chờ. Hoặc là dứt khoát đổi sang hợp tác với công ty khác. (选择)"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "“有人主张提高税收，有人主张削减开支。总之，大家都希望尽快解决财政问题。”这是什么句群？",
+        "vi": "Câu đoạn này thuộc loại nào?",
+        "options": [
+          "并列句群",
+          "总括句群",
+          "选择句群",
+          "解说句群"
+        ],
+        "answer": 1,
+        "explain": "总之 tổng kết các ý trước → 总括句群."
+      },
+      {
+        "type": "fill",
+        "q": "他先查阅了大量资料。___，他又走访了几十位专家。",
+        "answer": [
+          "接着",
+          "然后",
+          "随后"
+        ],
+        "vi": "Anh ấy trước tiên tra cứu nhiều tài liệu. ___, anh lại đến gặp mấy chục chuyên gia.",
+        "explain": "Quan hệ nối tiếp (承接)."
+      },
+      {
+        "type": "order",
+        "words": [
+          "十分环保",
+          "它",
+          "不仅如此",
+          "还"
+        ],
+        "answer": "不仅如此它还十分环保",
+        "vi": "Không chỉ vậy, nó còn rất thân thiện với môi trường."
+      },
+      {
+        "type": "judge",
+        "q": "“这个方案成本低。不仅如此，效果也很好。”是递进句群。",
+        "answer": true,
+        "explain": "Đúng: 不仅如此 đánh dấu quan hệ tăng tiến."
+      }
+    ]
+  },
+  {
+    "no": 518,
+    "level": 7,
+    "title": "Câu đoạn quan hệ chính phụ (偏正关系句群)",
+    "pattern": "条件 / 因果 / 目的 / 转折 / 假设 / 让步",
+    "explain": "Các câu có quan hệ **chính — phụ**, một câu là trọng tâm, câu kia bổ trợ. Gồm 6 loại:\n**条件**: 只有这样、无论如何… **因果**: 因此、所以、由此可见… **目的**: 为此、为的是、以便… **转折**: 然而、可是、不过… **假设**: 否则、不然、要是这样… **让步**: 即便如此、尽管如此…\nỞ cấp cao, các từ nối như **否则、即便如此、为此、由此可见** đứng đầu câu sau, mang sắc thái văn viết rõ rệt.",
+    "tips": [
+      "即便如此/尽管如此 (nhượng bộ) khác 因此 (kết quả): đừng nhầm.",
+      "否则 = nếu không thì — câu trước thường là yêu cầu, câu sau là hậu quả."
+    ],
+    "examples": [
+      {
+        "zh": "连续几个月没有下雨。因此，今年的粮食大幅减产。",
+        "vi": "Mấy tháng liền không mưa. Do đó, sản lượng lương thực năm nay giảm mạnh. (因果)"
+      },
+      {
+        "zh": "大家都以为他会放弃。可是，他第二天又准时出现在训练场上。",
+        "vi": "Ai cũng tưởng anh ấy sẽ bỏ cuộc. Thế nhưng hôm sau anh lại có mặt đúng giờ ở sân tập. (转折)"
+      },
+      {
+        "zh": "我们必须马上采取措施。否则，损失将无法挽回。",
+        "vi": "Chúng ta phải lập tức hành động. Nếu không, tổn thất sẽ không thể cứu vãn. (假设)"
+      },
+      {
+        "zh": "这个计划确实存在风险。即便如此，我们也值得一试。",
+        "vi": "Kế hoạch này quả thực có rủi ro. Dù vậy, chúng ta vẫn đáng thử. (让步)"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "我们必须加强环境保护。___，子孙后代将无家可归。",
+        "vi": "Chúng ta phải tăng cường bảo vệ môi trường. ___, con cháu đời sau sẽ không còn nơi sống.",
+        "options": [
+          "因此",
+          "总之",
+          "否则",
+          "此外"
+        ],
+        "answer": 2,
+        "explain": "Quan hệ giả thiết: 否则 = nếu không."
+      },
+      {
+        "type": "fill",
+        "q": "公司决定加大研发投入，___是在激烈的竞争中占据优势。",
+        "answer": [
+          "为的",
+          "目的"
+        ],
+        "vi": "Công ty quyết định tăng đầu tư nghiên cứu, mục đích là chiếm ưu thế trong cạnh tranh khốc liệt.",
+        "explain": "Quan hệ mục đích: 为的是/目的是."
+      },
+      {
+        "type": "order",
+        "words": [
+          "我们",
+          "不会",
+          "即便如此",
+          "也",
+          "放弃"
+        ],
+        "answer": "即便如此我们也不会放弃",
+        "vi": "Dù vậy, chúng tôi cũng sẽ không bỏ cuộc."
+      },
+      {
+        "type": "judge",
+        "q": "天气预报说明天有暴雨。即便如此，比赛只好取消了。",
+        "answer": false,
+        "explain": "Sai logic: đây là quan hệ nhân quả. Sửa: 天气预报说明天有暴雨。因此，比赛只好取消了。"
+      }
+    ]
+  },
+  {
+    "no": 519,
+    "level": 7,
+    "title": "Phó từ mức độ 极为 — cực kỳ, hết sức",
+    "pattern": "极为 + tính từ/động từ (song âm tiết)",
+    "explain": "**极为** = 非常/极其, biểu thị mức độ rất cao, mang sắc thái **văn viết, trang trọng** (báo chí, văn bản chính thức, học thuật).\nThường bổ nghĩa cho **từ song âm tiết**: 极为重要、极为复杂、极为罕见、极为重视. Không dùng với từ đơn âm và không kết hợp với 了 chỉ mức độ như 极了.",
+    "tips": [
+      "✗极为冷 → ✓极为寒冷.",
+      "Khẩu ngữ thường dùng 特别/非常; 极为 dùng trong văn viết."
+    ],
+    "examples": [
+      {
+        "zh": "这一发现对医学研究极为重要。",
+        "vi": "Phát hiện này cực kỳ quan trọng đối với nghiên cứu y học."
+      },
+      {
+        "zh": "当地的水资源极为匮乏。",
+        "vi": "Tài nguyên nước ở địa phương vô cùng khan hiếm."
+      },
+      {
+        "zh": "双方在谈判中表现得极为谨慎。",
+        "vi": "Hai bên tỏ ra hết sức thận trọng trong đàm phán."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "此次地震造成的损失___严重。",
+        "vi": "Thiệt hại do trận động đất lần này gây ra ___ nghiêm trọng.",
+        "options": [
+          "极了",
+          "多么",
+          "好不",
+          "极为"
+        ],
+        "answer": 3,
+        "explain": "极为 + tính từ song âm; 极了 phải đứng sau tính từ."
+      },
+      {
+        "type": "fill",
+        "q": "该地区生态环境___脆弱，必须严格保护。",
+        "answer": [
+          "极为",
+          "极其",
+          "十分",
+          "非常"
+        ],
+        "vi": "Môi trường sinh thái khu vực này cực kỳ mong manh, phải bảo vệ nghiêm ngặt.",
+        "explain": "Phó từ mức độ cao đứng trước tính từ song âm."
+      },
+      {
+        "type": "order",
+        "words": [
+          "复杂",
+          "这项",
+          "极为",
+          "操作",
+          "技术"
+        ],
+        "answer": "这项技术操作极为复杂",
+        "vi": "Thao tác của công nghệ này cực kỳ phức tạp."
+      },
+      {
+        "type": "judge",
+        "q": "这里的冬天极为冷。",
+        "answer": false,
+        "explain": "Sai: 极为 thường đi với từ song âm. Sửa: 这里的冬天极为寒冷。"
+      }
+    ]
+  },
+  {
+    "no": 520,
+    "level": 7,
+    "title": "Phó từ mức độ 尽 — hết mức, tận cùng",
+    "pattern": "尽 + 方位词 (尽头、尽东边…) / 尽 + 早/快/量/可能",
+    "explain": "**尽** (đọc như trong 尽管) làm phó từ mức độ, nghĩa là **«đến mức cao nhất, tận cùng»**:\n1) **尽 + từ chỉ phương vị**: chỉ vị trí xa nhất — 尽东头 (tận cùng phía đông), 尽后边, 尽里头.\n2) **尽 + 早/快/量/可能**: «hết sức, càng… càng tốt» — 尽早、尽快、尽量、尽可能. Đây là những tổ hợp rất thông dụng trong văn bản hành chính, thông báo.\nChú ý phân biệt với 尽 (đọc như 尽力) nghĩa «hết, toàn bộ»: 尽力、尽是.",
+    "tips": [
+      "尽快/尽早 thường dùng trong yêu cầu lịch sự: 请尽快回复.",
+      "尽量 + động từ: 尽量减少, 尽量不要…"
+    ],
+    "examples": [
+      {
+        "zh": "请大家尽早报名，名额有限。",
+        "vi": "Mời mọi người đăng ký càng sớm càng tốt, số lượng có hạn."
+      },
+      {
+        "zh": "我的座位在教室尽后边，看黑板有点儿吃力。",
+        "vi": "Chỗ ngồi của tôi ở tận cuối lớp, nhìn bảng hơi vất vả."
+      },
+      {
+        "zh": "遇到这种情况，应当尽可能保持冷静。",
+        "vi": "Gặp tình huống này, nên cố gắng hết mức giữ bình tĩnh."
+      },
+      {
+        "zh": "他家住在胡同的尽东头。",
+        "vi": "Nhà anh ấy ở tận cùng đầu phía đông của con ngõ."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "合同签好后，请___寄回给我们。",
+        "vi": "Hợp đồng ký xong, vui lòng ___ gửi lại cho chúng tôi.",
+        "options": [
+          "尽快",
+          "尽是",
+          "尽然",
+          "尽情"
+        ],
+        "answer": 0,
+        "explain": "尽快 = càng nhanh càng tốt."
+      },
+      {
+        "type": "fill",
+        "q": "洗手间在走廊的___头。",
+        "answer": [
+          "尽"
+        ],
+        "vi": "Nhà vệ sinh ở cuối hành lang.",
+        "explain": "尽头 = tận cùng, điểm cuối."
+      },
+      {
+        "type": "order",
+        "words": [
+          "损失",
+          "尽量",
+          "要",
+          "我们",
+          "减少"
+        ],
+        "answer": "我们要尽量减少损失",
+        "vi": "Chúng ta phải cố gắng giảm thiểu tổn thất."
+      },
+      {
+        "type": "judge",
+        "q": "他住在楼道的尽西头。",
+        "answer": true,
+        "explain": "Đúng: 尽 + từ phương vị chỉ vị trí tận cùng."
+      }
+    ]
+  },
+  {
+    "no": 521,
+    "level": 7,
+    "title": "Phó từ mức độ 蛮 — khá, rất (khẩu ngữ)",
+    "pattern": "蛮 + tính từ/động từ tâm lý + 的",
+    "explain": "**蛮** = 挺/很, nghĩa «khá, rất», mang màu sắc **khẩu ngữ, phương ngữ miền Nam** (Thượng Hải, Giang Chiết, Hồ Nam…) nhưng nay đã phổ biến rộng. Thường có **的** ở cuối: 蛮好的、蛮有意思的.\nKhông dùng trong văn bản trang trọng, báo cáo, luận văn — khi đó dùng 颇/较为/相当.",
+    "tips": [
+      "Mức độ của 蛮 xấp xỉ 挺, nhẹ hơn 非常.",
+      "Văn viết trang trọng tránh 蛮."
+    ],
+    "examples": [
+      {
+        "zh": "这家店的咖啡蛮好喝的。",
+        "vi": "Cà phê quán này khá ngon."
+      },
+      {
+        "zh": "他这个人蛮有意思的，就是有点儿慢。",
+        "vi": "Anh ta khá thú vị, chỉ là hơi chậm chạp."
+      },
+      {
+        "zh": "上海的冬天蛮冷的，屋里又没有暖气。",
+        "vi": "Mùa đông Thượng Hải khá lạnh, trong nhà lại không có sưởi."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "（朋友聊天）这部电影___好看的，你也去看看吧。",
+        "vi": "(Bạn bè trò chuyện) Bộ phim này ___ hay, cậu cũng đi xem đi.",
+        "options": [
+          "颇为",
+          "蛮",
+          "极为",
+          "尤为"
+        ],
+        "answer": 1,
+        "explain": "Ngữ cảnh khẩu ngữ, có 的 cuối → 蛮."
+      },
+      {
+        "type": "fill",
+        "q": "她的中文说得___流利的。",
+        "answer": [
+          "蛮",
+          "挺"
+        ],
+        "vi": "Tiếng Trung của cô ấy nói khá trôi chảy.",
+        "explain": "蛮/挺 + tính từ + 的."
+      },
+      {
+        "type": "order",
+        "words": [
+          "蛮",
+          "这个",
+          "的",
+          "主意",
+          "不错"
+        ],
+        "answer": "这个主意蛮不错的",
+        "vi": "Ý tưởng này khá hay."
+      },
+      {
+        "type": "judge",
+        "q": "我蛮喜欢这首歌的。",
+        "answer": true,
+        "explain": "Đúng: 蛮 + động từ tâm lý + 的, khẩu ngữ."
+      }
+    ]
+  },
+  {
+    "no": 522,
+    "level": 7,
+    "title": "Phó từ mức độ 颇 — khá, tương đối (văn viết)",
+    "pattern": "颇 + tính từ/động từ; 颇为 + từ song âm; 颇有/颇具/颇受 + danh từ",
+    "explain": "**颇** nghĩa «khá, rất», sắc thái **văn viết, trang trọng**, mức độ khá cao. Thường gặp trong các tổ hợp cố định: **颇有研究、颇具特色、颇受欢迎、颇为复杂、颇有成效**.\n**颇为** đi với từ song âm tiết. 颇 tương đương 蛮 về mức độ nhưng khác hẳn về văn phong: 颇 dùng trong báo chí, bình luận, văn học thuật.",
+    "tips": [
+      "颇具 + danh từ trừu tượng (特色、规模、影响力); 颇为 + tính từ (复杂、满意).",
+      "✗颇为可行性 → ✓颇具可行性."
+    ],
+    "examples": [
+      {
+        "zh": "这部小说在年轻读者中颇受欢迎。",
+        "vi": "Cuốn tiểu thuyết này khá được độc giả trẻ ưa chuộng."
+      },
+      {
+        "zh": "他对中国古代史颇有研究。",
+        "vi": "Ông ấy có nghiên cứu khá sâu về cổ sử Trung Quốc."
+      },
+      {
+        "zh": "此事颇为复杂，需从长计议。",
+        "vi": "Việc này khá phức tạp, cần tính toán lâu dài."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "这位青年画家的作品___具特色。",
+        "vi": "Tác phẩm của họa sĩ trẻ này khá có nét riêng.",
+        "options": [
+          "很",
+          "太",
+          "颇",
+          "挺"
+        ],
+        "answer": 2,
+        "explain": "颇具 là tổ hợp cố định văn viết."
+      },
+      {
+        "type": "fill",
+        "q": "他的演讲引起了___大的反响。",
+        "answer": [
+          "颇",
+          "很",
+          "极"
+        ],
+        "vi": "Bài diễn thuyết của ông gây được tiếng vang khá lớn.",
+        "explain": "颇 + tính từ đơn âm vẫn dùng được: 颇大、颇多."
+      },
+      {
+        "type": "order",
+        "words": [
+          "研究",
+          "这位",
+          "颇有",
+          "对敦煌艺术",
+          "教授"
+        ],
+        "answer": "这位教授对敦煌艺术颇有研究",
+        "vi": "Vị giáo sư này có nghiên cứu khá sâu về nghệ thuật Đôn Hoàng."
+      },
+      {
+        "type": "judge",
+        "q": "这个方案颇为可行性。",
+        "answer": false,
+        "explain": "Sai: 可行性 là danh từ. Sửa: 这个方案颇具可行性。"
+      }
+    ]
+  },
+  {
+    "no": 523,
+    "level": 7,
+    "title": "Phó từ mức độ 稍稍 — hơi, một chút",
+    "pattern": "稍稍 + V/adj + 一点儿/一下/一些",
+    "explain": "**稍稍** = 稍微, biểu thị mức độ **nhẹ, ít**, thời gian ngắn. Sau động từ/tính từ thường có **一点儿、一下、一些、了些** để hô ứng.\nSắc thái hơi **văn viết, mềm mại** hơn 稍微; dạng đơn âm **稍** càng văn viết hơn (稍等、稍后). Không kết hợp với phó từ mức độ cao như 很/非常.",
+    "tips": [
+      "✗稍稍很冷 → ✓稍稍冷了一点儿.",
+      "Trong câu so sánh: 比…稍稍 + adj + 一些."
+    ],
+    "examples": [
+      {
+        "zh": "请稍稍等一下，经理马上就到。",
+        "vi": "Xin vui lòng đợi một chút, giám đốc sẽ đến ngay."
+      },
+      {
+        "zh": "听了医生的解释，她的心情稍稍平静了一些。",
+        "vi": "Nghe bác sĩ giải thích, tâm trạng cô ấy bình tĩnh lại đôi chút."
+      },
+      {
+        "zh": "把音量稍稍调低一点儿。",
+        "vi": "Vặn âm lượng nhỏ xuống một chút."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "这件衣服___大了一点儿，换小一号吧。",
+        "vi": "Cái áo này ___ rộng một chút, đổi cỡ nhỏ hơn đi.",
+        "options": [
+          "尤为",
+          "极为",
+          "非常",
+          "稍稍"
+        ],
+        "answer": 3,
+        "explain": "Có 一点儿 → mức độ nhẹ → 稍稍."
+      },
+      {
+        "type": "fill",
+        "q": "情况已经___有所好转。",
+        "answer": [
+          "稍稍",
+          "稍微",
+          "略"
+        ],
+        "vi": "Tình hình đã có chút chuyển biến tốt.",
+        "explain": "Mức độ nhẹ."
+      },
+      {
+        "type": "order",
+        "words": [
+          "往左边",
+          "把桌子",
+          "挪一点儿",
+          "稍稍"
+        ],
+        "answer": "把桌子稍稍往左边挪一点儿",
+        "vi": "Dịch cái bàn sang trái một chút."
+      },
+      {
+        "type": "judge",
+        "q": "今天比昨天稍稍很冷。",
+        "answer": false,
+        "explain": "Sai: không dùng 很 sau 稍稍. Sửa: 今天比昨天稍稍冷一点儿。"
+      }
+    ]
+  },
+  {
+    "no": 524,
+    "level": 7,
+    "title": "Phó từ mức độ 尤为 — đặc biệt, càng thêm",
+    "pattern": "(Trong phạm vi/so sánh) + 尤为 + từ song âm",
+    "explain": "**尤为** = 尤其/特别, nhấn mạnh một đối tượng **nổi bật hơn hẳn** so với những cái khác trong cùng phạm vi. Sắc thái **văn viết, trang trọng**.\nThường bổ nghĩa cho **từ song âm tiết**: 尤为重要、尤为突出、尤为明显、尤为关键. Phía trước thường có ngữ cảnh so sánh: 在…中、对于…来说.",
+    "tips": [
+      "✗尤为热 → ✓尤为炎热.",
+      "尤其 có thể đứng trước danh từ/giới từ (尤其是他、尤其在…), còn 尤为 chỉ đứng trước vị ngữ."
+    ],
+    "examples": [
+      {
+        "zh": "这一问题在农村地区尤为突出。",
+        "vi": "Vấn đề này đặc biệt nổi cộm ở khu vực nông thôn."
+      },
+      {
+        "zh": "在所有学科中，他对物理尤为感兴趣。",
+        "vi": "Trong tất cả các môn, anh ấy đặc biệt hứng thú với vật lý."
+      },
+      {
+        "zh": "对于初创企业来说，现金流尤为关键。",
+        "vi": "Với doanh nghiệp khởi nghiệp, dòng tiền đặc biệt then chốt."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "环境污染问题在工业城市___严重。",
+        "vi": "Vấn đề ô nhiễm môi trường ở các thành phố công nghiệp ___ nghiêm trọng.",
+        "options": [
+          "尤为",
+          "蛮",
+          "稍稍",
+          "何况"
+        ],
+        "answer": 0,
+        "explain": "Nhấn mạnh phạm vi nổi bật, văn viết → 尤为."
+      },
+      {
+        "type": "fill",
+        "q": "他各科成绩都很好，数学___出色。",
+        "answer": [
+          "尤为",
+          "尤其",
+          "特别"
+        ],
+        "vi": "Các môn của cậu ấy đều tốt, toán đặc biệt xuất sắc.",
+        "explain": "Nổi bật trong cùng phạm vi."
+      },
+      {
+        "type": "order",
+        "words": [
+          "重要",
+          "在这个阶段",
+          "心理辅导",
+          "尤为"
+        ],
+        "answer": "在这个阶段心理辅导尤为重要",
+        "vi": "Ở giai đoạn này, tư vấn tâm lý đặc biệt quan trọng."
+      },
+      {
+        "type": "judge",
+        "q": "这里的夏天尤为热。",
+        "answer": false,
+        "explain": "Sai: 尤为 đi với từ song âm. Sửa: 这里的夏天尤为炎热。"
+      }
+    ]
+  },
+  {
+    "no": 525,
+    "level": 7,
+    "title": "Phó từ mức độ 越发 — càng thêm, ngày càng",
+    "pattern": "越发 + adj/V; 越……越发……",
+    "explain": "**越发** = 更加, biểu thị mức độ **tăng lên so với trước** hoặc tăng theo điều kiện nào đó. Hai cách dùng:\n1) Độc lập: 越发成熟、越发清新 (so với trước đây).\n2) Hô ứng **越…越发…** (= 越…越…): 夜越深，四周越发安静.\nSắc thái hơi **văn viết**; 愈发/愈加 còn trang trọng hơn. Không nói ✗越发越…",
+    "tips": [
+      "✗她越发越漂亮 → ✓她越发漂亮了 / 她越来越漂亮了.",
+      "Câu với 越发 thường có 了 cuối chỉ sự thay đổi."
+    ],
+    "examples": [
+      {
+        "zh": "雨停之后，山里的空气越发清新了。",
+        "vi": "Mưa tạnh, không khí trong núi càng thêm trong lành."
+      },
+      {
+        "zh": "经过几年的历练，他越发成熟稳重。",
+        "vi": "Qua mấy năm tôi luyện, anh ấy càng thêm chín chắn, điềm tĩnh."
+      },
+      {
+        "zh": "夜越深，四周越发安静。",
+        "vi": "Đêm càng khuya, xung quanh càng yên tĩnh."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "他越解释，大家___不相信。",
+        "vi": "Anh ta càng giải thích, mọi người càng không tin.",
+        "options": [
+          "最为",
+          "越发",
+          "稍稍",
+          "极其"
+        ],
+        "answer": 1,
+        "explain": "Hô ứng 越…越发…"
+      },
+      {
+        "type": "fill",
+        "q": "随着年龄的增长，奶奶___爱回忆过去了。",
+        "answer": [
+          "越发",
+          "越来越",
+          "愈发"
+        ],
+        "vi": "Tuổi càng cao, bà càng thích hồi tưởng chuyện xưa.",
+        "explain": "Mức độ tăng theo thời gian."
+      },
+      {
+        "type": "order",
+        "words": [
+          "严重",
+          "了",
+          "越发",
+          "病情"
+        ],
+        "answer": "病情越发严重了",
+        "vi": "Bệnh tình càng thêm nghiêm trọng."
+      },
+      {
+        "type": "judge",
+        "q": "她越发越漂亮了。",
+        "answer": false,
+        "explain": "Sai. Sửa: 她越发漂亮了。 hoặc 她越来越漂亮了。"
+      }
+    ]
+  },
+  {
+    "no": 526,
+    "level": 7,
+    "title": "Câu phức tăng tiến ……，何况…… — huống chi, huống hồ",
+    "pattern": "(连) A 都/也…，(更)何况 B (呢)？",
+    "explain": "**何况** dẫn ra trường hợp **càng hiển nhiên hơn** dựa trên trường hợp đã nêu: A còn như thế, huống chi B. Thường hô ứng **连…都/也…** ở vế trước và **呢** cuối câu (câu hỏi tu từ).\nCách dùng thứ hai: **何况/况且** bổ sung thêm một lý do: 时间还早，何况路也不远. **更何况** nhấn mạnh hơn. Sắc thái trung tính đến văn viết.",
+    "tips": [
+      "Đừng nhầm 何况 (huống chi) với 何必 (cần gì) và 何尝 (đâu có).",
+      "Vế sau 何况 thường rút gọn, chỉ còn chủ thể: 何况我们呢？"
+    ],
+    "examples": [
+      {
+        "zh": "这道题连老师都觉得难，何况我们这些初学者呢？",
+        "vi": "Bài này đến thầy giáo còn thấy khó, huống chi chúng ta những người mới học?"
+      },
+      {
+        "zh": "你不用着急，时间还早，何况路也不远。",
+        "vi": "Cậu không cần vội, thời gian còn sớm, huống hồ đường cũng không xa."
+      },
+      {
+        "zh": "平时坐地铁都要一个小时，更何况现在是上下班高峰期。",
+        "vi": "Bình thường đi tàu điện ngầm đã mất một tiếng, huống hồ bây giờ là giờ cao điểm."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "专业人员都解决不了，___外行人呢？",
+        "vi": "Người chuyên môn còn không giải quyết được, ___ người ngoài nghề?",
+        "options": [
+          "何必",
+          "进而",
+          "何况",
+          "何尝"
+        ],
+        "answer": 2,
+        "explain": "A còn không được, huống chi B → 何况."
+      },
+      {
+        "type": "fill",
+        "q": "大人都受不了这么热的天气，___况孩子呢？",
+        "answer": [
+          "何"
+        ],
+        "vi": "Người lớn còn không chịu nổi trời nóng thế này, huống chi trẻ con?",
+        "explain": "何况…呢."
+      },
+      {
+        "type": "order",
+        "words": [
+          "都不知道",
+          "何况",
+          "连他",
+          "呢",
+          "我"
+        ],
+        "answer": "连他都不知道何况我呢",
+        "vi": "Đến anh ấy còn không biết, huống chi tôi?"
+      },
+      {
+        "type": "judge",
+        "q": "这本书连中国人都看不懂，何况是外国人呢？",
+        "answer": true,
+        "explain": "Đúng: 连…都…，何况…呢 là dạng chuẩn."
+      }
+    ]
+  },
+  {
+    "no": 527,
+    "level": 7,
+    "title": "Câu phức tăng tiến ……，进而…… — từ đó tiến thêm, tiếp đó",
+    "pattern": "(先) A，进而 B (B là bước phát triển cao hơn của A)",
+    "explain": "**进而** = «trên cơ sở đó tiến thêm một bước», biểu thị hành động/kết quả sau là **bước phát triển tiếp theo, cao hơn** của vế trước. Có thể là chuỗi hành động có chủ ý (先了解，进而制定) hoặc chuỗi hệ quả (降低免疫力，进而引发疾病).\nSắc thái **văn viết, học thuật**, rất hay dùng trong báo cáo, luận văn. Thường đi với 先/首先 ở vế trước.",
+    "tips": [
+      "进而 không dùng cho hai việc ngang hàng không có quan hệ tiến dần.",
+      "Khẩu ngữ có thể thay bằng 然后再/接着."
+    ],
+    "examples": [
+      {
+        "zh": "我们要先了解学生的需求，进而制定有针对性的教学方案。",
+        "vi": "Chúng ta cần trước hết tìm hiểu nhu cầu học sinh, từ đó xây dựng phương án giảng dạy phù hợp."
+      },
+      {
+        "zh": "长期睡眠不足会降低免疫力，进而引发各种疾病。",
+        "vi": "Thiếu ngủ kéo dài làm giảm miễn dịch, từ đó gây ra nhiều bệnh."
+      },
+      {
+        "zh": "该公司先占领国内市场，进而向海外扩张。",
+        "vi": "Công ty này trước chiếm lĩnh thị trường trong nước, rồi tiến tới mở rộng ra nước ngoài."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "环境污染会影响农作物生长，___威胁粮食安全。",
+        "vi": "Ô nhiễm môi trường ảnh hưởng đến sự sinh trưởng cây trồng, ___ đe dọa an ninh lương thực.",
+        "options": [
+          "何况",
+          "况且",
+          "否则",
+          "进而"
+        ],
+        "answer": 3,
+        "explain": "Chuỗi hệ quả tiến dần → 进而."
+      },
+      {
+        "type": "fill",
+        "q": "只有深入调查，才能发现问题，___解决问题。",
+        "answer": [
+          "进而"
+        ],
+        "vi": "Chỉ có điều tra sâu mới phát hiện được vấn đề, từ đó giải quyết vấn đề.",
+        "explain": "Phát hiện → giải quyết: bước tiến tiếp theo."
+      },
+      {
+        "type": "order",
+        "words": [
+          "自信心",
+          "进而",
+          "增强",
+          "提高成绩"
+        ],
+        "answer": "提高成绩进而增强自信心",
+        "vi": "Nâng cao thành tích, từ đó tăng cường sự tự tin."
+      },
+      {
+        "type": "judge",
+        "q": "他先学会了汉字，进而开始研究书法艺术。",
+        "answer": true,
+        "explain": "Đúng: 先…进而… — bước tiếp theo cao hơn."
+      }
+    ]
+  },
+  {
+    "no": 528,
+    "level": 7,
+    "title": "Phó từ phạm vi 凡 — phàm là, hễ là, tất cả",
+    "pattern": "凡 + danh từ/cụm từ (+ 者)，都/均/一律 + …",
+    "explain": "**凡** (= 凡是) đứng đầu câu, khái quát **mọi đối tượng trong một phạm vi** không có ngoại lệ, vế sau thường hô ứng **都/均/皆/一律**. Sắc thái **văn viết, trang trọng**, rất hay gặp trong quy định, thông báo, điều luật: 凡…者，均…\nThành ngữ/tổ hợp: **凡事** (mọi việc), **大凡** (nói chung). 凡是 dùng phổ biến hơn trong khẩu ngữ.",
+    "tips": [
+      "Đừng quên 都/均/一律 ở vế sau.",
+      "凡…者 là cấu trúc văn bản pháp quy điển hình: 凡违反规定者…"
+    ],
+    "examples": [
+      {
+        "zh": "凡年满十八岁的公民，都有选举权。",
+        "vi": "Phàm công dân đủ mười tám tuổi đều có quyền bầu cử."
+      },
+      {
+        "zh": "凡参加本次活动者，均可获得纪念品一份。",
+        "vi": "Tất cả người tham gia hoạt động lần này đều nhận được một phần quà lưu niệm."
+      },
+      {
+        "zh": "凡事都要三思而后行。",
+        "vi": "Mọi việc đều phải suy nghĩ kỹ rồi mới làm."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "___违反规定者，一律取消比赛资格。",
+        "vi": "___ ai vi phạm quy định đều bị hủy tư cách thi đấu.",
+        "options": [
+          "凡",
+          "只",
+          "连",
+          "就"
+        ],
+        "answer": 0,
+        "explain": "凡…者，一律… — văn bản quy định."
+      },
+      {
+        "type": "fill",
+        "q": "凡持有本卡的会员，___可享受九折优惠。",
+        "answer": [
+          "均",
+          "都",
+          "皆"
+        ],
+        "vi": "Phàm hội viên có thẻ này đều được giảm 10%.",
+        "explain": "Vế sau hô ứng 均/都."
+      },
+      {
+        "type": "order",
+        "words": [
+          "安全规定",
+          "都应",
+          "凡",
+          "遵守",
+          "进入实验室的人员"
+        ],
+        "answer": "凡进入实验室的人员都应遵守安全规定",
+        "vi": "Mọi người vào phòng thí nghiệm đều phải tuân thủ quy định an toàn."
+      },
+      {
+        "type": "judge",
+        "q": "凡来过这里的游客，没有不称赞这里风景的。",
+        "answer": true,
+        "explain": "Đúng: 凡… + phủ định kép 没有不 = tất cả đều khen."
+      }
+    ]
+  },
+  {
+    "no": 529,
+    "level": 7,
+    "title": "Phó từ phạm vi 皆 — đều (văn ngôn)",
+    "pattern": "Chủ ngữ + 皆 + V/adj; thành ngữ: 人人皆知、比比皆是、皆大欢喜",
+    "explain": "**皆** = 都, gốc **văn ngôn**, dùng trong văn viết trang trọng, tiêu đề, khẩu hiệu và nhiều **thành ngữ**: 人人皆知 (ai ai cũng biết), 比比皆是 (đâu đâu cũng có), 皆大欢喜 (mọi người đều vui), 四海皆兄弟.\nGiống 都, 皆 là phó từ nên **đứng sau chủ ngữ, trước vị ngữ**. Trong khẩu ngữ thông thường nên dùng 都.",
+    "tips": [
+      "✗皆学生们… → ✓学生们皆…",
+      "比比皆是 thường dùng với nghĩa tiêu cực hoặc trung tính: hiện tượng phổ biến."
+    ],
+    "examples": [
+      {
+        "zh": "这个道理人人皆知。",
+        "vi": "Đạo lý này ai ai cũng biết."
+      },
+      {
+        "zh": "此类现象在城市中比比皆是。",
+        "vi": "Hiện tượng loại này trong thành phố đâu đâu cũng có."
+      },
+      {
+        "zh": "双方各让一步，结果皆大欢喜。",
+        "vi": "Hai bên mỗi bên nhường một bước, kết quả ai cũng vui."
+      },
+      {
+        "zh": "与会代表皆表示支持该提案。",
+        "vi": "Các đại biểu dự họp đều bày tỏ ủng hộ đề án."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "这件事早已是人人___知了。",
+        "vi": "Chuyện này sớm đã ai ai cũng biết.",
+        "options": [
+          "都会",
+          "皆",
+          "全部",
+          "均衡"
+        ],
+        "answer": 1,
+        "explain": "Thành ngữ 人人皆知."
+      },
+      {
+        "type": "fill",
+        "q": "问题圆满解决了，大家___大欢喜。",
+        "answer": [
+          "皆"
+        ],
+        "vi": "Vấn đề được giải quyết êm đẹp, mọi người đều vui.",
+        "explain": "Thành ngữ 皆大欢喜."
+      },
+      {
+        "type": "order",
+        "words": [
+          "是",
+          "这类错误",
+          "皆",
+          "比比"
+        ],
+        "answer": "这类错误比比皆是",
+        "vi": "Loại lỗi này đâu đâu cũng có."
+      },
+      {
+        "type": "judge",
+        "q": "皆学生们参加了考试。",
+        "answer": false,
+        "explain": "Sai: 皆 là phó từ, phải đứng sau chủ ngữ. Sửa: 学生们皆参加了考试。"
+      }
+    ]
+  },
+  {
+    "no": 530,
+    "level": 7,
+    "title": "Phó từ phạm vi 统统 — tất tần tật, toàn bộ",
+    "pattern": "(把 + O) + 统统 + V (+ bổ ngữ kết quả)",
+    "explain": "**统统** = 全部/通通, nhấn mạnh **toàn bộ, không sót thứ gì**, sắc thái **khẩu ngữ**, giọng mạnh, dứt khoát. Thường dùng với câu 把 hoặc tân ngữ đưa lên trước, động từ hay có bổ ngữ kết quả: 扔掉、忘光、搬走.\nLà phó từ nên **không bổ nghĩa cho danh từ**: không nói ✗统统的人.",
+    "tips": [
+      "Muốn nói «tất cả mọi người» trước danh từ dùng 所有的/全部的.",
+      "Văn viết trang trọng thay bằng 全部/悉数."
+    ],
+    "examples": [
+      {
+        "zh": "把这些过期的文件统统扔掉。",
+        "vi": "Vứt hết tất cả đống tài liệu hết hạn này đi."
+      },
+      {
+        "zh": "他把攒了几年的钱统统捐给了希望小学。",
+        "vi": "Anh ấy đem toàn bộ số tiền dành dụm mấy năm quyên góp cho trường Hy Vọng."
+      },
+      {
+        "zh": "一考完试，课本上的内容他统统忘光了。",
+        "vi": "Vừa thi xong, nội dung sách giáo khoa cậu ta quên sạch sành sanh."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "你说的那些借口，我___不想听。",
+        "vi": "Những lời bào chữa đó của cậu, tôi ___ không muốn nghe.",
+        "options": [
+          "唯独",
+          "频频",
+          "统统",
+          "再度"
+        ],
+        "answer": 2,
+        "explain": "Nhấn mạnh toàn bộ → 统统."
+      },
+      {
+        "type": "fill",
+        "q": "走之前，请把垃圾___带走。",
+        "answer": [
+          "统统",
+          "全部",
+          "都"
+        ],
+        "vi": "Trước khi đi, xin mang toàn bộ rác đi.",
+        "explain": "把 + O + 统统 + V."
+      },
+      {
+        "type": "order",
+        "words": [
+          "这些旧家具",
+          "统统",
+          "搬走",
+          "把"
+        ],
+        "answer": "把这些旧家具统统搬走",
+        "vi": "Chuyển hết đống đồ nội thất cũ này đi."
+      },
+      {
+        "type": "judge",
+        "q": "统统的人都同意了。",
+        "answer": false,
+        "explain": "Sai: 统统 là phó từ, không bổ nghĩa danh từ. Sửa: 所有的人都同意了。"
+      }
+    ]
+  },
+  {
+    "no": 531,
+    "level": 7,
+    "title": "Phó từ phạm vi 唯独 — chỉ riêng, duy chỉ",
+    "pattern": "(Những cái khác) 都…，唯独 + đối tượng + (không)…",
+    "explain": "**唯独** = 只有/单单, nêu ra **một ngoại lệ duy nhất** khác với tất cả những cái còn lại. Thường xuất hiện ở vế sau, vế trước nói về số đông: 大家都到了，唯独他没来.\nSắc thái hơi **văn viết**; khẩu ngữ hay dùng 就/只有. Phân biệt với **偏偏** (nhấn mạnh trái ý muốn) — 唯独 trung tính, chỉ nêu ngoại lệ.",
+    "tips": [
+      "Vế với 唯独 phải **khác biệt** so với vế trước; nếu giống thì sai logic.",
+      "Viết 唯独 hay 惟独 đều được, chuẩn hiện nay là 唯独."
+    ],
+    "examples": [
+      {
+        "zh": "大家都到齐了，唯独他还没来。",
+        "vi": "Mọi người đã đến đủ, chỉ riêng anh ấy chưa đến."
+      },
+      {
+        "zh": "这次考试他各科都考得不错，唯独数学不及格。",
+        "vi": "Kỳ thi này các môn cậu ấy đều khá, duy chỉ toán không đạt."
+      },
+      {
+        "zh": "别的事情我都可以让步，唯独这一点不能妥协。",
+        "vi": "Những việc khác tôi đều có thể nhượng bộ, riêng điểm này không thể thỏa hiệp."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "全家人都喜欢吃辣，___妹妹一点儿辣都不能吃。",
+        "vi": "Cả nhà đều thích ăn cay, ___ em gái một chút cay cũng không ăn được.",
+        "options": [
+          "何况",
+          "进而",
+          "统统",
+          "唯独"
+        ],
+        "answer": 3,
+        "explain": "Nêu ngoại lệ → 唯独."
+      },
+      {
+        "type": "fill",
+        "q": "他什么都不怕，___怕打针。",
+        "answer": [
+          "唯独",
+          "只",
+          "就"
+        ],
+        "vi": "Anh ấy cái gì cũng không sợ, chỉ sợ tiêm.",
+        "explain": "Ngoại lệ duy nhất."
+      },
+      {
+        "type": "order",
+        "words": [
+          "西安",
+          "唯独",
+          "其他城市",
+          "没去过",
+          "都去过"
+        ],
+        "answer": "其他城市都去过唯独没去过西安",
+        "vi": "Các thành phố khác đều đã đi, chỉ riêng Tây An chưa đi."
+      },
+      {
+        "type": "judge",
+        "q": "大家都同意了，唯独他也同意了。",
+        "answer": false,
+        "explain": "Sai logic: 唯独 nêu ngoại lệ. Sửa: 大家都同意了，唯独他不同意。"
+      }
+    ]
+  },
+  {
+    "no": 532,
+    "level": 7,
+    "title": "Phó từ phương thức 不由得 — bất giác, không kìm được",
+    "pattern": "不由得 + V; 不由得 + 人 + 不 + V",
+    "explain": "**不由得** có hai cách dùng:\n1) Phó từ: «**bất giác, không kìm được mà…**», hành động xảy ra tự nhiên ngoài ý muốn: 不由得笑了、不由得流下眼泪.\n2) Động từ: **不由得 + người + 不…** = «không thể không, khiến ai không thể không…»: 不由得你不信 (bạn không thể không tin).\nDùng nhiều trong văn tự sự, miêu tả tâm lý.",
+    "tips": [
+      "Phân biệt: 不得不 = buộc phải (bị ép), 不由得 = bất giác (tự nhiên).",
+      "Sau 不由得 thường có bổ ngữ xu hướng: 笑了起来、紧张起来."
+    ],
+    "examples": [
+      {
+        "zh": "看到这张老照片，她不由得流下了眼泪。",
+        "vi": "Nhìn tấm ảnh cũ này, cô ấy bất giác rơi nước mắt."
+      },
+      {
+        "zh": "听了他的话，我不由得紧张起来。",
+        "vi": "Nghe anh ta nói, tôi bất giác căng thẳng."
+      },
+      {
+        "zh": "他说得有理有据，不由得你不信。",
+        "vi": "Anh ấy nói có lý có cứ, khiến bạn không thể không tin."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "想起去世的祖母，他___红了眼眶。",
+        "vi": "Nhớ đến người bà đã mất, anh ấy ___ đỏ hoe mắt.",
+        "options": [
+          "不由得",
+          "不得不",
+          "不见得",
+          "不免得"
+        ],
+        "answer": 0,
+        "explain": "Phản ứng tự nhiên ngoài ý muốn → 不由得."
+      },
+      {
+        "type": "fill",
+        "q": "证据摆在面前，不由___你不承认。",
+        "answer": [
+          "得"
+        ],
+        "vi": "Bằng chứng bày ra trước mắt, bạn không thể không thừa nhận.",
+        "explain": "不由得 + người + 不 + V."
+      },
+      {
+        "type": "order",
+        "words": [
+          "起来",
+          "不由得",
+          "大家",
+          "笑了"
+        ],
+        "answer": "大家不由得笑了起来",
+        "vi": "Mọi người bất giác bật cười."
+      },
+      {
+        "type": "judge",
+        "q": "看到孩子平安回来，母亲不由得松了一口气。",
+        "answer": true,
+        "explain": "Đúng: 不由得 + V diễn tả phản ứng tự nhiên."
+      }
+    ]
+  },
+  {
+    "no": 533,
+    "level": 7,
+    "title": "Phó từ phương thức 一连 — liền, liên tiếp",
+    "pattern": "一连 + V + số lượng / 一连 + số lượng + V",
+    "explain": "**一连** biểu thị hành động/hiện tượng **lặp lại liên tục không ngắt quãng**. Đặc điểm quan trọng: câu **bắt buộc có từ chỉ số lượng** (三天、五次、好几个月).\nVị trí: 一连下了三天雨 hoặc 一连三天都在下雨. So sánh: **接连/连续** cũng nghĩa «liên tiếp» nhưng không bắt buộc có số lượng.",
+    "tips": [
+      "✗雨一连下了。→ ✓雨一连下了好几天。",
+      "Đừng nhầm với 一直 (suốt, không nhấn mạnh số lần)."
+    ],
+    "examples": [
+      {
+        "zh": "一连下了三天雨，路上到处是积水。",
+        "vi": "Mưa liền ba ngày, đường đâu đâu cũng ngập nước."
+      },
+      {
+        "zh": "他一连打了五个电话，都没人接。",
+        "vi": "Anh ấy gọi liền năm cuộc, đều không ai nghe máy."
+      },
+      {
+        "zh": "这家公司一连三年被评为“最佳雇主”。",
+        "vi": "Công ty này ba năm liền được bình chọn là «nhà tuyển dụng tốt nhất»."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "为了赶项目，他___加了一个星期的班。",
+        "vi": "Để kịp dự án, anh ấy tăng ca ___ một tuần.",
+        "options": [
+          "一边",
+          "一连",
+          "一向",
+          "一旦"
+        ],
+        "answer": 1,
+        "explain": "Hành động liên tục + số lượng → 一连."
+      },
+      {
+        "type": "fill",
+        "q": "她___问了三个问题，老师都耐心地回答了。",
+        "answer": [
+          "一连",
+          "接连",
+          "连续"
+        ],
+        "vi": "Cô ấy hỏi liền ba câu, thầy đều kiên nhẫn trả lời.",
+        "explain": "一连 + V + số lượng."
+      },
+      {
+        "type": "order",
+        "words": [
+          "五场",
+          "他们队",
+          "赢了",
+          "一连",
+          "比赛"
+        ],
+        "answer": "他们队一连赢了五场比赛",
+        "vi": "Đội họ thắng liền năm trận."
+      },
+      {
+        "type": "judge",
+        "q": "雨一连下了。",
+        "answer": false,
+        "explain": "Sai: thiếu số lượng. Sửa: 雨一连下了好几天。"
+      }
+    ]
+  },
+  {
+    "no": 534,
+    "level": 7,
+    "title": "Phó từ phương thức 顺便 — tiện thể, nhân tiện",
+    "pattern": "(Làm việc A) + 顺便 + V (việc B)",
+    "explain": "**顺便** biểu thị **nhân lúc làm việc chính, tiện làm thêm việc khác** mà không tốn thêm công sức. Đứng trước động từ: 顺便买、顺便看望.\nCụm **顺便问一下/顺便说一句** dùng để chuyển sang chủ đề phụ một cách lịch sự (= «nhân tiện…»). Phân biệt với **随便** (tùy tiện) và **方便** (thuận tiện, tính từ).",
+    "tips": [
+      "Khi nhờ ai tiện làm gì: 你顺便帮我…, không nói ✗我顺便你…",
+      "顺手 gần nghĩa nhưng thiên về động tác tay (顺手关门)."
+    ],
+    "examples": [
+      {
+        "zh": "你去超市的时候，顺便帮我买瓶酱油。",
+        "vi": "Lúc cậu đi siêu thị, tiện mua giúp tôi chai xì dầu."
+      },
+      {
+        "zh": "这次出差去上海，我顺便看望了几位老同学。",
+        "vi": "Lần công tác Thượng Hải này, tôi tiện thể thăm mấy bạn học cũ."
+      },
+      {
+        "zh": "顺便问一下，下周的会议改在几点了？",
+        "vi": "Nhân tiện hỏi luôn, cuộc họp tuần sau đổi sang mấy giờ?"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "去邮局寄信时，他___交了电费。",
+        "vi": "Lúc ra bưu điện gửi thư, anh ấy ___ đóng tiền điện.",
+        "options": [
+          "随便",
+          "方便",
+          "顺便",
+          "便于"
+        ],
+        "answer": 2,
+        "explain": "Tiện làm thêm việc phụ → 顺便."
+      },
+      {
+        "type": "fill",
+        "q": "你下楼时顺___把垃圾带下去吧。",
+        "answer": [
+          "便",
+          "手"
+        ],
+        "vi": "Cậu xuống tầng thì tiện mang rác xuống luôn nhé.",
+        "explain": "顺便/顺手."
+      },
+      {
+        "type": "order",
+        "words": [
+          "故宫",
+          "顺便",
+          "我们",
+          "参观了",
+          "在北京开会期间"
+        ],
+        "answer": "我们在北京开会期间顺便参观了故宫",
+        "vi": "Trong thời gian họp ở Bắc Kinh, chúng tôi tiện thể tham quan Cố Cung."
+      },
+      {
+        "type": "judge",
+        "q": "我顺便你去一趟银行。",
+        "answer": false,
+        "explain": "Sai: 顺便 là phó từ, cần động từ. Sửa: 你顺便帮我去一趟银行。"
+      }
+    ]
+  },
+  {
+    "no": 535,
+    "level": 7,
+    "title": "Phó từ phủ định 未 — chưa, không (văn viết)",
+    "pattern": "未 + V/adj; 尚未、从未、未经、未曾、未必",
+    "explain": "**未** = 没(有), phủ định sự việc **chưa xảy ra / chưa hoàn thành** tính đến thời điểm nói. Sắc thái **văn viết, trang trọng**, dùng trong báo chí, văn bản hành chính, học thuật.\nTổ hợp thông dụng: **尚未** (vẫn chưa), **从未** (chưa từng), **未经** (chưa qua — 未经允许), **未曾**, **未必** (chưa chắc), **未来**. Không dùng 未 để phủ định ý định trong tương lai (dùng 不).",
+    "tips": [
+      "✗我明天未去 → ✓我明天不去.",
+      "从未 + V + 过: 从未见过."
+    ],
+    "examples": [
+      {
+        "zh": "该项目至今尚未完成。",
+        "vi": "Dự án này đến nay vẫn chưa hoàn thành."
+      },
+      {
+        "zh": "未经允许，任何人不得进入。",
+        "vi": "Chưa được phép, bất kỳ ai cũng không được vào."
+      },
+      {
+        "zh": "他从未想过自己会成为一名作家。",
+        "vi": "Anh ấy chưa bao giờ nghĩ mình sẽ trở thành nhà văn."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "这种新药___经临床试验，不能上市销售。",
+        "vi": "Loại thuốc mới này ___ qua thử nghiệm lâm sàng, không được bán ra thị trường.",
+        "options": [
+          "不",
+          "别",
+          "勿",
+          "未"
+        ],
+        "answer": 3,
+        "explain": "未经 = chưa qua."
+      },
+      {
+        "type": "fill",
+        "q": "事故原因目前尚___查明。",
+        "answer": [
+          "未"
+        ],
+        "vi": "Nguyên nhân sự cố hiện vẫn chưa được làm rõ.",
+        "explain": "尚未 = vẫn chưa."
+      },
+      {
+        "type": "order",
+        "words": [
+          "开心过",
+          "这么",
+          "从未",
+          "她"
+        ],
+        "answer": "她从未这么开心过",
+        "vi": "Cô ấy chưa bao giờ vui đến thế."
+      },
+      {
+        "type": "judge",
+        "q": "我明天未去上班。",
+        "answer": false,
+        "explain": "Sai: 未 không phủ định ý định tương lai. Sửa: 我明天不去上班。"
+      }
+    ]
+  },
+  {
+    "no": 536,
+    "level": 7,
+    "title": "Phó từ phủ định 勿 — chớ, đừng (cấm chỉ)",
+    "pattern": "(请/切) + 勿 + V",
+    "explain": "**勿** = 不要/别, biểu thị **cấm đoán, khuyên ngăn**, sắc thái **văn viết**, rất hay gặp trên **biển báo, thông báo, hướng dẫn**: 请勿吸烟、请勿触摸、切勿…\n**切勿** nhấn mạnh hơn (tuyệt đối đừng). Câu kinh điển: 己所不欲，勿施于人 (Điều mình không muốn, chớ làm cho người). 勿 chỉ dùng cho câu cầu khiến, không dùng để kể sự việc.",
+    "tips": [
+      "Không dùng 勿 thay cho 没 khi kể chuyện quá khứ.",
+      "请勿 + động từ song âm là dạng biển báo chuẩn: 请勿喧哗、请勿拍照."
+    ],
+    "examples": [
+      {
+        "zh": "请勿在车厢内吸烟。",
+        "vi": "Xin đừng hút thuốc trong toa xe."
+      },
+      {
+        "zh": "贵重物品请随身携带，切勿遗忘。",
+        "vi": "Đồ quý giá xin mang theo người, tuyệt đối đừng bỏ quên."
+      },
+      {
+        "zh": "己所不欲，勿施于人。",
+        "vi": "Điều mình không muốn, chớ làm cho người khác."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "图书馆内请___大声喧哗。",
+        "vi": "Trong thư viện xin ___ làm ồn.",
+        "options": [
+          "勿",
+          "未",
+          "没",
+          "非"
+        ],
+        "answer": 0,
+        "explain": "Biển báo cấm đoán → 请勿."
+      },
+      {
+        "type": "fill",
+        "q": "雨天路滑，切___超速行驶。",
+        "answer": [
+          "勿"
+        ],
+        "vi": "Trời mưa đường trơn, tuyệt đối không chạy quá tốc độ.",
+        "explain": "切勿 = tuyệt đối đừng."
+      },
+      {
+        "type": "order",
+        "words": [
+          "践踏",
+          "请",
+          "草坪",
+          "勿"
+        ],
+        "answer": "请勿践踏草坪",
+        "vi": "Xin đừng giẫm lên cỏ."
+      },
+      {
+        "type": "judge",
+        "q": "我昨天勿去上课。",
+        "answer": false,
+        "explain": "Sai: 勿 chỉ dùng để cấm đoán. Sửa: 我昨天没去上课。"
+      }
+    ]
+  },
+  {
+    "no": 537,
+    "level": 7,
+    "title": "Phó từ tần suất 频频 — liên tục, liên tiếp nhiều lần",
+    "pattern": "频频 + V (song âm hoặc V-O)",
+    "explain": "**频频** biểu thị hành động **lặp lại nhiều lần trong thời gian ngắn**, sắc thái **văn viết**, hay dùng trong tin tức, miêu tả: 频频点头、频频举杯、频频回头、频频发生、频频出现.\nKhác **一连** (cần số lượng cụ thể), 频频 **không đi kèm số lần cụ thể** và không kết hợp với 过.",
+    "tips": [
+      "✗频频去过三次 → nói 三次去过 hoặc 频频往返.",
+      "频频发生 thường dùng cho sự việc tiêu cực (sự cố, tai nạn)."
+    ],
+    "examples": [
+      {
+        "zh": "听了他的发言，在座的专家频频点头。",
+        "vi": "Nghe bài phát biểu của anh ấy, các chuyên gia có mặt liên tục gật đầu."
+      },
+      {
+        "zh": "近来，极端天气在全球频频出现。",
+        "vi": "Gần đây, thời tiết cực đoan liên tục xuất hiện trên toàn cầu."
+      },
+      {
+        "zh": "宴会上，主人频频举杯向客人敬酒。",
+        "vi": "Trong bữa tiệc, chủ nhà liên tục nâng ly mời khách."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "比赛中，他___失误，最后输掉了比赛。",
+        "vi": "Trong trận đấu, anh ấy ___ mắc lỗi, cuối cùng thua trận.",
+        "options": [
+          "频率",
+          "频频",
+          "顿时",
+          "一连"
+        ],
+        "answer": 1,
+        "explain": "Nhiều lần trong thời gian ngắn, không có số lượng → 频频."
+      },
+      {
+        "type": "fill",
+        "q": "她一边走一边___回头，好像有人跟着她。",
+        "answer": [
+          "频频",
+          "不时",
+          "不停地"
+        ],
+        "vi": "Cô ấy vừa đi vừa liên tục ngoái lại, như thể có người theo.",
+        "explain": "频频回头 là tổ hợp thường gặp."
+      },
+      {
+        "type": "order",
+        "words": [
+          "表示赞同",
+          "点头",
+          "频频",
+          "听众们"
+        ],
+        "answer": "听众们频频点头表示赞同",
+        "vi": "Thính giả liên tục gật đầu tỏ ý tán đồng."
+      },
+      {
+        "type": "judge",
+        "q": "他频频去过三次北京。",
+        "answer": false,
+        "explain": "Sai: 频频 không đi với số lần cụ thể và 过. Sửa: 他去过三次北京。 hoặc 他频频往返北京。"
+      }
+    ]
+  },
+  {
+    "no": 538,
+    "level": 7,
+    "title": "Phó từ lặp lại 再度 — lại lần nữa (văn viết)",
+    "pattern": "再度 + V (song âm)",
+    "explain": "**再度** = 再次/又一次, biểu thị **sự việc lặp lại lần nữa** (thường đã xảy ra hoặc mang tính khách quan). Sắc thái **văn viết, báo chí**: 再度上涨、再度夺冠、再度相逢、再度刷新纪录.\nTrong khẩu ngữ, với hành động dự định đơn giản (gọi điện, đến) nên dùng **再**: 我明天再给你打电话.",
+    "tips": [
+      "Phân biệt 再度 (một lần nữa) với 再三 (nhiều lần, hết lần này đến lần khác) và 一再.",
+      "再度 thường đi với động từ song âm."
+    ],
+    "examples": [
+      {
+        "zh": "时隔十年，两位老人再度相逢。",
+        "vi": "Sau mười năm, hai cụ già lại gặp lại nhau."
+      },
+      {
+        "zh": "受寒潮影响，气温再度下降。",
+        "vi": "Chịu ảnh hưởng của đợt rét, nhiệt độ lại giảm lần nữa."
+      },
+      {
+        "zh": "该片再度刷新了国产电影的票房纪录。",
+        "vi": "Bộ phim này một lần nữa phá kỷ lục doanh thu phòng vé của phim nội địa."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "经过一年的努力，这支球队___夺得冠军。",
+        "vi": "Sau một năm nỗ lực, đội bóng này ___ giành chức vô địch.",
+        "options": [
+          "再说",
+          "再也",
+          "再度",
+          "再三"
+        ],
+        "answer": 2,
+        "explain": "Một lần nữa (văn báo chí) → 再度."
+      },
+      {
+        "type": "fill",
+        "q": "油价近日___上涨，引起了消费者的不满。",
+        "answer": [
+          "再度",
+          "再次"
+        ],
+        "vi": "Giá xăng dầu gần đây lại tăng, gây bất bình cho người tiêu dùng.",
+        "explain": "再度/再次 + động từ song âm."
+      },
+      {
+        "type": "order",
+        "words": [
+          "会晤",
+          "举行",
+          "两国领导人",
+          "再度"
+        ],
+        "answer": "两国领导人再度举行会晤",
+        "vi": "Lãnh đạo hai nước lại tiến hành hội đàm."
+      },
+      {
+        "type": "judge",
+        "q": "这家公司的股价再度大幅上涨。",
+        "answer": true,
+        "explain": "Đúng: văn phong báo chí, 再度 + động từ."
+      }
+    ]
+  },
+  {
+    "no": 539,
+    "level": 7,
+    "title": "Cụm cố định 与此同时 — đồng thời, cùng lúc đó",
+    "pattern": "Câu A。与此同时，câu B。",
+    "explain": "**与此同时** (与 = với, 此 = điều này) nghĩa «cùng lúc với việc đó», dùng để nối hai sự việc **xảy ra đồng thời** hoặc **song hành**, thường mang ý bổ sung một mặt khác (đôi khi đối lập). Sắc thái **văn viết, báo chí, học thuật**.\nThường đứng đầu câu/vế sau, ngắt bằng dấu phẩy. Câu sau hay có **也/还**.",
+    "tips": [
+      "Không dùng 与此同时 cho các hành động nối tiếp trước–sau (先…然后…).",
+      "Khẩu ngữ: 同时/这时候."
+    ],
+    "examples": [
+      {
+        "zh": "我国经济保持稳定增长。与此同时，人民生活水平也不断提高。",
+        "vi": "Kinh tế nước ta duy trì tăng trưởng ổn định. Đồng thời, mức sống người dân cũng không ngừng nâng cao."
+      },
+      {
+        "zh": "他白天在公司上班，与此同时还在读在职研究生。",
+        "vi": "Ban ngày anh ấy làm ở công ty, đồng thời còn học cao học tại chức."
+      },
+      {
+        "zh": "互联网给人们带来了便利，与此同时，也带来了信息安全问题。",
+        "vi": "Internet mang lại tiện lợi cho con người, đồng thời cũng mang đến vấn đề an ninh thông tin."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "城市化进程加快，___，交通拥堵问题日益严重。",
+        "vi": "Quá trình đô thị hóa tăng tốc, ___, vấn đề tắc đường ngày càng nghiêm trọng.",
+        "options": [
+          "综上所述",
+          "总而言之",
+          "何况",
+          "与此同时"
+        ],
+        "answer": 3,
+        "explain": "Hai hiện tượng song hành → 与此同时."
+      },
+      {
+        "type": "fill",
+        "q": "科技在迅速发展。与此___，新的伦理问题也随之出现。",
+        "answer": [
+          "同时"
+        ],
+        "vi": "Khoa học công nghệ phát triển nhanh. Đồng thời, các vấn đề đạo đức mới cũng xuất hiện theo.",
+        "explain": "Cụm cố định 与此同时."
+      },
+      {
+        "type": "order",
+        "words": [
+          "在增加",
+          "风险",
+          "与此同时",
+          "也"
+        ],
+        "answer": "与此同时风险也在增加",
+        "vi": "Đồng thời, rủi ro cũng đang tăng lên."
+      },
+      {
+        "type": "judge",
+        "q": "与此同时，我们先吃饭，然后再开会。",
+        "answer": false,
+        "explain": "Sai: 与此同时 chỉ sự đồng thời, mâu thuẫn với 先…然后. Bỏ 与此同时: 我们先吃饭，然后再开会。"
+      }
+    ]
+  },
+  {
+    "no": 540,
+    "level": 7,
+    "title": "Cụm cố định 这样一来 — như vậy thì, làm thế thì",
+    "pattern": "Hành động/biện pháp A。这样一来，kết quả B。",
+    "explain": "**这样一来** nối **biện pháp/sự thay đổi** ở câu trước với **kết quả, hệ quả** ở câu sau: «làm như vậy thì…, như thế là…». Kết quả có thể tích cực hoặc tiêu cực (反而、更…).\nDùng được cả khẩu ngữ lẫn văn viết; thường đứng đầu câu sau, theo sau là 就/便/反而.",
+    "tips": [
+      "Đừng nhầm với 一来…二来… (một là…, hai là…) dùng để liệt kê lý do.",
+      "Câu trước 这样一来 phải nêu một hành động/thay đổi cụ thể."
+    ],
+    "examples": [
+      {
+        "zh": "公司实行了弹性工作制。这样一来，员工就可以避开早高峰了。",
+        "vi": "Công ty áp dụng giờ làm linh hoạt. Như vậy nhân viên có thể tránh giờ cao điểm buổi sáng."
+      },
+      {
+        "zh": "他学习时把手机放进抽屉，这样一来，效率提高了很多。",
+        "vi": "Khi học cậu ấy cất điện thoại vào ngăn kéo, nhờ vậy hiệu quả tăng lên nhiều."
+      },
+      {
+        "zh": "如果取消这条公交线路，这样一来，附近的老人出行就更不方便了。",
+        "vi": "Nếu bỏ tuyến xe buýt này, thì người già gần đó đi lại càng bất tiện."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "学校在每层楼都设了饮水机，___，学生喝水方便多了。",
+        "vi": "Trường đặt máy nước uống ở mỗi tầng, ___, học sinh uống nước tiện hơn nhiều.",
+        "options": [
+          "这样一来",
+          "一来二去",
+          "来来往往",
+          "此外"
+        ],
+        "answer": 0,
+        "explain": "Biện pháp → kết quả: 这样一来."
+      },
+      {
+        "type": "fill",
+        "q": "他每天提前一小时起床。这样一___，再也没迟到过。",
+        "answer": [
+          "来"
+        ],
+        "vi": "Anh ấy mỗi ngày dậy sớm hơn một tiếng. Nhờ vậy, không bao giờ đến muộn nữa.",
+        "explain": "Cụm cố định 这样一来."
+      },
+      {
+        "type": "order",
+        "words": [
+          "不少钱",
+          "我们",
+          "这样一来",
+          "省了"
+        ],
+        "answer": "这样一来我们省了不少钱",
+        "vi": "Như vậy chúng ta tiết kiệm được khá nhiều tiền."
+      },
+      {
+        "type": "judge",
+        "q": "他想帮忙，结果说错了话。这样一来，问题反而更复杂了。",
+        "answer": true,
+        "explain": "Đúng: 这样一来 dẫn ra kết quả (tiêu cực) của hành động trước."
+      }
+    ]
+  },
+  {
+    "no": 541,
+    "level": 7,
+    "title": "Cụm cố định 综上所述 — tổng hợp những điều trên",
+    "pattern": "(Phần kết) 综上所述，+ kết luận",
+    "explain": "**综上所述** (综 = tổng hợp, 上 = ở trên, 所述 = điều đã trình bày) dùng ở **phần kết** của bài viết/báo cáo/luận văn để **tổng kết toàn bộ các luận điểm** đã nêu và rút ra kết luận. Sắc thái **rất trang trọng, học thuật**.\nKhông dùng ở đầu bài hay trong hội thoại thường ngày. Gần nghĩa: 由此可见 (từ đó có thể thấy), 总而言之.",
+    "tips": [
+      "Là công cụ đắc lực khi viết bài nghị luận HSK 7–9: đặt ở đoạn kết.",
+      "Mở đầu bài dùng 首先/本文将…, không dùng 综上所述."
+    ],
+    "examples": [
+      {
+        "zh": "综上所述，该方案在技术上是可行的。",
+        "vi": "Tổng hợp những điều trên, phương án này khả thi về mặt kỹ thuật."
+      },
+      {
+        "zh": "综上所述，我们认为应当加强对未成年人网络使用的管理。",
+        "vi": "Từ những phân tích trên, chúng tôi cho rằng cần tăng cường quản lý việc dùng mạng của trẻ vị thành niên."
+      },
+      {
+        "zh": "综上所述，影响学习效果的因素主要有三个方面。",
+        "vi": "Tóm lại, các yếu tố ảnh hưởng đến hiệu quả học tập chủ yếu có ba mặt."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "（论文结尾）___，气候变化已对农业生产产生了深远影响。",
+        "vi": "(Kết luận luận văn) ___, biến đổi khí hậu đã tác động sâu rộng đến sản xuất nông nghiệp.",
+        "options": [
+          "与此同时",
+          "综上所述",
+          "话又说回来",
+          "顺便说一句"
+        ],
+        "answer": 1,
+        "explain": "Phần kết luận học thuật → 综上所述."
+      },
+      {
+        "type": "fill",
+        "q": "综上所___，本研究的假设得到了验证。",
+        "answer": [
+          "述"
+        ],
+        "vi": "Tổng hợp những điều trên, giả thuyết của nghiên cứu đã được kiểm chứng.",
+        "explain": "Cụm cố định 综上所述."
+      },
+      {
+        "type": "order",
+        "words": [
+          "可行的",
+          "是",
+          "综上所述",
+          "这个计划"
+        ],
+        "answer": "综上所述这个计划是可行的",
+        "vi": "Tóm lại, kế hoạch này là khả thi."
+      },
+      {
+        "type": "judge",
+        "q": "综上所述，我先介绍一下研究背景。",
+        "answer": false,
+        "explain": "Sai: 综上所述 dùng để kết luận. Sửa: 首先，我介绍一下研究背景。"
+      }
+    ]
+  },
+  {
+    "no": 542,
+    "level": 7,
+    "title": "Cụm cố định 总的来说 / 总而言之 — nói chung / tóm lại",
+    "pattern": "总的来说，+ nhận định chung; 总而言之，+ kết luận",
+    "explain": "**总的来说** = «nhìn chung, xét tổng thể», đưa ra **đánh giá khái quát** (thường sau khi đã nêu cả mặt tốt lẫn mặt chưa tốt). Dùng được trong cả khẩu ngữ và văn viết.\n**总而言之** = «tóm lại, nói tóm lại», **tổng kết dứt khoát** các ý đã nêu, sắc thái trang trọng hơn **总之**.\nMức trang trọng: 总之 < 总的来说 ≈ 总而言之 < 综上所述.",
+    "tips": [
+      "总的来说 hợp với nhận xét có chừng mực (还不错、基本上…).",
+      "Cả hai đều đứng đầu câu, ngắt bằng dấu phẩy."
+    ],
+    "examples": [
+      {
+        "zh": "这次旅行虽然有些小插曲，但总的来说还是很愉快的。",
+        "vi": "Chuyến đi này tuy có vài sự cố nhỏ, nhưng nhìn chung vẫn rất vui."
+      },
+      {
+        "zh": "有人赞成，有人反对，总而言之，意见很不统一。",
+        "vi": "Có người tán thành, có người phản đối, tóm lại là ý kiến rất không thống nhất."
+      },
+      {
+        "zh": "总的来说，今年的经济形势好于预期。",
+        "vi": "Nhìn chung, tình hình kinh tế năm nay tốt hơn dự kiến."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "他聪明、勤奋、待人真诚，___，是个难得的人才。",
+        "vi": "Anh ấy thông minh, chăm chỉ, đối xử chân thành, ___, là nhân tài hiếm có.",
+        "options": [
+          "何况",
+          "与此同时",
+          "总而言之",
+          "不由得"
+        ],
+        "answer": 2,
+        "explain": "Tổng kết các ưu điểm → 总而言之."
+      },
+      {
+        "type": "fill",
+        "q": "总而言___，健康比什么都重要。",
+        "answer": [
+          "之"
+        ],
+        "vi": "Tóm lại, sức khỏe quan trọng hơn tất cả.",
+        "explain": "Cụm cố định 总而言之."
+      },
+      {
+        "type": "order",
+        "words": [
+          "不错",
+          "效果",
+          "总的来说",
+          "还"
+        ],
+        "answer": "总的来说效果还不错",
+        "vi": "Nhìn chung hiệu quả vẫn khá tốt."
+      },
+      {
+        "type": "judge",
+        "q": "总的来说，这次考试大部分同学都发挥得不错。",
+        "answer": true,
+        "explain": "Đúng: 总的来说 đưa ra đánh giá khái quát."
+      }
+    ]
+  },
+  {
+    "no": 543,
+    "level": 7,
+    "title": "Phó từ tình thái 必定 — nhất định, chắc chắn",
+    "pattern": "必定 + (会) + V; 必定 + 不/没 + V",
+    "explain": "**必定** có hai nghĩa: 1) **phán đoán chắc chắn** (= 一定、肯定): 他必定出事了; 2) **ý chí kiên quyết** (= 一定要): 必定做到.\nSắc thái **văn viết, trang trọng** hơn 一定. Phủ định đặt **sau** 必定: 必定不会. Không nói ✗不必定 (muốn nói «chưa chắc» dùng 不一定/未必).",
+    "tips": [
+      "✗他不必定来 → ✓他不一定来 / 他必定不会来.",
+      "Đừng nhầm 必定 (nhất định) với 不必 (không cần)."
+    ],
+    "examples": [
+      {
+        "zh": "只要坚持下去，必定会有收获。",
+        "vi": "Chỉ cần kiên trì, nhất định sẽ có thu hoạch."
+      },
+      {
+        "zh": "这么晚还没回来，路上必定出了什么事。",
+        "vi": "Muộn thế này chưa về, trên đường chắc chắn xảy ra chuyện gì rồi."
+      },
+      {
+        "zh": "他答应了的事情，必定做到。",
+        "vi": "Việc anh ấy đã hứa thì nhất định làm được."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "天这么阴，下午___会下雨。",
+        "vi": "Trời âm u thế này, buổi chiều ___ sẽ mưa.",
+        "options": [
+          "不妨",
+          "何必",
+          "未免",
+          "必定"
+        ],
+        "answer": 3,
+        "explain": "Phán đoán chắc chắn → 必定."
+      },
+      {
+        "type": "fill",
+        "q": "你放心，我明天___准时到。",
+        "answer": [
+          "必定",
+          "一定"
+        ],
+        "vi": "Cậu yên tâm, ngày mai tôi nhất định đến đúng giờ.",
+        "explain": "Thể hiện quyết tâm."
+      },
+      {
+        "type": "order",
+        "words": [
+          "失败",
+          "会",
+          "这个计划",
+          "必定"
+        ],
+        "answer": "这个计划必定会失败",
+        "vi": "Kế hoạch này chắc chắn sẽ thất bại."
+      },
+      {
+        "type": "judge",
+        "q": "他不必定会来。",
+        "answer": false,
+        "explain": "Sai: không đặt 不 trước 必定. Sửa: 他不一定会来。 hoặc 他必定不会来。"
+      }
+    ]
+  },
+  {
+    "no": 544,
+    "level": 7,
+    "title": "Phó từ tình thái 不妨 — cứ thử, chẳng ngại gì",
+    "pattern": "(Chủ ngữ) + 不妨 + V (试试/一下/…)",
+    "explain": "**不妨** = «làm vậy cũng không sao, chẳng ngại gì», dùng để **đưa ra lời khuyên, gợi ý một cách nhẹ nhàng, khéo léo**. Tương đương «bạn thử… xem», «cũng nên…».\nĐứng **sau chủ ngữ, trước động từ**; động từ thường kèm 试试、一下、看看. Dùng được cả khẩu ngữ và văn viết (rất hay gặp trong bài tư vấn, bình luận).",
+    "tips": [
+      "✗不妨你… → ✓你不妨…",
+      "Giọng điệu lịch sự hơn 你应该…, thích hợp khi góp ý."
+    ],
+    "examples": [
+      {
+        "zh": "如果你对这个问题有不同看法，不妨直接说出来。",
+        "vi": "Nếu bạn có quan điểm khác về vấn đề này, cứ nói thẳng ra."
+      },
+      {
+        "zh": "既然来了，不妨多住几天。",
+        "vi": "Đã đến rồi thì cứ ở thêm vài hôm."
+      },
+      {
+        "zh": "遇到困难时，不妨换个角度思考。",
+        "vi": "Khi gặp khó khăn, hãy thử suy nghĩ từ một góc độ khác."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "这家餐厅口碑很好，你___去尝尝。",
+        "vi": "Nhà hàng này được khen nhiều, cậu ___ đến nếm thử.",
+        "options": [
+          "不妨",
+          "何必",
+          "莫非",
+          "未免"
+        ],
+        "answer": 0,
+        "explain": "Gợi ý nhẹ nhàng → 不妨."
+      },
+      {
+        "type": "fill",
+        "q": "有什么意见，你不___当面提出来。",
+        "answer": [
+          "妨"
+        ],
+        "vi": "Có ý kiến gì, cậu cứ nói thẳng trước mặt.",
+        "explain": "不妨 + V."
+      },
+      {
+        "type": "order",
+        "words": [
+          "他的意见",
+          "不妨",
+          "你",
+          "听听"
+        ],
+        "answer": "你不妨听听他的意见",
+        "vi": "Cậu thử nghe ý kiến của anh ấy xem."
+      },
+      {
+        "type": "judge",
+        "q": "这件事不妨你再考虑一下。",
+        "answer": false,
+        "explain": "Sai vị trí: 不妨 đứng sau chủ ngữ. Sửa: 这件事你不妨再考虑一下。"
+      }
+    ]
+  },
+  {
+    "no": 545,
+    "level": 7,
+    "title": "Phó từ tình thái 何必 — cần gì, hà tất",
+    "pattern": "何必 + V + (呢)？; 又何必…呢？",
+    "explain": "**何必** = 不必 nhưng ở dạng **câu hỏi tu từ**: «cần gì phải…, hà tất phải…», biểu thị việc đó **không cần thiết**, thường kèm sắc thái khuyên can hoặc trách nhẹ. Cuối câu hay có **呢**.\nThành ngữ: **早知今日，何必当初** (biết thế thì ngày trước hà tất…). 何必 mang sắc thái hơi văn viết; khẩu ngữ có 干吗/用不着.",
+    "tips": [
+      "Câu với 何必 không dùng 了 chỉ hoàn thành.",
+      "Phân biệt: 何必 (cần gì) — 何况 (huống chi) — 何尝 (đâu có)."
+    ],
+    "examples": [
+      {
+        "zh": "一点儿小事，何必生这么大的气呢？",
+        "vi": "Chuyện nhỏ tí, cần gì phải giận đến vậy?"
+      },
+      {
+        "zh": "既然已经决定了，何必再犹豫？",
+        "vi": "Đã quyết định rồi, hà tất còn do dự?"
+      },
+      {
+        "zh": "坐地铁十分钟就到了，何必打车？",
+        "vi": "Đi tàu điện mười phút là đến, cần gì phải gọi taxi?"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "大家都是朋友，___这么客气呢？",
+        "vi": "Mọi người đều là bạn, ___ khách sáo thế?",
+        "options": [
+          "何况",
+          "何必",
+          "何尝",
+          "莫非"
+        ],
+        "answer": 1,
+        "explain": "Không cần thiết → 何必."
+      },
+      {
+        "type": "fill",
+        "q": "早知今日，___必当初？",
+        "answer": [
+          "何"
+        ],
+        "vi": "Biết có ngày hôm nay, thì ngày trước hà tất phải thế?",
+        "explain": "Thành ngữ 早知今日，何必当初."
+      },
+      {
+        "type": "order",
+        "words": [
+          "吵架",
+          "呢",
+          "何必",
+          "为这点小事"
+        ],
+        "answer": "何必为这点小事吵架呢",
+        "vi": "Cần gì phải cãi nhau vì chuyện cỏn con này?"
+      },
+      {
+        "type": "judge",
+        "q": "他何必去北京了。",
+        "answer": false,
+        "explain": "Sai: 何必 dùng trong câu hỏi tu từ. Sửa: 他何必去北京呢？"
+      }
+    ]
+  },
+  {
+    "no": 546,
+    "level": 7,
+    "title": "Phó từ tình thái 莫非 — lẽ nào, chẳng lẽ",
+    "pattern": "莫非 + suy đoán (+ 不成)？",
+    "explain": "**莫非** dùng trong câu hỏi biểu thị **suy đoán** («có lẽ nào… chăng?») hoặc **hỏi vặn** (= 难道). Thường kết hợp **不成** ở cuối câu: 莫非…不成？\nSắc thái **văn viết, hơi cổ**, hay gặp trong tiểu thuyết, văn kể chuyện. Khẩu ngữ thường dùng 难道/是不是.",
+    "tips": [
+      "莫非 có thể đứng trước hoặc sau chủ ngữ.",
+      "Câu với 莫非 phải là câu hỏi (dấu ？)."
+    ],
+    "examples": [
+      {
+        "zh": "他今天一句话也不说，莫非遇到了什么麻烦？",
+        "vi": "Hôm nay anh ấy chẳng nói câu nào, lẽ nào gặp rắc rối gì?"
+      },
+      {
+        "zh": "门怎么开着？莫非有人来过？",
+        "vi": "Sao cửa lại mở? Lẽ nào có ai đến?"
+      },
+      {
+        "zh": "莫非你连这么简单的道理都不懂不成？",
+        "vi": "Chẳng lẽ đạo lý đơn giản thế này mà cậu cũng không hiểu sao?"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "这么晚了他还没到，___迷路了？",
+        "vi": "Muộn thế này anh ấy vẫn chưa đến, ___ lạc đường rồi?",
+        "options": [
+          "何必",
+          "不妨",
+          "莫非",
+          "按说"
+        ],
+        "answer": 2,
+        "explain": "Suy đoán trong câu hỏi → 莫非."
+      },
+      {
+        "type": "fill",
+        "q": "莫非你要一个人去不___？",
+        "answer": [
+          "成"
+        ],
+        "vi": "Chẳng lẽ cậu định đi một mình sao?",
+        "explain": "Hô ứng 莫非…不成."
+      },
+      {
+        "type": "order",
+        "words": [
+          "地址",
+          "弄错了",
+          "莫非",
+          "是我"
+        ],
+        "answer": "莫非是我弄错了地址",
+        "vi": "Lẽ nào là tôi nhầm địa chỉ?"
+      },
+      {
+        "type": "judge",
+        "q": "莫非他已经回国了？",
+        "answer": true,
+        "explain": "Đúng: câu hỏi suy đoán với 莫非."
+      }
+    ]
+  },
+  {
+    "no": 547,
+    "level": 7,
+    "title": "Phó từ tình thái 按说 — theo lý mà nói, lẽ ra",
+    "pattern": "按说 + (lẽ thường)，可/但/却 + (thực tế khác)",
+    "explain": "**按说** = 按理说, «theo lẽ thường thì…», nêu điều **đáng lẽ phải như thế**, sau đó thường chuyển sang **thực tế trái ngược** với 可是/但是/却. Cũng có thể chỉ nêu phán đoán theo lý.\nSắc thái **khẩu ngữ** và văn viết thông thường. Thường kết hợp 应该/该/早该.",
+    "tips": [
+      "按说 thường đứng đầu câu.",
+      "Có dạng đầy đủ 按理说, nghĩa như nhau."
+    ],
+    "examples": [
+      {
+        "zh": "按说他早该到了，可是到现在还没见人影。",
+        "vi": "Lẽ ra anh ấy phải đến lâu rồi, vậy mà đến giờ vẫn chưa thấy bóng dáng."
+      },
+      {
+        "zh": "按说这个价格已经很便宜了，但还是没人买。",
+        "vi": "Theo lý giá này đã rất rẻ rồi, nhưng vẫn không ai mua."
+      },
+      {
+        "zh": "都三月了，按说不该这么冷。",
+        "vi": "Đã tháng ba rồi, đáng lẽ không nên lạnh thế này."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "___他学了五年中文，应该说得很流利，可实际上却不太敢开口。",
+        "vi": "___ anh ấy học tiếng Trung năm năm, đáng lẽ phải nói lưu loát, nhưng thực tế lại không dám mở miệng.",
+        "options": [
+          "莫非",
+          "何必",
+          "即",
+          "按说"
+        ],
+        "answer": 3,
+        "explain": "Theo lẽ thường… nhưng thực tế… → 按说."
+      },
+      {
+        "type": "fill",
+        "q": "按___，这种病不难治，可他的情况比较特殊。",
+        "answer": [
+          "说",
+          "理说"
+        ],
+        "vi": "Theo lý mà nói, bệnh này không khó chữa, nhưng trường hợp của anh ấy khá đặc biệt.",
+        "explain": "按说 = 按理说."
+      },
+      {
+        "type": "order",
+        "words": [
+          "这个时候",
+          "早该",
+          "按说",
+          "到家了",
+          "他"
+        ],
+        "answer": "按说这个时候他早该到家了",
+        "vi": "Lẽ ra giờ này anh ấy phải về đến nhà rồi."
+      },
+      {
+        "type": "judge",
+        "q": "按说他应该知道这件事，可他好像完全不知情。",
+        "answer": true,
+        "explain": "Đúng: 按说 + điều lẽ thường, 可 + thực tế trái ngược."
+      }
+    ]
+  },
+  {
+    "no": 548,
+    "level": 7,
+    "title": "Phó từ thời gian 即 — liền, ngay, sắp",
+    "pattern": "一…即…; 即将 + V; 随即/立即 + V",
+    "explain": "**即** (văn ngôn) làm phó từ thời gian = **就/立刻**, biểu thị hành động **xảy ra ngay** sau một hành động/điều kiện khác. Hay gặp trong:\n• **一…即…** (vừa… liền…): 一触即发 (chạm vào là nổ), 一签字即生效.\n• **即将** (sắp sửa), **随即** (ngay sau đó), **立即** (lập tức).\nNgoài ra 即 còn có nghĩa **«tức là» (= 就是)**: 所谓社区养老，即…. Sắc thái **văn viết, trang trọng**.",
+    "tips": [
+      "Phân biệt 即 (liền/tức là) với 既 (đã… thì…, vừa… vừa…).",
+      "Khẩu ngữ dùng 就 thay 即."
+    ],
+    "examples": [
+      {
+        "zh": "他一下飞机即赶往会场。",
+        "vi": "Ông ấy vừa xuống máy bay liền tới ngay hội trường."
+      },
+      {
+        "zh": "本次展览即将闭幕。",
+        "vi": "Triển lãm lần này sắp bế mạc."
+      },
+      {
+        "zh": "两国局势紧张，冲突一触即发。",
+        "vi": "Tình hình hai nước căng thẳng, xung đột có thể bùng nổ bất cứ lúc nào."
+      },
+      {
+        "zh": "收到通知后，请即办理相关手续。",
+        "vi": "Sau khi nhận thông báo, xin lập tức làm các thủ tục liên quan."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "新产品___将上市，敬请期待。",
+        "vi": "Sản phẩm mới sắp ra mắt, xin hãy đón chờ.",
+        "options": [
+          "即",
+          "既",
+          "即使",
+          "既然"
+        ],
+        "answer": 0,
+        "explain": "即将 = sắp sửa."
+      },
+      {
+        "type": "fill",
+        "q": "会议一结束，代表们___前往参观。",
+        "answer": [
+          "即",
+          "随即",
+          "立即",
+          "就"
+        ],
+        "vi": "Hội nghị vừa kết thúc, các đại biểu liền đi tham quan.",
+        "explain": "一…即… = vừa… liền…"
+      },
+      {
+        "type": "order",
+        "words": [
+          "生效",
+          "一",
+          "签字",
+          "合同",
+          "即"
+        ],
+        "answer": "合同一签字即生效",
+        "vi": "Hợp đồng vừa ký là có hiệu lực ngay."
+      },
+      {
+        "type": "judge",
+        "q": "他一听到消息即赶了过来。",
+        "answer": true,
+        "explain": "Đúng: 一…即… (văn viết của 一…就…)."
+      }
+    ]
+  },
+  {
+    "no": 549,
+    "level": 7,
+    "title": "Phó từ thời gian 历来 — xưa nay, từ trước tới nay",
+    "pattern": "(Chủ thể) + 历来 + V/adj; 历来的 + N",
+    "explain": "**历来** = «từ xưa đến nay, trong suốt lịch sử», nhấn mạnh **một truyền thống, đặc điểm lâu đời**, thường dùng cho **quốc gia, tổ chức, khu vực, giới học thuật**. Sắc thái **văn viết, trang trọng**.\nKhác 向来/一向 (thói quen của cá nhân), 历来 mang **chiều dài lịch sử**; 历来 còn làm định ngữ: 历来的传统. Chỉ dùng cho quá khứ kéo dài đến hiện tại, không dùng cho tương lai.",
+    "tips": [
+      "✗我历来明天去… — 历来 không đi với thời gian tương lai.",
+      "Văn chính luận rất hay dùng: 中国历来主张…"
+    ],
+    "examples": [
+      {
+        "zh": "中国历来重视教育。",
+        "vi": "Trung Quốc xưa nay luôn coi trọng giáo dục."
+      },
+      {
+        "zh": "这个地区历来是兵家必争之地。",
+        "vi": "Khu vực này từ xưa đã là nơi binh gia tất tranh."
+      },
+      {
+        "zh": "关于这个问题，学术界历来存在争议。",
+        "vi": "Về vấn đề này, giới học thuật xưa nay vẫn tồn tại tranh luận."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "我国___主张通过对话解决国际争端。",
+        "vi": "Nước ta ___ chủ trương giải quyết tranh chấp quốc tế bằng đối thoại.",
+        "options": [
+          "将来",
+          "历来",
+          "后来",
+          "从而"
+        ],
+        "answer": 1,
+        "explain": "Lập trường lâu đời → 历来."
+      },
+      {
+        "type": "fill",
+        "q": "这座城市___以美食闻名。",
+        "answer": [
+          "历来",
+          "向来",
+          "一向"
+        ],
+        "vi": "Thành phố này xưa nay nổi tiếng về ẩm thực.",
+        "explain": "Đặc điểm lâu đời."
+      },
+      {
+        "type": "order",
+        "words": [
+          "实践教学",
+          "这所大学",
+          "重视",
+          "历来"
+        ],
+        "answer": "这所大学历来重视实践教学",
+        "vi": "Trường đại học này xưa nay luôn coi trọng dạy học thực hành."
+      },
+      {
+        "type": "judge",
+        "q": "我历来明天去北京。",
+        "answer": false,
+        "explain": "Sai: 历来 chỉ từ xưa đến nay, không dùng cho tương lai. Sửa: 我明天去北京。"
+      }
+    ]
+  },
+  {
+    "no": 550,
+    "level": 7,
+    "title": "Phó từ thời gian 尚 — còn, vẫn (văn viết)",
+    "pattern": "尚 + V/adj; 尚未、尚无、尚可、尚在、尚不",
+    "explain": "**尚** = 还 (còn, vẫn), gốc văn ngôn, sắc thái **văn viết, trang trọng**, dùng trong tin tức, văn bản chính thức, học thuật. Hay kết hợp thành: **尚未** (vẫn chưa), **尚无** (vẫn chưa có), **尚在** (vẫn đang), **尚不** (vẫn không), **尚可** (tạm được).\nKhông dùng 尚 trong hội thoại đời thường.",
+    "tips": [
+      "Đọc tin tức sẽ gặp rất nhiều: 原因尚在调查中, 伤亡情况尚不清楚.",
+      "Khẩu ngữ thay bằng 还."
+    ],
+    "examples": [
+      {
+        "zh": "事故原因尚在调查之中。",
+        "vi": "Nguyên nhân sự cố vẫn đang được điều tra."
+      },
+      {
+        "zh": "这项技术目前尚不成熟。",
+        "vi": "Công nghệ này hiện vẫn chưa hoàn thiện."
+      },
+      {
+        "zh": "他的病情尚未稳定，需要继续观察。",
+        "vi": "Bệnh tình của ông ấy vẫn chưa ổn định, cần tiếp tục theo dõi."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "该药物的副作用目前___不清楚。",
+        "vi": "Tác dụng phụ của loại thuốc này hiện ___ chưa rõ.",
+        "options": [
+          "即",
+          "勿",
+          "尚",
+          "皆"
+        ],
+        "answer": 2,
+        "explain": "尚不 = vẫn không/chưa."
+      },
+      {
+        "type": "fill",
+        "q": "比赛结果___未公布。",
+        "answer": [
+          "尚"
+        ],
+        "vi": "Kết quả thi đấu vẫn chưa công bố.",
+        "explain": "尚未 = vẫn chưa."
+      },
+      {
+        "type": "order",
+        "words": [
+          "未",
+          "解决",
+          "这个问题",
+          "尚"
+        ],
+        "answer": "这个问题尚未解决",
+        "vi": "Vấn đề này vẫn chưa được giải quyết."
+      },
+      {
+        "type": "judge",
+        "q": "你尚吃饭了吗？",
+        "answer": false,
+        "explain": "Sai: 尚 là văn viết, không dùng trong câu hỏi đời thường và không đi với 了. Sửa: 你还没吃饭吗？"
+      }
+    ]
+  },
+  {
+    "no": 551,
+    "level": 7,
+    "title": "Phó từ thời gian 向来 — xưa nay, luôn luôn",
+    "pattern": "(Người/tổ chức) + 向来 + V/adj; 向来 + 不/没 + V",
+    "explain": "**向来** = 一向/从来, biểu thị **thói quen, tính cách, cách làm nhất quán từ trước đến nay**, thường dùng cho người hoặc tổ chức. Dùng được cả khẩu ngữ lẫn văn viết.\nSo sánh: **向来** (tính cách, thói quen) — **历来** (truyền thống lịch sử, trang trọng hơn) — **从来** (hay đi với phủ định: 从来不/没). 向来 không đi với một sự kiện đơn lẻ (✗向来去过).",
+    "tips": [
+      "Sau 向来 là hành vi/thói quen lặp lại, không phải trải nghiệm 过.",
+      "向来如此 = xưa nay vẫn vậy."
+    ],
+    "examples": [
+      {
+        "zh": "他向来说话算话。",
+        "vi": "Anh ấy xưa nay luôn giữ lời."
+      },
+      {
+        "zh": "我向来不喜欢参加这种应酬。",
+        "vi": "Tôi xưa nay không thích tham gia những cuộc xã giao kiểu này."
+      },
+      {
+        "zh": "这家公司向来注重产品质量。",
+        "vi": "Công ty này luôn chú trọng chất lượng sản phẩm."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "她___很守时，今天迟到一定有原因。",
+        "vi": "Cô ấy ___ rất đúng giờ, hôm nay đến muộn chắc chắn có lý do.",
+        "options": [
+          "一连",
+          "频频",
+          "再度",
+          "向来"
+        ],
+        "answer": 3,
+        "explain": "Thói quen nhất quán → 向来."
+      },
+      {
+        "type": "fill",
+        "q": "他___不吃辣的。",
+        "answer": [
+          "向来",
+          "从来",
+          "一向"
+        ],
+        "vi": "Anh ấy xưa nay không ăn cay.",
+        "explain": "向来 + 不 + V."
+      },
+      {
+        "type": "order",
+        "words": [
+          "以诚待人",
+          "公司",
+          "我们",
+          "向来"
+        ],
+        "answer": "我们公司向来以诚待人",
+        "vi": "Công ty chúng tôi luôn đối đãi với người bằng sự chân thành."
+      },
+      {
+        "type": "judge",
+        "q": "我向来去过上海。",
+        "answer": false,
+        "explain": "Sai: 向来 không dùng với trải nghiệm 过. Sửa: 我以前去过上海。"
+      }
+    ]
+  },
+  {
+    "no": 552,
+    "level": 7,
+    "title": "Giới từ 当着 — ngay trước mặt (ai)",
+    "pattern": "当着 + người + 的面 + V",
+    "explain": "**当着** dẫn ra **người có mặt chứng kiến** hành động: «ngay trước mặt ai». Hầu như luôn dùng trong khung **当着 + X + 的面**: 当着大家的面、当着孩子的面.\nThường nhấn mạnh tính công khai của hành động (xin lỗi, phê bình, thừa nhận, cãi nhau…). Gần nghĩa: **当面** (trực tiếp, mặt đối mặt) — 当面 là phó từ, không cần người phía sau.",
+    "tips": [
+      "✗当着他说 → ✓当着他的面说 / 当面跟他说.",
+      "Đừng nhầm với 对着 (hướng về phía…)."
+    ],
+    "examples": [
+      {
+        "zh": "他当着大家的面承认了自己的错误。",
+        "vi": "Anh ấy thừa nhận sai lầm của mình trước mặt mọi người."
+      },
+      {
+        "zh": "不要当着孩子的面吵架。",
+        "vi": "Đừng cãi nhau trước mặt con cái."
+      },
+      {
+        "zh": "她当着记者的面宣布退出比赛。",
+        "vi": "Cô ấy tuyên bố rút khỏi cuộc thi trước mặt các phóng viên."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "你怎么能___客人的面批评孩子呢？",
+        "vi": "Sao cậu có thể phê bình con ___ khách?",
+        "options": [
+          "当着",
+          "对着",
+          "按着",
+          "趁着"
+        ],
+        "answer": 0,
+        "explain": "当着…的面 = trước mặt."
+      },
+      {
+        "type": "fill",
+        "q": "他当着全班同学的___向我道歉。",
+        "answer": [
+          "面"
+        ],
+        "vi": "Cậu ấy xin lỗi tôi trước mặt cả lớp.",
+        "explain": "Khung 当着X的面."
+      },
+      {
+        "type": "order",
+        "words": [
+          "把作业",
+          "的面",
+          "当着",
+          "交了上去",
+          "老师"
+        ],
+        "answer": "当着老师的面把作业交了上去",
+        "vi": "Nộp bài tập lên ngay trước mặt thầy giáo."
+      },
+      {
+        "type": "judge",
+        "q": "我当着他说了实话。",
+        "answer": false,
+        "explain": "Sai: thiếu 的面. Sửa: 我当着他的面说了实话。"
+      }
+    ]
+  },
+  {
+    "no": 553,
+    "level": 7,
+    "title": "Giới từ 就 — về, xoay quanh (vấn đề)",
+    "pattern": "就 + vấn đề/sự việc + V (讨论、交换意见、发表看法…); 就……而言/来说/来看",
+    "explain": "Giới từ **就** dẫn ra **đối tượng, phạm vi của hoạt động bàn bạc**: «về, xung quanh (vấn đề)». Động từ phía sau thường là 讨论、交换意见、达成共识、发表看法、进行磋商. Sắc thái **văn viết, ngôn ngữ ngoại giao, báo chí**.\nKhung **就……而言/来说/来看** = «xét về…, riêng về…»: 就目前情况来看.\nPhân biệt với phó từ 就 (liền, thì) — giới từ 就 đứng trước danh từ chỉ vấn đề.",
+    "tips": [
+      "Cụm 双方就……交换了意见 là mẫu câu tin tức ngoại giao rất thường gặp.",
+      "Có thể thay bằng 关于/对 trong nhiều trường hợp, nhưng 就 trang trọng và nhấn mạnh «xoay quanh» hơn."
+    ],
+    "examples": [
+      {
+        "zh": "双方就两国经贸合作问题交换了意见。",
+        "vi": "Hai bên đã trao đổi ý kiến về vấn đề hợp tác kinh tế thương mại giữa hai nước."
+      },
+      {
+        "zh": "专家们就环境保护问题展开了讨论。",
+        "vi": "Các chuyên gia đã thảo luận xoay quanh vấn đề bảo vệ môi trường."
+      },
+      {
+        "zh": "就目前的情况来看，这个计划很难实施。",
+        "vi": "Xét theo tình hình hiện nay, kế hoạch này rất khó thực hiện."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "双方___贸易问题进行了深入磋商。",
+        "vi": "Hai bên đã tiến hành tham vấn sâu ___ vấn đề thương mại.",
+        "options": [
+          "趁",
+          "就",
+          "当着",
+          "依"
+        ],
+        "answer": 1,
+        "explain": "Giới từ 就 dẫn ra vấn đề bàn bạc."
+      },
+      {
+        "type": "fill",
+        "q": "___这个问题而言，大家的看法基本一致。",
+        "answer": [
+          "就"
+        ],
+        "vi": "Riêng về vấn đề này, quan điểm của mọi người cơ bản thống nhất.",
+        "explain": "Khung 就……而言."
+      },
+      {
+        "type": "order",
+        "words": [
+          "交换了意见",
+          "此事",
+          "双方",
+          "就"
+        ],
+        "answer": "双方就此事交换了意见",
+        "vi": "Hai bên đã trao đổi ý kiến về việc này."
+      },
+      {
+        "type": "judge",
+        "q": "记者就食品安全问题采访了有关负责人。",
+        "answer": true,
+        "explain": "Đúng: 就 + vấn đề + động từ hoạt động."
+      }
+    ]
+  },
+  {
+    "no": 554,
+    "level": 7,
+    "title": "Giới từ 趁 — nhân lúc, thừa dịp",
+    "pattern": "趁（着）+ thời cơ/điều kiện + V; 趁热、趁早、趁机",
+    "explain": "**趁** = «nhân lúc, tranh thủ, thừa dịp», dẫn ra **thời điểm hoặc điều kiện thuận lợi** để làm việc gì. Có thể dùng **趁着** (khẩu ngữ hơn).\nTổ hợp cố định: **趁热** (lúc còn nóng), **趁早** (càng sớm càng tốt), **趁机** (nhân cơ hội — đôi khi mang nghĩa tiêu cực), **趁年轻**. Cụm 趁 có thể đứng trước hoặc sau chủ ngữ.",
+    "tips": [
+      "趁 + danh từ/tính từ/cụm chủ-vị: 趁天还没黑, 趁年轻, 趁人多.",
+      "趁火打劫 (thừa nước đục thả câu) — thành ngữ nghĩa xấu."
+    ],
+    "examples": [
+      {
+        "zh": "趁年轻，多出去看看世界。",
+        "vi": "Nhân lúc còn trẻ, hãy ra ngoài ngắm nhìn thế giới nhiều hơn."
+      },
+      {
+        "zh": "饭菜快凉了，趁热吃吧。",
+        "vi": "Cơm sắp nguội rồi, ăn lúc còn nóng đi."
+      },
+      {
+        "zh": "小偷趁人多拥挤的时候偷走了他的钱包。",
+        "vi": "Tên trộm nhân lúc đông người chen chúc đã lấy cắp ví của anh ấy."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "___天还没黑，我们赶紧下山吧。",
+        "vi": "___ trời chưa tối, chúng ta mau xuống núi thôi.",
+        "options": [
+          "按",
+          "凭",
+          "趁",
+          "依"
+        ],
+        "answer": 2,
+        "explain": "Nhân lúc → 趁."
+      },
+      {
+        "type": "fill",
+        "q": "有问题要趁___解决，拖下去只会更麻烦。",
+        "answer": [
+          "早"
+        ],
+        "vi": "Có vấn đề phải giải quyết sớm, kéo dài chỉ thêm phiền.",
+        "explain": "趁早 = càng sớm càng tốt."
+      },
+      {
+        "type": "order",
+        "words": [
+          "溜走了",
+          "趁机",
+          "他"
+        ],
+        "answer": "他趁机溜走了",
+        "vi": "Hắn nhân cơ hội chuồn mất."
+      },
+      {
+        "type": "judge",
+        "q": "趁着这次出差的机会，我去拜访了几位老客户。",
+        "answer": true,
+        "explain": "Đúng: 趁着 + cơ hội + hành động."
+      }
+    ]
+  },
+  {
+    "no": 555,
+    "level": 7,
+    "title": "Giới từ 基于 — dựa trên, căn cứ vào",
+    "pattern": "基于 + căn cứ/cân nhắc (分析、事实、数据、考虑、原则)，…",
+    "explain": "**基于** = «dựa trên, xuất phát từ», dẫn ra **căn cứ, cơ sở hoặc sự cân nhắc** để đưa ra nhận định, quyết định. Sắc thái **rất trang trọng, học thuật, văn bản chính sách**.\nTân ngữ thường là danh từ trừu tượng: 基于以上分析、基于事实、基于安全考虑、基于……原则. Chỉ nguyên nhân khách quan thông thường (thời tiết, tai nạn) nên dùng **由于**.",
+    "tips": [
+      "Mẫu thường gặp: 基于……的考虑 (xuất phát từ sự cân nhắc về…).",
+      "✗基于天气 → ✓由于天气原因."
+    ],
+    "examples": [
+      {
+        "zh": "基于以上分析，我们提出以下建议。",
+        "vi": "Dựa trên những phân tích trên, chúng tôi đưa ra các kiến nghị sau."
+      },
+      {
+        "zh": "这项决定是基于大量调查数据做出的。",
+        "vi": "Quyết định này được đưa ra dựa trên một lượng lớn dữ liệu điều tra."
+      },
+      {
+        "zh": "基于安全考虑，活动被迫取消。",
+        "vi": "Xuất phát từ cân nhắc an toàn, hoạt động buộc phải hủy."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "___对市场的判断，公司决定推迟新产品发布。",
+        "vi": "___ đánh giá thị trường, công ty quyết định hoãn ra mắt sản phẩm mới.",
+        "options": [
+          "趁",
+          "当着",
+          "何况",
+          "基于"
+        ],
+        "answer": 3,
+        "explain": "Căn cứ để quyết định → 基于."
+      },
+      {
+        "type": "fill",
+        "q": "本报告的结论是___实验数据得出的。",
+        "answer": [
+          "基于",
+          "根据"
+        ],
+        "vi": "Kết luận của báo cáo này được rút ra dựa trên dữ liệu thực nghiệm.",
+        "explain": "基于/根据 + căn cứ."
+      },
+      {
+        "type": "order",
+        "words": [
+          "我们决定放弃",
+          "原因",
+          "基于",
+          "以上"
+        ],
+        "answer": "基于以上原因我们决定放弃",
+        "vi": "Dựa trên những lý do trên, chúng tôi quyết định từ bỏ."
+      },
+      {
+        "type": "judge",
+        "q": "基于天气，比赛延期了。",
+        "answer": false,
+        "explain": "Sai: nguyên nhân khách quan thông thường dùng 由于. Sửa: 由于天气原因，比赛延期了。"
+      }
+    ]
+  },
+  {
+    "no": 556,
+    "level": 7,
+    "title": "Giới từ 依 — theo, căn cứ vào",
+    "pattern": "依 + N + V; 依我看; 依法、依次、依照",
+    "explain": "**依** = 按照/根据, «theo, dựa theo», sắc thái **văn viết**. Hay xuất hiện trong các tổ hợp cố định: **依法** (theo pháp luật), **依次** (lần lượt theo thứ tự), **依照** (chiếu theo), **依我看** (theo tôi thấy — khẩu ngữ), **依……而定** (tùy theo… mà định).\n依次 là phó từ, đứng **sau chủ ngữ, trước động từ**.",
+    "tips": [
+      "依我看 = 我认为, dùng để nêu ý kiến cá nhân.",
+      "✗依次请大家… → ✓请大家依次…"
+    ],
+    "examples": [
+      {
+        "zh": "依我看，这件事还是先别告诉他。",
+        "vi": "Theo tôi thấy, chuyện này tạm thời đừng nói với anh ấy."
+      },
+      {
+        "zh": "违反规定者将依法处理。",
+        "vi": "Người vi phạm quy định sẽ bị xử lý theo pháp luật."
+      },
+      {
+        "zh": "请大家依次进入会场。",
+        "vi": "Mời mọi người lần lượt vào hội trường."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "___法律规定，未成年人不得饮酒。",
+        "vi": "___ quy định pháp luật, người chưa thành niên không được uống rượu.",
+        "options": [
+          "依",
+          "趁",
+          "就",
+          "当着"
+        ],
+        "answer": 0,
+        "explain": "依 = theo."
+      },
+      {
+        "type": "fill",
+        "q": "___我看，你应该接受这份工作。",
+        "answer": [
+          "依",
+          "照"
+        ],
+        "vi": "Theo tôi thấy, cậu nên nhận công việc này.",
+        "explain": "依我看/照我看."
+      },
+      {
+        "type": "order",
+        "words": [
+          "处理",
+          "将",
+          "此案",
+          "依法"
+        ],
+        "answer": "此案将依法处理",
+        "vi": "Vụ án này sẽ được xử lý theo pháp luật."
+      },
+      {
+        "type": "judge",
+        "q": "依次请大家排队上车。",
+        "answer": false,
+        "explain": "Sai vị trí: 依次 đứng trước động từ. Sửa: 请大家依次排队上车。"
+      }
+    ]
+  },
+  {
+    "no": 557,
+    "level": 7,
+    "title": "Phó từ ngữ khí 白白 — uổng công, vô ích",
+    "pattern": "白白 + V (浪费、等、花、跑、牺牲…)",
+    "explain": "**白白** biểu thị hành động **bỏ ra mà không thu được kết quả gì**, mang sắc thái **tiếc nuối, bực bội**: 白白等了、白白浪费、白白跑一趟. Là dạng lặp nhấn mạnh của **白** (白跑一趟).\nThường đi với động từ chỉ sự tiêu tốn (thời gian, tiền bạc, công sức). Dùng trong cả khẩu ngữ và văn viết.",
+    "tips": [
+      "Không dùng 白白 khi kết quả tốt đẹp — sẽ mâu thuẫn.",
+      "Có thể thêm 地: 白白地浪费了."
+    ],
+    "examples": [
+      {
+        "zh": "我在车站白白等了两个小时，他根本没来。",
+        "vi": "Tôi chờ uổng công hai tiếng ở ga, anh ta hoàn toàn không đến."
+      },
+      {
+        "zh": "不要让宝贵的时间白白流走。",
+        "vi": "Đừng để thời gian quý báu trôi đi vô ích."
+      },
+      {
+        "zh": "这么多钱白白打了水漂。",
+        "vi": "Bao nhiêu tiền thế mà đổ sông đổ biển."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "因为准备不足，我们___浪费了一次好机会。",
+        "vi": "Vì chuẩn bị không đủ, chúng ta ___ lãng phí một cơ hội tốt.",
+        "options": [
+          "偏偏",
+          "白白",
+          "分明",
+          "索性"
+        ],
+        "answer": 1,
+        "explain": "Bỏ lỡ vô ích → 白白."
+      },
+      {
+        "type": "fill",
+        "q": "你别___辛苦了，这件事已经定了。",
+        "answer": [
+          "白白",
+          "白"
+        ],
+        "vi": "Cậu đừng vất vả vô ích nữa, việc này đã quyết rồi.",
+        "explain": "白白 + V: làm mà không có kết quả."
+      },
+      {
+        "type": "order",
+        "words": [
+          "一趟",
+          "我",
+          "跑了",
+          "白白"
+        ],
+        "answer": "我白白跑了一趟",
+        "vi": "Tôi đi một chuyến công cốc."
+      },
+      {
+        "type": "judge",
+        "q": "这次白白去了一趟，事情圆满解决了。",
+        "answer": false,
+        "explain": "Sai logic: 白白 nghĩa là vô ích, mâu thuẫn với «giải quyết êm đẹp». Sửa: 这次没白去，事情圆满解决了。"
+      }
+    ]
+  },
+  {
+    "no": 558,
+    "level": 7,
+    "title": "Phó từ ngữ khí 反倒 — trái lại, ngược lại",
+    "pattern": "(不但/非但)没…，反倒 + kết quả trái ngược",
+    "explain": "**反倒** = 反而, biểu thị kết quả **trái ngược với dự đoán hoặc lẽ thường**. Hay dùng trong khung **不但不/没…，反倒…** hoặc **非但…反倒…**.\n反倒 mang sắc thái **khẩu ngữ** hơn 反而 một chút; trong văn viết trang trọng thường dùng 反而. Đứng sau chủ ngữ, trước vị ngữ.",
+    "tips": [
+      "Vế với 反倒 phải trái ngược với kỳ vọng hợp lý.",
+      "✗反倒他批评我 → ✓他反倒批评我."
+    ],
+    "examples": [
+      {
+        "zh": "吃了药，病不但没好，反倒更严重了。",
+        "vi": "Uống thuốc rồi, bệnh không những không khỏi mà trái lại còn nặng hơn."
+      },
+      {
+        "zh": "我好心帮他，他反倒怪我多管闲事。",
+        "vi": "Tôi có lòng tốt giúp anh ta, anh ta ngược lại trách tôi lắm chuyện."
+      },
+      {
+        "zh": "越着急越出错，慢下来反倒做得更好。",
+        "vi": "Càng vội càng sai, chậm lại trái lại làm tốt hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "他非但没有感谢我，___批评了我一顿。",
+        "vi": "Anh ta không những không cảm ơn tôi, ___ còn phê bình tôi một trận.",
+        "options": [
+          "何况",
+          "进而",
+          "反倒",
+          "幸好"
+        ],
+        "answer": 2,
+        "explain": "非但…反倒… — kết quả trái ngược."
+      },
+      {
+        "type": "fill",
+        "q": "本想省钱，结果___花得更多。",
+        "answer": [
+          "反倒",
+          "反而"
+        ],
+        "vi": "Vốn định tiết kiệm, kết quả trái lại tiêu nhiều hơn.",
+        "explain": "Kết quả trái dự định."
+      },
+      {
+        "type": "order",
+        "words": [
+          "更",
+          "反倒",
+          "路",
+          "了",
+          "堵"
+        ],
+        "answer": "路反倒更堵了",
+        "vi": "Đường trái lại còn tắc hơn."
+      },
+      {
+        "type": "judge",
+        "q": "风停了，雨反倒越下越大。",
+        "answer": true,
+        "explain": "Đúng: gió tạnh tưởng trời sẽ tốt lên, nhưng mưa lại càng to → trái kỳ vọng."
+      }
+    ]
+  },
+  {
+    "no": 559,
+    "level": 7,
+    "title": "Phó từ ngữ khí 分明 — rõ ràng là",
+    "pattern": "分明 + (是) + V/adj (thường để vạch trần, phản bác)",
+    "explain": "Phó từ **分明** = 明明/显然, nhấn mạnh sự thật **rõ ràng không thể chối cãi**, thường dùng để **vạch trần, phản bác** người khác đang giả vờ hoặc nói sai. Vế sau hay có 却/为什么/怎么.\nNgoài ra **分明** còn là tính từ «rõ ràng, phân minh»: 黑白分明、爱憎分明.",
+    "tips": [
+      "分明 gần nghĩa 明明; 明明 khẩu ngữ hơn.",
+      "Mẫu thường gặp: 这分明是…! (đây rõ ràng là…!)"
+    ],
+    "examples": [
+      {
+        "zh": "他分明知道这件事，却装作什么都不知道。",
+        "vi": "Hắn rõ ràng biết chuyện này, lại giả vờ như không biết gì."
+      },
+      {
+        "zh": "这分明是在推卸责任。",
+        "vi": "Đây rõ ràng là đang đùn đẩy trách nhiệm."
+      },
+      {
+        "zh": "你分明看见了，为什么说没看见？",
+        "vi": "Cậu rõ ràng đã nhìn thấy, sao lại nói không thấy?"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "她嘴上说不在乎，心里___很难过。",
+        "vi": "Ngoài miệng cô ấy nói không quan tâm, trong lòng ___ rất buồn.",
+        "options": [
+          "何必",
+          "按说",
+          "不妨",
+          "分明"
+        ],
+        "answer": 3,
+        "explain": "Sự thật rõ ràng trái với lời nói → 分明."
+      },
+      {
+        "type": "fill",
+        "q": "这___是他的笔迹，他怎么能不承认？",
+        "answer": [
+          "分明",
+          "明明"
+        ],
+        "vi": "Đây rõ ràng là nét chữ của anh ta, sao anh ta có thể không thừa nhận?",
+        "explain": "Vạch trần sự thật."
+      },
+      {
+        "type": "order",
+        "words": [
+          "故意的",
+          "是",
+          "你",
+          "分明"
+        ],
+        "answer": "你分明是故意的",
+        "vi": "Cậu rõ ràng là cố ý."
+      },
+      {
+        "type": "judge",
+        "q": "这分明不是我的错。",
+        "answer": true,
+        "explain": "Đúng: 分明 có thể đi với phủ định để nhấn mạnh."
+      }
+    ]
+  },
+  {
+    "no": 560,
+    "level": 7,
+    "title": "Phó từ ngữ khí 怪不得 — thảo nào, hèn chi",
+    "pattern": "(原来) + nguyên nhân，怪不得 + kết quả / 怪不得 + kết quả，原来 + nguyên nhân",
+    "explain": "**怪不得** biểu thị **chợt hiểu ra nguyên nhân**, nên không còn thấy lạ về kết quả: «thảo nào, hèn chi». Thường hô ứng với **原来** (hóa ra) ở vế nêu nguyên nhân; vị trí hai vế có thể đảo.\nNgoài ra 怪不得 còn là động từ «không thể trách»: 这事怪不得他. Sắc thái **khẩu ngữ**, gần nghĩa **难怪**.",
+    "tips": [
+      "Không dùng 所以 cùng 怪不得 để nối nguyên nhân–kết quả.",
+      "Vế sau 怪不得 là hiện tượng trước đó thấy lạ."
+    ],
+    "examples": [
+      {
+        "zh": "原来他在中国生活了十年，怪不得汉语说得这么地道。",
+        "vi": "Hóa ra anh ấy sống ở Trung Quốc mười năm, thảo nào tiếng Hán chuẩn thế."
+      },
+      {
+        "zh": "怪不得这么冷，原来下雪了。",
+        "vi": "Thảo nào lạnh thế, hóa ra tuyết rơi."
+      },
+      {
+        "zh": "他昨晚熬夜加班，怪不得今天精神不好。",
+        "vi": "Tối qua anh ấy thức khuya tăng ca, hèn chi hôm nay mệt mỏi."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "外面在修路，___这么吵。",
+        "vi": "Bên ngoài đang sửa đường, ___ ồn thế.",
+        "options": [
+          "怪不得",
+          "莫非",
+          "不妨",
+          "何必"
+        ],
+        "answer": 0,
+        "explain": "Hiểu ra nguyên nhân → 怪不得."
+      },
+      {
+        "type": "fill",
+        "q": "原来你们是同学啊，___不得这么熟。",
+        "answer": [
+          "怪"
+        ],
+        "vi": "Hóa ra các cậu là bạn học, thảo nào thân thế.",
+        "explain": "原来…，怪不得…"
+      },
+      {
+        "type": "order",
+        "words": [
+          "高兴",
+          "她",
+          "怪不得",
+          "这么"
+        ],
+        "answer": "怪不得她这么高兴",
+        "vi": "Thảo nào cô ấy vui thế."
+      },
+      {
+        "type": "judge",
+        "q": "怪不得他考了第一名，所以他很努力。",
+        "answer": false,
+        "explain": "Sai logic và thừa 所以. Sửa: 他学习那么努力，怪不得考了第一名。"
+      }
+    ]
+  },
+  {
+    "no": 561,
+    "level": 7,
+    "title": "Phó từ ngữ khí 好在 — may mà, cũng may",
+    "pattern": "(Tình huống bất lợi)，好在 + điều kiện thuận lợi (sẵn có)",
+    "explain": "**好在** nêu ra **một điều kiện thuận lợi có sẵn** giúp giảm nhẹ hoặc tránh được hậu quả xấu: «cũng may là…». Thường đứng đầu vế sau, sau một vế nêu tình huống bất lợi.\nSo sánh: **好在** nhấn mạnh điều kiện vốn có (我家离公司不远); **幸亏/幸好** nhấn mạnh sự may mắn nhờ một yếu tố nào đó tránh được tai họa. Sắc thái **khẩu ngữ**.",
+    "tips": [
+      "Vế sau 好在 phải là điều may, không phải điều rủi.",
+      "好在 thường đứng đầu vế câu, trước chủ ngữ."
+    ],
+    "examples": [
+      {
+        "zh": "路上堵车了，好在我们出发得早，没有迟到。",
+        "vi": "Trên đường bị tắc, may mà chúng tôi xuất phát sớm, không bị muộn."
+      },
+      {
+        "zh": "雨下得很大，好在我带了伞。",
+        "vi": "Mưa rất to, cũng may tôi mang ô."
+      },
+      {
+        "zh": "他摔了一跤，好在没受什么伤。",
+        "vi": "Anh ấy ngã một cái, may là không bị thương gì."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "我的手机丢了，___重要资料都备份了。",
+        "vi": "Tôi bị mất điện thoại, ___ tài liệu quan trọng đều đã sao lưu.",
+        "options": [
+          "偏偏",
+          "好在",
+          "分明",
+          "白白"
+        ],
+        "answer": 1,
+        "explain": "Điều kiện thuận lợi giảm thiệt hại → 好在."
+      },
+      {
+        "type": "fill",
+        "q": "火势很大，___在没有人员伤亡。",
+        "answer": [
+          "好"
+        ],
+        "vi": "Đám cháy rất lớn, may mà không có thương vong.",
+        "explain": "好在 = cũng may."
+      },
+      {
+        "type": "order",
+        "words": [
+          "不远",
+          "我家",
+          "好在",
+          "离公司"
+        ],
+        "answer": "好在我家离公司不远",
+        "vi": "May mà nhà tôi cách công ty không xa."
+      },
+      {
+        "type": "judge",
+        "q": "好在我没带伞，结果被淋湿了。",
+        "answer": false,
+        "explain": "Sai: vế sau là điều rủi. Sửa: 偏偏我没带伞，结果被淋湿了。"
+      }
+    ]
+  },
+  {
+    "no": 562,
+    "level": 7,
+    "title": "Phó từ ngữ khí 乃 — là, chính là (văn ngôn)",
+    "pattern": "A + 乃 + B (= A是B); 乃是",
+    "explain": "**乃** là từ **văn ngôn**, dùng như hệ từ **是** với ngữ khí khẳng định, nhấn mạnh: «chính là». Xuất hiện trong **thành ngữ, châm ngôn, văn viết trang trọng**: 失败乃成功之母, 胜败乃兵家常事, 诚信乃立身之本.\n**乃是** = 就是/正是. Không dùng 乃 trong khẩu ngữ hằng ngày, và 乃 không bao giờ là phó từ mức độ.",
+    "tips": [
+      "Thường đi với cấu trúc văn ngôn …之… (立国之本, 成功之母).",
+      "Khi đọc văn bản cổ/trang trọng, hiểu 乃 = 是 là đủ."
+    ],
+    "examples": [
+      {
+        "zh": "失败乃成功之母。",
+        "vi": "Thất bại là mẹ thành công."
+      },
+      {
+        "zh": "诚信乃立身之本。",
+        "vi": "Thành tín là gốc rễ để lập thân."
+      },
+      {
+        "zh": "此乃本公司的最高机密。",
+        "vi": "Đây chính là bí mật tối cao của công ty."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "健康___人生最宝贵的财富。",
+        "vi": "Sức khỏe ___ tài sản quý giá nhất của đời người.",
+        "options": [
+          "皆",
+          "未",
+          "乃",
+          "勿"
+        ],
+        "answer": 2,
+        "explain": "乃 = 是, văn viết."
+      },
+      {
+        "type": "fill",
+        "q": "胜败___兵家常事。",
+        "answer": [
+          "乃"
+        ],
+        "vi": "Thắng bại là chuyện thường của nhà binh.",
+        "explain": "Thành ngữ 胜败乃兵家常事."
+      },
+      {
+        "type": "order",
+        "words": [
+          "立国",
+          "之本",
+          "教育",
+          "乃"
+        ],
+        "answer": "教育乃立国之本",
+        "vi": "Giáo dục là gốc rễ để dựng nước."
+      },
+      {
+        "type": "judge",
+        "q": "我乃很喜欢吃饺子。",
+        "answer": false,
+        "explain": "Sai: 乃 = 是 (văn ngôn), không phải phó từ mức độ. Sửa: 我很喜欢吃饺子。"
+      }
+    ]
+  },
+  {
+    "no": 563,
+    "level": 7,
+    "title": "Phó từ ngữ khí 难怪 — thảo nào, chẳng trách",
+    "pattern": "难怪 + kết quả，原来 + nguyên nhân; (这)也难怪",
+    "explain": "**难怪** = 怪不得: chợt hiểu ra nguyên nhân nên thấy kết quả là bình thường. Hô ứng với **原来**.\nĐiểm khác với 怪不得: **难怪** có thể dùng như tính từ trong **这也难怪 / 也难怪** («cũng khó trách, cũng phải thôi») để thông cảm. 难怪 trung tính, dùng được cả văn viết; 怪不得 khẩu ngữ hơn.",
+    "tips": [
+      "Phân biệt 难怪 (thảo nào) — 难免 (khó tránh) — 难道 (lẽ nào) — 难得 (hiếm có).",
+      "这也难怪 thường đứng cuối hoặc đầu câu để bày tỏ cảm thông."
+    ],
+    "examples": [
+      {
+        "zh": "难怪你这么累，原来昨晚只睡了三个小时。",
+        "vi": "Thảo nào cậu mệt thế, hóa ra tối qua chỉ ngủ ba tiếng."
+      },
+      {
+        "zh": "他刚来不久，不熟悉情况，这也难怪。",
+        "vi": "Anh ấy mới đến chưa lâu, chưa quen tình hình, cũng khó trách."
+      },
+      {
+        "zh": "原来他是这部小说的作者，难怪对情节这么了解。",
+        "vi": "Hóa ra ông ấy là tác giả cuốn tiểu thuyết này, chẳng trách lại hiểu rõ tình tiết đến vậy."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "外面下雪了，___这么冷。",
+        "vi": "Bên ngoài tuyết rơi rồi, ___ lạnh thế.",
+        "options": [
+          "难得",
+          "难道",
+          "难免",
+          "难怪"
+        ],
+        "answer": 3,
+        "explain": "Hiểu ra nguyên nhân → 难怪."
+      },
+      {
+        "type": "fill",
+        "q": "这件事不能全怪他，他也是第一次做，这也___怪。",
+        "answer": [
+          "难"
+        ],
+        "vi": "Việc này không thể trách hết anh ấy, anh ấy cũng mới làm lần đầu, cũng khó trách.",
+        "explain": "这也难怪 = cũng khó trách."
+      },
+      {
+        "type": "order",
+        "words": [
+          "这么流利",
+          "他",
+          "难怪",
+          "说得"
+        ],
+        "answer": "难怪他说得这么流利",
+        "vi": "Thảo nào anh ấy nói trôi chảy thế."
+      },
+      {
+        "type": "judge",
+        "q": "原来你们早就认识了，难怪一见面就聊得这么开心。",
+        "answer": true,
+        "explain": "Đúng: 原来 + nguyên nhân, 难怪 + kết quả."
+      }
+    ]
+  },
+  {
+    "no": 564,
+    "level": 7,
+    "title": "Phó từ ngữ khí 偏偏 — lại cứ, cố tình, trớ trêu thay",
+    "pattern": "偏偏 + V/clause (trái ý muốn hoặc cố tình làm ngược)",
+    "explain": "**偏偏** có ba nghĩa chính:\n1) **Cố tình làm ngược** với yêu cầu/khuyên bảo: 大家都劝他别去，他偏偏要去.\n2) **Sự việc trớ trêu, trái mong muốn** của người nói: 约好郊游，偏偏下雨了.\n3) **Chỉ riêng** (gần 唯独), thường mang ý bất mãn: 偏偏他答错了.\nLuôn mang sắc thái **không như ý**; không dùng cho sự trùng hợp đáng mừng (khi đó dùng 正好/恰好).",
+    "tips": [
+      "Trùng hợp vui → 正好; trùng hợp không vui → 偏偏.",
+      "偏 (đơn) cũng dùng được: 他偏不听."
+    ],
+    "examples": [
+      {
+        "zh": "我们约好去郊游，偏偏那天下起了大雨。",
+        "vi": "Chúng tôi hẹn đi dã ngoại, trớ trêu thay hôm đó lại mưa to."
+      },
+      {
+        "zh": "大家都劝他别去，他偏偏要去。",
+        "vi": "Mọi người đều khuyên anh ấy đừng đi, anh ấy lại cứ nhất quyết đi."
+      },
+      {
+        "zh": "全班同学都答对了，偏偏他答错了。",
+        "vi": "Cả lớp đều trả lời đúng, chỉ riêng cậu ấy lại sai."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "我急着出门，___找不到钥匙。",
+        "vi": "Tôi đang vội ra ngoài, ___ không tìm thấy chìa khóa.",
+        "options": [
+          "偏偏",
+          "好在",
+          "幸亏",
+          "何况"
+        ],
+        "answer": 0,
+        "explain": "Sự việc trớ trêu, trái mong muốn → 偏偏."
+      },
+      {
+        "type": "fill",
+        "q": "父母希望她学医，她___选择了艺术。",
+        "answer": [
+          "偏偏",
+          "偏",
+          "却"
+        ],
+        "vi": "Bố mẹ mong cô ấy học y, cô ấy lại cứ chọn nghệ thuật.",
+        "explain": "Cố tình làm ngược mong muốn."
+      },
+      {
+        "type": "order",
+        "words": [
+          "我的劝告",
+          "不听",
+          "他",
+          "偏偏"
+        ],
+        "answer": "他偏偏不听我的劝告",
+        "vi": "Anh ta lại cứ không nghe lời khuyên của tôi."
+      },
+      {
+        "type": "judge",
+        "q": "我正想找他，偏偏他就来了。",
+        "answer": false,
+        "explain": "Sai: đây là trùng hợp đúng ý, không dùng 偏偏. Sửa: 我正想找他，正好他就来了。"
+      }
+    ]
+  },
+  {
+    "no": 565,
+    "level": 7,
+    "title": "Phó từ ngữ khí 索性 — dứt khoát, thôi thì… luôn",
+    "pattern": "(Tình huống đã vậy)，(chủ ngữ) + 索性 + V",
+    "explain": "**索性** = 干脆, biểu thị **quyết định dứt khoát làm hẳn theo một hướng** (thường là bước xa hơn) khi tình huống đã không thể như ý: «đã thế thì… luôn». Thường xuất hiện sau các vế như 既然、反正、…也没用.\nSắc thái hơi **văn viết** hơn 干脆; cả hai đều dùng phổ biến.",
+    "tips": [
+      "Phía trước thường có một tình huống bất đắc dĩ.",
+      "Không dùng 索性 cho hành động có kế hoạch, cẩn thận từ trước."
+    ],
+    "examples": [
+      {
+        "zh": "既然已经迟到了，索性不去了。",
+        "vi": "Đã muộn rồi thì thôi không đi nữa."
+      },
+      {
+        "zh": "雨越下越大，我们索性在咖啡馆里多坐了一会儿。",
+        "vi": "Mưa càng lúc càng to, chúng tôi dứt khoát ngồi lại quán cà phê thêm một lúc."
+      },
+      {
+        "zh": "他觉得解释也没用，索性一句话也不说了。",
+        "vi": "Anh ấy thấy giải thích cũng vô ích, thôi thì chẳng nói câu nào nữa."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "等了半天也没车，我们___走回家了。",
+        "vi": "Đợi mãi không có xe, chúng tôi ___ đi bộ về nhà luôn.",
+        "options": [
+          "偏偏",
+          "索性",
+          "好在",
+          "难怪"
+        ],
+        "answer": 1,
+        "explain": "Quyết định dứt khoát trong tình huống bất đắc dĩ → 索性."
+      },
+      {
+        "type": "fill",
+        "q": "反正也睡不着，___起来看书吧。",
+        "answer": [
+          "索性",
+          "干脆"
+        ],
+        "vi": "Dù sao cũng không ngủ được, thôi dậy đọc sách luôn.",
+        "explain": "反正… 索性/干脆…"
+      },
+      {
+        "type": "order",
+        "words": [
+          "了",
+          "他",
+          "辞职",
+          "索性"
+        ],
+        "answer": "他索性辞职了",
+        "vi": "Anh ấy dứt khoát nghỉ việc luôn."
+      },
+      {
+        "type": "judge",
+        "q": "因为他非常认真，所以他索性检查了三遍。",
+        "answer": false,
+        "explain": "Sai: 索性 dùng cho quyết định dứt khoát trong tình huống bất đắc dĩ. Sửa: 他做事非常认真，又仔细检查了三遍。"
+      }
+    ]
+  },
+  {
+    "no": 566,
+    "level": 7,
+    "title": "Phó từ ngữ khí 万万 — tuyệt đối (không)",
+    "pattern": "万万 + 不/没/别 + V; 万万没想到",
+    "explain": "**万万** nhấn mạnh mạnh mẽ, **chỉ dùng trong câu phủ định**: 万万不可 (tuyệt đối không được), 万万不能, 万万没想到 (không ngờ chút nào).\nSắc thái **trang trọng, nghiêm trọng**; thường dùng để cảnh báo hoặc diễn tả sự bất ngờ lớn. Không dùng 万万 trong câu khẳng định.",
+    "tips": [
+      "✗万万可以 → ✓千万要… (câu khẳng định dùng 千万).",
+      "万万没想到 là cụm rất thông dụng."
+    ],
+    "examples": [
+      {
+        "zh": "这件事万万不可让他知道。",
+        "vi": "Chuyện này tuyệt đối không được để anh ta biết."
+      },
+      {
+        "zh": "我万万没有想到，他会做出这样的事。",
+        "vi": "Tôi hoàn toàn không ngờ anh ta lại làm chuyện như vậy."
+      },
+      {
+        "zh": "安全问题万万马虎不得。",
+        "vi": "Vấn đề an toàn tuyệt đối không được cẩu thả."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "酒后___不能开车。",
+        "vi": "Sau khi uống rượu ___ không được lái xe.",
+        "options": [
+          "千千",
+          "偏偏",
+          "万万",
+          "频频"
+        ],
+        "answer": 2,
+        "explain": "万万不能 = tuyệt đối không được."
+      },
+      {
+        "type": "fill",
+        "q": "谁也___万没想到，比赛结果竟会如此。",
+        "answer": [
+          "万"
+        ],
+        "vi": "Không ai ngờ được kết quả trận đấu lại như vậy.",
+        "explain": "万万没想到."
+      },
+      {
+        "type": "order",
+        "words": [
+          "辞职",
+          "他会",
+          "万万没想到",
+          "我"
+        ],
+        "answer": "我万万没想到他会辞职",
+        "vi": "Tôi hoàn toàn không ngờ anh ấy sẽ nghỉ việc."
+      },
+      {
+        "type": "judge",
+        "q": "这件事万万可以做。",
+        "answer": false,
+        "explain": "Sai: 万万 chỉ đi với phủ định. Sửa: 这件事万万不可做。"
+      }
+    ]
+  },
+  {
+    "no": 567,
+    "level": 7,
+    "title": "Phó từ ngữ khí 未免 — có phần hơi, khó tránh khỏi",
+    "pattern": "未免 + 太/有点儿/有些/过于 + adj",
+    "explain": "**未免** dùng để **phê bình, nhận xét một cách uyển chuyển**: điều gì đó «có phần quá…», «hơi… quá». Phía sau thường có **太、有点儿、有些、过于** để chỉ mức độ vượt chuẩn.\nPhân biệt: **未免** mang ý đánh giá chủ quan, không tán thành; **不免/难免** = khó tránh khỏi (khách quan): 第一次上台，不免紧张.",
+    "tips": [
+      "未免 thường kết hợp 太…了 / 有点儿 / 过于.",
+      "Đây là cách góp ý lịch sự, tránh nói thẳng 你太过分了."
+    ],
+    "examples": [
+      {
+        "zh": "你这样说未免太过分了。",
+        "vi": "Cậu nói vậy có phần quá đáng rồi."
+      },
+      {
+        "zh": "只看了一个例子就下结论，未免有些草率。",
+        "vi": "Chỉ xem một ví dụ đã kết luận, có phần hơi vội vàng."
+      },
+      {
+        "zh": "这个价格未免太高了点儿。",
+        "vi": "Giá này có vẻ hơi cao quá."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "为了这点小事生气，你___太小气了吧。",
+        "vi": "Giận vì chuyện cỏn con này, cậu ___ quá nhỏ nhen rồi đấy.",
+        "options": [
+          "难免",
+          "以免",
+          "不免",
+          "未免"
+        ],
+        "answer": 3,
+        "explain": "Phê bình uyển chuyển + 太 → 未免."
+      },
+      {
+        "type": "fill",
+        "q": "让一个孩子承担这么多责任，___免太残酷了。",
+        "answer": [
+          "未"
+        ],
+        "vi": "Bắt một đứa trẻ gánh nhiều trách nhiệm thế, có phần quá tàn nhẫn.",
+        "explain": "未免太…了."
+      },
+      {
+        "type": "order",
+        "words": [
+          "着急",
+          "太",
+          "你",
+          "未免",
+          "了"
+        ],
+        "answer": "你未免太着急了",
+        "vi": "Cậu có phần quá sốt ruột rồi."
+      },
+      {
+        "type": "judge",
+        "q": "初次见面就问别人的工资，未免有点儿不礼貌。",
+        "answer": true,
+        "explain": "Đúng: 未免 + 有点儿 + adj, nhận xét uyển chuyển."
+      }
+    ]
+  },
+  {
+    "no": 568,
+    "level": 7,
+    "title": "Phó từ ngữ khí 无非 — chẳng qua là, chỉ là",
+    "pattern": "无非 + (是/就是) + N/V",
+    "explain": "**无非** = 只不过/不外乎, biểu thị **chỉ có vậy thôi, không có gì khác**, mang ý **coi nhẹ, hạ thấp** mức độ hoặc vạch rõ mục đích thật: «chẳng qua là…». Thường kết hợp **是/就是**, cuối câu có thể thêm 而已/罢了.\nDùng được cả khẩu ngữ và văn viết. Sau 无非 là phạm vi/mục đích, **không** phải tính từ mức độ.",
+    "tips": [
+      "Mẫu rất thông dụng: 无非是想…(chẳng qua là muốn…).",
+      "无非…而已 nhấn mạnh hơn."
+    ],
+    "examples": [
+      {
+        "zh": "他说了半天，无非是想让我们帮他一个忙。",
+        "vi": "Anh ta nói cả buổi, chẳng qua là muốn chúng tôi giúp một việc."
+      },
+      {
+        "zh": "周末无非就是看看书、散散步。",
+        "vi": "Cuối tuần chẳng qua cũng chỉ đọc sách, đi dạo."
+      },
+      {
+        "zh": "父母这么做，无非是希望你过得好。",
+        "vi": "Bố mẹ làm vậy chẳng qua là mong con sống tốt."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "她这样做___是想引起大家的注意。",
+        "vi": "Cô ấy làm vậy ___ là muốn thu hút sự chú ý của mọi người.",
+        "options": [
+          "无非",
+          "何必",
+          "莫非",
+          "未免"
+        ],
+        "answer": 0,
+        "explain": "Vạch rõ mục đích, hạ thấp → 无非."
+      },
+      {
+        "type": "fill",
+        "q": "广告说得天花乱坠，___非是想让你多买东西。",
+        "answer": [
+          "无"
+        ],
+        "vi": "Quảng cáo nói hoa mỹ, chẳng qua là muốn bạn mua nhiều hơn.",
+        "explain": "无非是…"
+      },
+      {
+        "type": "order",
+        "words": [
+          "为了",
+          "他们",
+          "是",
+          "赚钱",
+          "无非"
+        ],
+        "answer": "他们无非是为了赚钱",
+        "vi": "Họ chẳng qua là vì kiếm tiền."
+      },
+      {
+        "type": "judge",
+        "q": "这次考试无非很难。",
+        "answer": false,
+        "explain": "Sai: 无非 không đi với tính từ mức độ. Sửa: 这次考试无非是考考基础知识。"
+      }
+    ]
+  },
+  {
+    "no": 569,
+    "level": 7,
+    "title": "Phó từ ngữ khí 幸好 — may mà, may quá",
+    "pattern": "幸好 + điều kiện may mắn，(không thì / nên) + kết quả",
+    "explain": "**幸好** = 幸亏/好在: nhờ một **yếu tố may mắn** mà tránh được điều không hay. Thường đứng đầu vế câu; có thể đi với 不然/否则/才, nhưng cũng hay dùng độc lập: 幸好没人受伤.\nSo với **幸亏**, 幸好 ngữ khí nhẹ hơn một chút, thường gặp trong khẩu ngữ; còn **好在** nhấn mạnh điều kiện vốn có sẵn.",
+    "tips": [
+      "Vế sau 幸好 phải là điều tốt.",
+      "Biến thể khẩu ngữ: 还好."
+    ],
+    "examples": [
+      {
+        "zh": "幸好你提醒了我，我差点儿忘了。",
+        "vi": "May mà cậu nhắc tôi, suýt nữa tôi quên mất."
+      },
+      {
+        "zh": "出门时下起了雨，幸好我带了伞。",
+        "vi": "Lúc ra ngoài trời đổ mưa, may mà tôi có mang ô."
+      },
+      {
+        "zh": "幸好发现得早，病情还不严重。",
+        "vi": "May mà phát hiện sớm, bệnh tình chưa nghiêm trọng."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "车子突然坏了，___附近有一家修理店。",
+        "vi": "Xe đột nhiên hỏng, ___ gần đó có một tiệm sửa xe.",
+        "options": [
+          "偏偏",
+          "幸好",
+          "未免",
+          "索性"
+        ],
+        "answer": 1,
+        "explain": "Yếu tố may mắn → 幸好."
+      },
+      {
+        "type": "fill",
+        "q": "___好你来了，不然我一个人真搬不动。",
+        "answer": [
+          "幸",
+          "还"
+        ],
+        "vi": "May mà cậu đến, không thì một mình tôi khiêng không nổi.",
+        "explain": "幸好/还好."
+      },
+      {
+        "type": "order",
+        "words": [
+          "受伤",
+          "人",
+          "幸好",
+          "没有"
+        ],
+        "answer": "幸好没有人受伤",
+        "vi": "May mà không có ai bị thương."
+      },
+      {
+        "type": "judge",
+        "q": "幸好我错过了末班车，只好走回家。",
+        "answer": false,
+        "explain": "Sai: lỡ chuyến xe cuối là điều rủi. Sửa: 不巧我错过了末班车，只好走回家。"
+      }
+    ]
+  },
+  {
+    "no": 570,
+    "level": 7,
+    "title": "Phó từ ngữ khí 幸亏 — may nhờ, may mà",
+    "pattern": "幸亏 + A，才 + kết quả tốt / 不然/否则 + hậu quả xấu",
+    "explain": "**幸亏** nhấn mạnh **nhờ có điều kiện A (thường do ai đó tạo ra hoặc do may mắn) mà tránh được hậu quả xấu**. Rất hay hô ứng với **才** (mới…) hoặc **不然/否则/要不** (nếu không thì…).\nSo sánh: 幸亏 ≈ 幸好, nhưng 幸亏 thường đi kèm hậu quả được nêu rõ, ngữ khí mạnh hơn; **好在** nghiêng về điều kiện sẵn có.",
+    "tips": [
+      "Không dùng 幸亏 để nêu nguyên nhân dẫn đến kết quả xấu.",
+      "Mẫu chuẩn: 幸亏……，不然……"
+    ],
+    "examples": [
+      {
+        "zh": "幸亏你及时把他送到医院，否则后果不堪设想。",
+        "vi": "May nhờ cậu kịp thời đưa anh ấy vào viện, nếu không hậu quả không dám tưởng tượng."
+      },
+      {
+        "zh": "幸亏有大家的帮助，我们才按时完成了任务。",
+        "vi": "May nhờ có mọi người giúp đỡ, chúng tôi mới hoàn thành nhiệm vụ đúng hạn."
+      },
+      {
+        "zh": "幸亏他会说汉语，不然在那儿可就麻烦了。",
+        "vi": "May mà anh ấy biết tiếng Trung, không thì ở đó phiền to."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "___你提醒我，不然我就把护照忘在家里了。",
+        "vi": "___ cậu nhắc tôi, không thì tôi đã quên hộ chiếu ở nhà.",
+        "options": [
+          "难怪",
+          "何必",
+          "幸亏",
+          "莫非"
+        ],
+        "answer": 2,
+        "explain": "幸亏…不然…"
+      },
+      {
+        "type": "fill",
+        "q": "幸亏带了地图，我们___没有迷路。",
+        "answer": [
+          "才"
+        ],
+        "vi": "May nhờ mang theo bản đồ, chúng tôi mới không lạc đường.",
+        "explain": "幸亏…才…"
+      },
+      {
+        "type": "order",
+        "words": [
+          "渡过了难关",
+          "我们",
+          "幸亏",
+          "才",
+          "有你"
+        ],
+        "answer": "幸亏有你我们才渡过了难关",
+        "vi": "May nhờ có cậu, chúng tôi mới vượt qua được khó khăn."
+      },
+      {
+        "type": "judge",
+        "q": "幸亏下了大雨，比赛被迫取消了，大家都很失望。",
+        "answer": false,
+        "explain": "Sai: kết quả xấu không dùng 幸亏. Sửa: 由于下了大雨，比赛被迫取消了，大家都很失望。"
+      }
+    ]
+  },
+  {
+    "no": 571,
+    "level": 7,
+    "title": "Phó từ ngữ khí 终究 — rốt cuộc, suy cho cùng",
+    "pattern": "终究 + (会/是/还是) + V/N",
+    "explain": "**终究** có hai nghĩa: 1) **Kết cục tất yếu** («rốt cuộc rồi cũng sẽ»): 谎言终究会被揭穿; 2) **Nhấn mạnh bản chất không đổi** («suy cho cùng vẫn là»): 他终究还是个孩子 (gần 毕竟).\nSắc thái **văn viết**, mang tính triết lý, hay dùng trong bình luận, văn chương.",
+    "tips": [
+      "终究会… thường nói về quy luật tất yếu.",
+      "终究是/终究还是 ≈ 毕竟是."
+    ],
+    "examples": [
+      {
+        "zh": "谎言终究会被揭穿。",
+        "vi": "Lời dối trá rốt cuộc sẽ bị vạch trần."
+      },
+      {
+        "zh": "他终究还是个孩子，别对他要求太高。",
+        "vi": "Suy cho cùng nó vẫn chỉ là đứa trẻ, đừng đòi hỏi quá cao."
+      },
+      {
+        "zh": "尽管困难重重，问题终究得到了解决。",
+        "vi": "Tuy khó khăn chồng chất, vấn đề rốt cuộc cũng được giải quyết."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "纸___包不住火，真相总会大白。",
+        "vi": "Giấy ___ không gói được lửa, sự thật sớm muộn sẽ sáng tỏ.",
+        "options": [
+          "偏偏",
+          "幸亏",
+          "索性",
+          "终究"
+        ],
+        "answer": 3,
+        "explain": "Kết cục tất yếu → 终究."
+      },
+      {
+        "type": "fill",
+        "q": "不管怎么说，他___是你的父亲。",
+        "answer": [
+          "终究",
+          "毕竟",
+          "到底"
+        ],
+        "vi": "Dù sao đi nữa, suy cho cùng ông ấy vẫn là cha cậu.",
+        "explain": "Nhấn mạnh bản chất không đổi."
+      },
+      {
+        "type": "order",
+        "words": [
+          "大白",
+          "真相",
+          "会",
+          "终究"
+        ],
+        "answer": "真相终究会大白",
+        "vi": "Sự thật rốt cuộc sẽ sáng tỏ."
+      },
+      {
+        "type": "judge",
+        "q": "他终究去过北京三次。",
+        "answer": false,
+        "explain": "Sai: 终究 không dùng để kể trải nghiệm. Sửa: 他去过北京三次。"
+      }
+    ]
+  },
+  {
+    "no": 572,
+    "level": 7,
+    "title": "Trợ từ ngữ khí 而已 — mà thôi",
+    "pattern": "(只是/不过/仅仅) + … + 而已",
+    "explain": "**而已** đặt **cuối câu**, nghĩa «mà thôi, chỉ có vậy», dùng để **giảm nhẹ, hạ thấp** mức độ sự việc. Thường hô ứng với **只是、不过、仅仅、无非** ở phía trước.\nSắc thái **văn viết/trang trọng** hơn **罢了** (khẩu ngữ). Không nhầm với 而且 (hơn nữa) hay 然而 (tuy nhiên).",
+    "tips": [
+      "Cấu trúc thường gặp: 不过是……而已.",
+      "而已 không đứng giữa câu."
+    ],
+    "examples": [
+      {
+        "zh": "我只是随便说说而已，你别当真。",
+        "vi": "Tôi chỉ nói bừa vậy thôi, cậu đừng tưởng thật."
+      },
+      {
+        "zh": "这不过是个开始而已。",
+        "vi": "Đây chẳng qua chỉ là sự khởi đầu mà thôi."
+      },
+      {
+        "zh": "他仅仅是个实习生而已，做不了主。",
+        "vi": "Cậu ấy chỉ là thực tập sinh mà thôi, không quyết được."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "我不过是开个玩笑___，你怎么生气了？",
+        "vi": "Tôi chỉ đùa chút thôi mà, sao cậu giận?",
+        "options": [
+          "而已",
+          "而且",
+          "已经",
+          "然而"
+        ],
+        "answer": 0,
+        "explain": "不过…而已."
+      },
+      {
+        "type": "fill",
+        "q": "这只是我个人的看法___已，仅供参考。",
+        "answer": [
+          "而"
+        ],
+        "vi": "Đây chỉ là ý kiến cá nhân tôi mà thôi, chỉ để tham khảo.",
+        "explain": "只是…而已."
+      },
+      {
+        "type": "order",
+        "words": [
+          "是",
+          "一场误会",
+          "这",
+          "而已",
+          "不过"
+        ],
+        "answer": "这不过是一场误会而已",
+        "vi": "Đây chẳng qua là một sự hiểu lầm mà thôi."
+      },
+      {
+        "type": "judge",
+        "q": "他只是有点儿累而已，没什么大问题。",
+        "answer": true,
+        "explain": "Đúng: 只是…而已 giảm nhẹ mức độ."
+      }
+    ]
+  },
+  {
+    "no": 573,
+    "level": 7,
+    "title": "Trợ từ ngữ khí 矣 — rồi (văn ngôn)",
+    "pattern": "… + 矣 (= 了); thành ngữ: 足矣、晚矣、此言差矣、久矣",
+    "explain": "**矣** là trợ từ ngữ khí **văn ngôn**, tương đương **了** cuối câu, biểu thị sự việc đã xảy ra/thay đổi hoặc ngữ khí khẳng định, cảm thán.\nTrong tiếng Hán hiện đại, 矣 chỉ còn trong **thành ngữ, cách nói cố định, văn phong trang trọng hoặc dí dỏm**: 足矣 (đủ rồi), 悔之晚矣 (hối thì đã muộn), 此言差矣 (lời ấy sai rồi), 人生得一知己足矣. Không dùng trong câu khẩu ngữ thông thường.",
+    "tips": [
+      "Gặp 矣 khi đọc, cứ hiểu như 了.",
+      "Dùng 矣 trong khẩu ngữ hiện đại thường tạo hiệu ứng hài hước, «làm văn»."
+    ],
+    "examples": [
+      {
+        "zh": "能有这样的成绩，我心足矣。",
+        "vi": "Có được thành tích như vậy, lòng tôi đã mãn nguyện rồi."
+      },
+      {
+        "zh": "等到问题爆发再去处理，悔之晚矣。",
+        "vi": "Đợi vấn đề bùng nổ mới xử lý thì hối cũng đã muộn."
+      },
+      {
+        "zh": "此言差矣，事情并非你想的那样。",
+        "vi": "Lời ấy sai rồi, sự việc không như anh nghĩ đâu."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "人生得一知己足___。",
+        "vi": "Đời người có được một tri kỷ là đủ rồi.",
+        "options": [
+          "乃",
+          "矣",
+          "皆",
+          "勿"
+        ],
+        "answer": 1,
+        "explain": "足矣 = đủ rồi."
+      },
+      {
+        "type": "fill",
+        "q": "现在才后悔，已悔之晚___。",
+        "answer": [
+          "矣"
+        ],
+        "vi": "Bây giờ mới hối hận thì đã muộn rồi.",
+        "explain": "Thành ngữ 悔之晚矣."
+      },
+      {
+        "type": "order",
+        "words": [
+          "差",
+          "矣",
+          "此言"
+        ],
+        "answer": "此言差矣",
+        "vi": "Lời ấy sai rồi."
+      },
+      {
+        "type": "judge",
+        "q": "我昨天去北京矣。",
+        "answer": false,
+        "explain": "Sai văn phong: 矣 chỉ dùng trong văn ngôn/thành ngữ. Sửa: 我昨天去北京了。"
+      }
+    ]
+  }
+]
